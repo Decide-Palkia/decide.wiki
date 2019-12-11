@@ -6,6 +6,6 @@ De momento los documentos se han nombrado de la siguiente forma:
 **[**_(Nombre módulo)_**]** _(Nombre documento)_
 
 ## Documentos Decide-Palkia-Cabina
-* [Portada](https://github.com/Decide-Palkia/decide/wiki/%5BDecide-Palkia-Cabina%5D-Portada)
+* [Portada](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Portada)
 * Documento del proyecto
 * Diario del equipo
