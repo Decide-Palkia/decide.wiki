@@ -15,5 +15,5 @@
 * López Vazquez, Vicente
 
 # Enlaces de interés:
-* enlace
+* [Documento del proyecto](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto)
 * enlace
