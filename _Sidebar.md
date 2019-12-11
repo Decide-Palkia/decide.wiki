@@ -1,1 +1,1 @@
-[Cabina](https://github.com/Decide-Palkia/decide/wiki/%5BDecide-Palkia-Cabina%5D-Portada)
+[Cabina](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Portada)
