@@ -16,4 +16,4 @@
 
 # Enlaces de interés:
 * [Documento del proyecto](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto)
-* enlace
+* [Diario del equipo](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Diario-del-equipo)
