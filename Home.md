@@ -9,3 +9,30 @@ De momento los documentos se han nombrado de la siguiente forma:
 * [Portada](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Portada)
 * Documento del proyecto
 * Diario del equipo
+
+# Formato para los commits
+Se ha decidido que se usará el siguiente formato:
+
+`<type>(<scope>): <subject>`
+
+`<body>`
+
+`<footer>`
+
+### scope
+* init
+* runner
+* watcher
+* config
+* web-server
+* proxy
+* etc.
+
+### type
+* feat (new feature)
+* fix (bug fix)
+* docs (changes to documentation)
+* style (formatting, missing semi colons, etc; no code change)
+* refactor (refactoring production code)
+* test (adding missing tests, refactoring tests; no production code change)
+* chore (updating grunt tasks etc; no production code change)
