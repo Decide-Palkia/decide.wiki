@@ -8,7 +8,7 @@ De momento los documentos se han nombrado de la siguiente forma:
 ## Documentos Decide-Palkia-Cabina
 * [Portada](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Portada)
 * [Documento del proyecto](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto)
-* Diario del equipo
+* [Diario del equipo](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Diario-del-equipo)
 
 # Formato para los commits
 Se ha decidido que se usará el siguiente formato:
