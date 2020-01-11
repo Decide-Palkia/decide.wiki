@@ -1,5 +1,13 @@
 # Gestión del código fuente
 
+## Herramientas utilizadas
+
+[Git](https://git-scm.com/)
+
+[Visual Studio Code](https://code.visualstudio.com/)
+
+[Github](https://github.com/)
+
 ## Organización del repositorio
 Para la gestión del código del proyecto Decide-Palkia hemos decidido hacerlo de la siguiente manera:
 
