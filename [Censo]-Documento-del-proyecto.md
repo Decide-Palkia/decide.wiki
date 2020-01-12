@@ -153,19 +153,51 @@ Finalmente, ejecutar la orden "python manage.py runserver" para desplegar la apl
 
 (La anterior información ha sido extraída del PDF de la práctica 2 de la asignatura, relacionada con el despliegue del proyecto Decide: https://1984.lsi.us.es/wiki-egc/images/egc/7/7b/02-Decide-Install_1920.pdf)
 
-### Gestión de incidencias (1.500 palabras aproximadamente)
-se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso.
+# Gestión de incidencias
 
-La gestión de incidencias debería contener explícitamente dos apartados. Uno de cómo se han gestionado la incidencias internas y otro el cómo se han gestionado y se ofrece protocolo para gestionar las incidencias externas tanto las recibidas como las que se reporten a otros subsistemas. Las internas son aquellas incidencias relacionadas con el propio equipo, las externas son aquellas que se gestionan con el resto de equipos del proyecto.
+## Incidencias internas
 
-Cuando una incidencia esté relacionada con un commit, señalar el commit dentro de la propia incidencia y viceversa.
+En cuanto a la forma de gestionar las incidencias, en el caso de que el problema sea por algún fallo de un miembro de nuestro propio equipo de desarrollo, se creará una Issue donde se adjuntará el miembro o los miembros relacionados con ese error para que pueda tener constancia del fallo cometido.
+El proceso será el siguiente:
 
-Céntrese en los aspectos particulares de su proyecto en concreto:
+1. Un miembro del equipo descubre un fallo en la aplicación, dicho fallo es de nuestro propio módulo. Lo que tendrá que hacer será:
 
-* Guía de cómo y cuándo crear incidencias: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías.
-* Plantilla(s) que ha usado para la gestión de incidencias
-* Elementos de las incidencias: prioridad, estado, tipo, roles
-* En este apartado sería ideal que pudiera tener un ejemplo de una incidencia que haya gestionado y que haya dado lugar a un proceso de depuración y cómo, usando el proceso definido, pudo solventarla.
+2. Ir al repositorio en GitHub.
+
+3. Crear una Issue de la siguiente forma: Un título descriptivo seguido de una descripción suficientemente elaborada, utilizando capturas de pantalla, indicaciones sobre el entorno (SO, Navegador…). Además, se añadirán etiquetas para clasificar de un vistazo la issue según de lo que se trate.
+
+4. La creación de la issue será notificada en el grupo de Telegram del equipo.
+
+5. Un integrante del grupo accederá al panel del proyecto y se asignará la issue.
+
+6. Una vez solucionado, se avisará al resto de miembros del equipo de desarrollo para que comprobemos si realmente el problema ha sido resuelto.
+
+7. Por último, si el problema ha sido solucionado con éxito, se cerrará la Issue, escribiendo al final un comentario que describa la solución realizada.
+
+Ejemplo de incidencia (issue) : https://github.com/Decide-Palkia/decide/issues/66)
+
+En esta Issue, se informa de un bug encontrado al hacer uso de la aplicación, se aportan capturas de pantalla e información sobre las condiciones del error.
+
+Un miembro del equipo crea la Issue en el repositorio “Decide/Palkia” y asigna a ella los miembros relacionados con esa parte del código. Estos miembros son avisados vía Telegram por el grupo que usamos para comunicarnos. En este momento la Issue está abierta y los miembros asignados a esta tarea empiezan a trabajar en las modificaciones necesarias para el correcto funcionamiento.
+
+Una vez el problema ha sido solucionado, se avisa a los otros miembros del grupo para que comprueben la solución. En este caso, se recrean las condiciones del error.
+## Incidencias externas
+
+Por otro lado, en nuestro grupo de trabajo hemos decidido, que al tener un mismo repositorio “Decide/Palkia” podemos crear Issues y adjuntar a los miembros del grupo con los que tenemos conflictos para que así vean el problema entre ambos subsistemas para poder solucionarlos.
+El proceso será:
+1. Un miembro del equipo descubre un fallo en la aplicación, dicho fallo no es de nuestro módulo. Lo que tendrá que hacer será:
+
+2. Ir a GitHub, concretamente al repositorio “Decide/Palkia”
+
+3. Crear una Issue de la siguiente forma: Un título descriptivo seguido de una descripción suficientemente elaborada, utilizando capturas de pantalla, indicaciones sobre el entorno (SO, Navegador…). Además, se añadirán etiquetas para clasificar de un vistazo la issue según de lo que se trate.
+
+4. El equipo asignado será avisado por el grupo de WhatsApp del repositorio de “Decide/Palkia” y verá la Issue, en este momento realizará los cambios oportunos para solucionar el problema.
+
+5. Una vez solucionado, se avisará al resto de miembros del equipo de desarrollo para que comprobemos si realmente el problema ha sido resuelto.
+
+6. Por último, si el problema ha sido solucionado con éxito, se cerrará la Issue, escribiendo al final un comentario que describa la solución realizada.
+
+
 
 ### Gestión del código fuente (1.500 palabras aproximadamente)
 #### Gestión interna
