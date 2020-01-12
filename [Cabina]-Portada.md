@@ -11,7 +11,7 @@
 * Arenas Zayas, María del Carmen (9)
 * Gaitán Barrientos, Francisco(8)
 * Gil Baeza, David (10)
-* Gonzalez Conde, Julián
+* Gonzalez Conde, Julián (7)
 * López Vázquez, Vicente (7)
 
 # Enlaces de interés:
