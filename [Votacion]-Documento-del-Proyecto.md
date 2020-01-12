@@ -26,7 +26,7 @@ Conjunto a esto, para aprovechar las funcionalidades que aportan GitHub, además
 |---|---|---|---|---|---|---|
 | Campaña Álvarez, David | 80 | 23 | 6 | YY | [7](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Adavcamalv) |  1. Show voting  2. Copy Voting  3. Validación csv  4. Formulario Votación 5.Creacion CSV|
 | Cárdenas Luque, Antonio | 80 | XX | 6 | YY | [8](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Aantcarluq) | 1. Lista Votaciones 2. CSS votaciones 3. Mejora CSS show 4. Descarga PDF 5. Coordinación y comunicación entre equipos |
-| Delgado Luna, Ángel | 70 | 26 | 6 | YY | [9](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Aangel96+) | 1. Modelo Candidato 2. Modelo Candidatura 3. Url Custom 4. Show voting |
+| Delgado Luna, Ángel | 70 | 26 | 6 | YY | [9](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Aangel96+) | 1. Modelo Candidato 2. Modelo Candidatura 3. Url Custom 4. Show voting 5. Modulo planificador |
 | Lorenzo Pérez, Juan María | 70 | 21 | 6 | YY | [6](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Ajualorper) | 1. Markdown  2. Css formulario votacion  3. Validacion CSV |
 | Pérez Gutiérrez, Manuel Cecilio | 50 | 27 | 6 | 618 | [8](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Amanelcecs+) | 1. Formulario Votación  2.Modelo Votación |
 | TOTAL | 350 | tXX | 30 | tYY | 38 | 14 |
@@ -91,7 +91,18 @@ Posteriormente, dentro de la rama de trabajo de nuestro módulo, se prepararon d
 A partir de aquí, los requisitos quedaron asignados y priorizados y comenzó el desarrollo. 
 
 ### Entorno de desarrollo
-debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.
+
+El desarrollo descrito a lo largo de esta wiki y visible mediante la metodología de ramas citada, se ha compuesto fundamentalmente por el uso de una máquina virtual.
+
+Esta se caracteriza por tener un Ubuntu 18.04 (Mínimo recursos) instalado junto con los siguientes programas para realizar el desarrollo:
+
+- Visual Studio Code (IDE) 1.40.2
+- DBeaver (Gestor de Base de datos) 6.3.0
+- Docker Community Edition (Entorno - PreProducción) 
+- PostgreSQL 10.10
+
+
+
 ***
 ### Gestión de incidencias
 En este punto, se describe el proceso de gestión de incidencias, la creación, la asignación y el cierre.
