@@ -32,16 +32,159 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 * Nombre-del-equipo: breve descripción de la integración
 * Nombre-del-equipo: breve descripción de la integración
 
-### Descripción del sistema (1.500 palabras aproximadamente)
-se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto.
 
-### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+***
+
+
+## Descripción del sistema
+
+La aplicación de Decide originalmente contaba con una funcionalidad básica de votación
+mediante un formulario de opción única. El equipo ha querido modificar varios módulos de los
+que se componía la aplicación para mejorarla, además del asignado inicialmente:
+
+* Cabina
+* Visualización
+* Autenticación
+
+A su vez, los miembros del equipo se han dividido en dos proyectos. Por una parte, se han
+realizado mejoras funcionales y no funcionales sobre la aplicación web de Decide, creando una
+página web más accesible y con una mejor estética. Por otra parte, se ha desarrollado un bot
+para la plataforma de Telegram, la cual tiene soporte móvil lo cual permite que la aplicación
+sea más accesible.
+
+### Requisitos planteados
+
+Durante las primeras reuniones con los demás módulos del proyecto principal, se llegó a una
+serie de acuerdos con respecto a la integración entre los diferentes módulos. Dado que se
+decidió que se iba a emplear una integración completa del proyecto, se tomaron en cuenta los
+cambios que iban a realizar otros equipos y como repercutiría en nuestro desarrollo de la
+aplicación, tomando estos cambios como un requisito más a satisfacer si se quería realizar
+dicha integración.
+
+1. Se desea implementar una interfaz más intuitiva y accesible mediante el uso de plantillas de páginas web convencionales.
+1. Crear un mejorado sistema de autenticación y edición para los usuarios, con el que puedan registrarse y entrar en la página de manera sencilla, además de tener acceso a su perfil para poder modificarlo.
+1. El proceso de votación debe estar guiado para el usuario desde el momento que muestre la iniciativa de querer realizar una votación. Debe ser rápido, caro y sencillo para el usuario final.
+1. Se quiere ofrecer una completa internacionalización a la página, para que pueda usarse por usuarios con cualquier lengua. En principio los idiomas principales serán español e inglés, pero debe poderse extender a otras lenguas.
+1. La cabina de votación deberá estar adaptado a las votaciones para el congreso y la presidencia tal y como se ha decidido en las reuniones de integración.
+1. Se debe poder votar mediante otras vías, no ser accesible únicamente a través del ordenador.
+1. La visualización de resultados debe ser amigable, haciendo uso de elementos gráficos.
+
+### Funcionalidades de la solución planteada
+
+Dados los requisitos planteados anteriormente, se presentan a continuación
+esquemáticamente las funcionalidades de la solución propuesta por el equipo de desarrollo,
+así como la arquitectura y los componentes de dicha solución.
+
+1. Nuevo sistema de **autenticación y registro**. Los usuarios tendrán que proporcionar
+adicionalmente sexo, edad y localidad al realizar su registro en la página. Esto ha sido añadido
+para que se puedan tener estadísticas más variadas a la hora de mostrar los resultados de las
+votaciones. Además de la refactorización de los métodos de login, logout y registro, se ha
+añadido la posibilidad de acceder a un perfil personal en el cual el usuario puede consultar y
+modificar sus datos. La funcionalidad al completo ha sido desarrollada utilizado el framework
+de Django. Se ha utilizado el patrón MVC para el desarrollo de esta funcionalidad haciendo uso
+de clases de Django como la clase Forms para la creación y manipulación de formularios.
+También se han añadido comprobaciones adicionales a estos métodos de cara al servidor.
+
+2. **Proceso guiado de votación**. Las votaciones originalmente no contaban con un proceso
+guiado en el proyecto principal, ya que había que acceder a ellas a través de URL, para lo cual
+necesitábamos conocer a priori el identificador de la votación. Utilizando también el
+framework de Django se ha seguido empleando el patrón MVC para crear esta nueva
+funcionalidad, la cual consiste en enlazar un botón en la página principal con una lista de
+votaciones que son propias del usuario. Utilizando los objetos de Django, se hacen las
+comprobaciones oportunas a las votaciones que se muestran e esta página (si son accesibles
+para el usuario logado, si el momento actual está comprendido entre las fechas de inicio y
+finalización de la votación, entre otras). Una vez recuperadas todas las votaciones, estas se
+muestran al usuario, el cual puede decidir qué votación quiere y mediante un solo click, puede
+acceder a la votación elegida.
+
+3. **Nueva cabina** de votación con opciones múltiples. Dado a que el grupo ha decidido
+integrarse con los demás módulos de la página, era primordial crear un tipo de votación
+múltiple ya que las votaciones para el congreso y la presidencia lo exigen. La cabina de
+votación ha sido totalmente refactorizada y adaptada al patrón MVC para seguir la
+homogeneidad de patrón en el propio equipo de desarrollo. La cabina original, ha sido
+trasladada a este patrón, añadiendo nuevas comprobaciones que en la anterior, hecha en
+Javascript, no se hacían. Todo esto ha sido refactorizado sin afectar a la comunicación con el
+modulo de store, el cual está encargado de guardar los votos, ya que estos se envían de la
+misma manera: una petición POST con los datos en formato JSON. Además, la nueva cabina
+cuenta con opciones múltiples ya que nos permite elegir tanto presidente (opción única y de
+obligatoria selección, con opción a voto nulo) como diputados (opción múltiple, pudiéndose
+mandar en blanco). Ambas elecciones (tanto la elección del presidente como de los diputados)
+se mandan a la cabina para su posterior encriptación. El método de la encriptación sigue
+siendo el mismo, solo que la opción a encriptar pasa por una reestructuración de manera que
+se separan los ids de los candidatos elegidos por “000”, lo cual se debe tener en cuenta para la
+posterior desencriptación.
+
+4. **Internacionalización** de la aplicación web. La internacionalización se ha realizado
+mediante el uso de la librería i18n, la cual se ha integrada en el proyecto Django que ha
+desarrollado el equipo. Se proporciona en la aplicación, un botón de selección de idioma
+mediante el cual el usuario tiene la posibilidad de cambiar toda la aplicación al idioma deseado
+(y disponible). La librería proporciona un sencillo método de traducción con el cual se pueden
+añadir todos los idiomas que se deseen a la página, modificando el archivo de traducciones 
+para ello. La librería escogida funciona siempre que en las plantillas html se referencie a las
+palabras que se deseen traducir mediante la palabra “trans”, lo cal ha hecho que nuestra
+interfaz sea totalmente traducible.
+
+5. **Visualización gráfica** de los resultados. Esta funcionalidad, a diferencia de las
+anteriores las cuales necesitaban de un mayor procesado de datos para el servidor, se limita al
+uso de Javascript y componentes HTML para su implementación. Se han creado varias
+funciones de recuento de votos por opción, obtención de porcentajes, calculo total de número
+de votos, entre otras, para mostrar los resultados de la votación. Además, se han añadido
+funciones para el estilo y creación de las gráficas para que el resultado sea visual y agradable al
+usuario. Cabe destacar, que se pensaba ofrecer más opciones tras la integración total de la
+plataforma al añadir la votación para el congreso y presidencia, pero por la poca participación
+del equipo encargado del subsistema de postprocesado, no hemos conseguido que la
+visualización sea acorde al nuevo voto y ha sido mejorada con menos funcionalidades de las
+que se tenía prevista.
+
+6. Integración de funcionalidad de cabina completa en **bot de Telegram**. El desarrollo del
+bot de telegram se ha realizado en un proyecto separado, en paralelo a la aplicación principal
+de Decide. Para esta funcionalidad se han creado dos archivos Python principalmente (además
+de los tests). El archivo “bot.py” el cual es el que se encarga del funcionamiento del bot. En
+este archivo encontramos dos tipos de método principalmente. Por una parte, el método
+encargado de la identificación de comandos que introduce el usuario (“/start”, “/login”, entre
+otros) y por otra parte tenemos el método encargado de todo texto que el usuario mande que
+no sea un comando. Este método posee una lógica mucho más compleja ya que debe
+funcionar como una máquina de estados e identificar, en que estado se encuetra el bot y en
+función de ello dar un valor al valor introducido. También encontramos el archivo “auxiliar.py”
+que es el encargado de comunicarse con la base de datos. El bot utiliza una base de datos,
+también paralela, de sqlite. Esta base de datos guarda información que no interesa a la
+aplicación principal de Decide (como estados por los que pasa el bot, token del chat de
+Telegram para la identificación del usuario, entre otras).
+
+### Enumeración de cambios
+
+En la siguiente enumeración, se incluirán específicamente los cambios que ha realizado el
+equipo de desarrollo para el proyecto, incluyendo cambios funcionales y no funcionales.
+
+1. Creación de plantilla index y menú de navegación utilizando estilos de Bootstrap
+2. Refactorización de métodos de autenticación con nuevas comprobaciones
+3. Creación de plantillas de login, registro y perfil del usuario
+4. Creación de plantillas para lista de votaciones y mejora del estilo de la cabina
+5. Añadido proceso guiado de votación más intuitivo para el usuario
+6. Refactorización del código de la cabina añadiendo opciones multiples
+7. Creación de 0 de bot de Telegram implementando la funcionalidad de la cabina
+8. Añadidas gráficas con los resultados de la votación
+9. Internacionalización completa de la página y traducción al inglés y español
+
+
+***
+
+
+## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción.
 
-### Entorno de desarrollo (800 palabras aproximadamente)
+
+***
+
+
+## Entorno de desarrollo (800 palabras aproximadamente)
 debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.
 
-### Gestión de incidencias (1.500 palabras aproximadamente)
+
+***
+
+
+## Gestión de incidencias (1.500 palabras aproximadamente)
 se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso.
 
 La gestión de incidencias debería contener explícitamente dos apartados. Uno de cómo se han gestionado la incidencias internas y otro el cómo se han gestionado y se ofrece protocolo para gestionar las incidencias externas tanto las recibidas como las que se reporten a otros subsistemas. Las internas son aquellas incidencias relacionadas con el propio equipo, las externas son aquellas que se gestionan con el resto de equipos del proyecto.
@@ -55,30 +198,317 @@ Céntrese en los aspectos particulares de su proyecto en concreto:
 * Elementos de las incidencias: prioridad, estado, tipo, roles
 * En este apartado sería ideal que pudiera tener un ejemplo de una incidencia que haya gestionado y que haya dado lugar a un proceso de depuración y cómo, usando el proceso definido, pudo solventarla.
 
-### Gestión del código fuente (1.500 palabras aproximadamente)
-se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto:
 
-* Guía de cómo y cuándo hacer commits: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías.
-* Usage model del repositorio: ¿cómo se gestiona el repositorio tanto del proyecto general como de su subproyecto?
+***
 
 
-### Gestión de la construcción e integración continua (1.500 palabras aproximadamente)
+## Gestión del código fuente (1.500 palabras aproximadamente)
+
+La gestión del código fuente se ha llevado a cabo mediante el software de control de versiones
+Git. El equipo en general se ha decantado por esta herramienta ya que es la más utilizada
+actualmente además de ofrecer un sistema de control de versiones distribuido. La elección de
+un sistema de control de versiones distribuido frente al uso de uno centralizado es
+principalmente para evitar conflictos a la hora de subir cambios, ya que el subequipo está
+conformado por 6 miembros y el proyecto en total cuenta con 4 subequipos, lo que da lugar
+hasta a 24 desarrolladores trabajando en el mismo proyecto. Esta elección, nos proporcionará
+una forma de trabajar mucho más cómoda a la hora de realizar integraciones con los demás
+subequipos.
+También, en el proyecto en general, se ha decidido usar como apoyo la plataforma Github,
+donde poder conectarse con los demás desarrolladores y mantener el proyecto en común.
+Gracias también, a varias funcionales que dispone Github, se ha tenido mayor facilidad a la
+hora de gestionar las tareas y las incidencias, con el uso de su herramienta de “Projects” y su
+sistema de “Issues”, lo que ha permitido una mejor comunicación tanto interna como externa.
+
+### Herramientas usadas por el equipo
+
+Además del uso del sistema online como conexión y vía de comunicación, algunos de los
+integrantes del equipo han usado diversas herramientas para la gestión del código fuente
+principalmente, aunque algunos miembros han realizado esta gestión usando la consola de
+comandos. Las principales herramientas utilizadas han sido:
+
+* Github Desktop: Se trata de una aplicación de escritorio que sirve como interfaz gráfica para
+realizar gestión del código. Es bastante rápida e intuitiva, lo cual facilita la tarea de subir código
+al repositorio.
+* GitKraken: Al igual que Github Desktop, se trata de otra interfaz gráfica. Esta es mucho más
+sofisticada ya que adicionalmente permite tener un mejor control de todas las ramas que
+existen en el repositorio.
+* Extensión de Pycharm: PyCharm es el IDE el cual posee una extensión que ofrece una interfaz
+gráfica, similar a las anteriores, en las que también se puede realizar un ágil control de
+versiones sin el uso de comandos.
+
+Se ha elegido usar generalmente una interfaz gráfica ya que esta simplifica mucho el trabajo
+de hacer commit o mandar cambios al repositorio, los elementos son más gráficos y
+conociendo el uso de comandos Git, estas aplicaciones sirven para simplificar la gestión del
+código.
+
+
+### Formato de los commits
+
+Para realizar commits se estableció una estructura común para todos los miembros del grupo
+Decide-Palkia. Este consenso se llevo a cabo para que el formato fuera homogéneo en todo el
+repositorio. Por otra parte, no se indicó el idioma en el que realizarlo, por ello, algunos
+optaron por hacerlo en inglés mientras se pueden observar otros hechos en español.
+El formato de los commits estuvo disponible para consultar en cualquier momento en la
+página principal de la wiki del repositorio que se encuentra a continuación: 
+https://github.com/Decide-Palkia/decide/wiki. El formato sigue el estándar Git Commit Msg y
+es el siguiente:
+
+`<type>(<scope>): <subject>`
+
+`<body>`
+
+`<footer>`
+
+Donde algunos de los posibles valores de type son:
+
+*  feat: Para indicar funcionalidades
+*  fix: Para correcciones
+*  docs: Para añadir cambios a la documentación
+*  style: Para cambios referentes al css y estilo de la aplicación
+*  refactor: Para refactorizaciones de código
+*  test: Para subida de nuevos tests
+*  chore: Para actualizar tareas pertenecientes al core de la aplicación
+
+Aportar un tipo es obligatorio a la hora de realizar commits. También se puede aportar
+opcionalmente un scope, el cual puede tomar los siguientes valores:
+
+*  init
+*  runner
+*  watcher
+*  config
+*  web-server
+*  proxy
+*  etc. (no es obligatorio que sea una de las anteriores)
+
+Como se dice, el scope no es obligatorio, al igual que el body o el footer. El subject al igual que
+el type deben proporcionarse obligatoriamente ya que se ha considerado que son indispensables para la comprensión del commit, por lo siempre han de aportarse.
+Aún habiendo aplicado reglas muy concretas de realización de commits, algunos no siguen esta estructura, aunque estos pertenezcan a una minoría.
+
+En cuanto a la frecuencia de la realización de commits, no se ha estandarizado nada en el grupo común de la aplicación. En el equipo de desarrollo en particular tampoco se ha seguido ningún estándar pero se determinaron varias pautas dependiendo del contenido del commit:
+
+*  Funcionalidades. Cada miembro del equipo trabajo exclusivamente en sus
+funcionalidades, las cuales estaban perfectamente definidas como puede verse en el
+apartado de Issues de Github. Un miembro debía realizar un commit cada vez que
+obtuviese un incremento funcional de su tarea. Este incremento no debía estar
+obligatoriamente probado (aunque si se recomendaba) en el caso de que no se suban 
+los cambios al repositorio remoto. Solo se podían subir cambios en el caso de obtener
+un incremento funcional testeado.
+
+*  Correcciones. En el caso de la reparación de fallos, el commit con el arreglo
+nuevamente probado debía realizarse y subirse tan pronto como fuese posible. De
+manera general, se pedía a los miembros del grupo de cabina que si se reportaba un
+fallo relacionado con una funcionalidad que el perteneciera, se tardase menos de 24
+horas en realizar un commit con la reparación del mismo.
+
+También cabe mencionar, que como medida preventiva para que el repositorio no recibiera demasiados commits innecesarios, se estableció que ningún miembro podría hacer más de 5 commits al día. Este número de commits solo podría ser sobrepasado en el caso de que los commits fuese para realizar corrección de errores
+
+### Gestión del repositorio
+
+El repositorio utilizado para la gestión del código de Decide-Palkia ha sido común para todos los equipos de los subsistemas. Esta decisión se tomo antes del comienzo del desarrollo dado a que todos los equipos tenían pensado realizar una integración del sistema final, por lo que era coherente que todos los miembros tuviesen acceso al repositorio común y saber en que estado se encontraba el avance de todos los equipos.
+
+Debido a que el repositorio del proyecto debía compartirse entre más de 20 desarrolladores, se tomaron varias medidas en su uso para evitar conflictos, además de estableces una pequeña jerarquía.
+El repositorio tiene las ramas principales de master y develop que no deben usarse por ningún miembro individualmente. Estas ramas solo han sido utilizadas durante reuniones celebradas por los coordinadores de cada uno de los subgrupos. En estas reuniones, solo alguno de ellos podía realizar operaciones con ellas.
+
+Adicionalmente, el repositorio tendrá varias ramas por cada uno de los grupos que estarían identificadas por el nombre del subsistema. La única condición para poder crear una rama nueva es que esta sea distinguible para los demás subgrupos. Fuera de esta condición, la labor de gestión de ramas queda a cargo de cada subgrupo en particular. Desde el grupo de cabina, se decidió utilizar GitFlow para la gestión de las ramas del repositorio. El uso de GitFlow se ha intentado llevar acabo creando una rama principal acompañada de varias ramas para cada una de las funcionalidades que el grupo tenía que desarrollar. Las ramas del grupo siguen el siguiente patrón en todos los casos: 
+
+`booth-<tipo>/<subtipo>`
+
+Donde tipo se refiere al tipo de contenido que tiene esa rama (pudiendo ser integración,
+funcionalidad, etc…) y subtipo sirve en general para definir que funcionalidad contiene la
+rama. Por ejemplo:
+
+`booth-feature/votingbooth`
+
+Viene a referirse a la rama del equipo de cabina que está dedicada a la funcionalidad de la
+cabina de votación.
+La rama equivalente a master en este caso se ha designado como: **booth-principal**.
+
+A diferencia de la gestión conjunta, los miembros de cabina si pueden utilizar la rama principal de la misma, pero generalmente, cualquier acción sobre esta es revisada por el coordinador del equipo o se realiza con el consentimiento de este.
+
+También cabe destacar el uso de otras funcionalidades de Github disponibles en el repositorio, como el uso de las Issues. Para las tareas y creación de Issues se ha definido que cada uno de los grupos sea propietario de un “Project” el cual tiene que tener un nombre siguiendo el patrón `Decide-Palkia-<Nombre subsistema>`. Una vez creado este grupo, si se quiere generar una Issue, el grupo debe asignársela al Project que lleva su nombre. Esto se realiza para que cada uno de los grupos puedan utilizar las Issues propias de manera sencilla y ordenada.
+
+También, se han creado etiquetas de Github para distinguir cada una de las Issues, así podemos ver etiquetas como “booth” o “voting” asignadas a las Issues de cada grupo.
+
+
+
+***
+
+
+## Gestión de la construcción e integración continua (1.500 palabras aproximadamente)
 Se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto:
 
 * Proceso de integración continua que usa
 * Herramientas que está usando para dar soporte a ese proceso
 * Cuáles son los (al menos) 5 indicadores de calidad de los builds que ha utilizado para guiar su proceso. De detalles sobre este aspecto.
 
-### Gestión de liberaciones, despliegue y entregas (1.500 palabras aproximadamente)
-Se explicarán los procesos, técnicas y herramientas para la gestión de las liberaciones, despliegue y entregas del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto:
 
-* Proceso definido para las liberaciones con un apartado explícito de cómo ha elegido la licencia de software para su proyecto
-* Proceso definido para el despliegue
-* Proceso definido para las entregas
-* Política de nombrado e identificación de los entregables
+***
 
-### Ejercicio de propuesta de cambio
-se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
 
-### Conclusiones y trabajo futuro
-se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
+## Gestión de liberaciones, despliegue y entregas
+
+En este apartado se explicarán los procesos, técnicas y herramientas para la gestión de las liberaciones, despliegue y entregas del proyecto desarrollado. 
+
+### Gestión de liberaciones
+
+La liberación del software consiste en la distribución de una versión inicial o actualizada de un producto de software, es decir, se trata de las versiones funcionales y acabadas del proyecto que se hacen públicas. 
+
+Se ha decidido realizar la liberación del proyecto ya en fase de producción, para poder ofrecer una visión completa de todos los módulos del proyecto funcionando de forma conjunta y así ofrecer una imagen externa del proyecto controlable y unificada. 
+
+Para poder realizar la liberación de forma adecuada se han seguido una serie de pautas dividiendo el proceso de liberación en tres grandes fases:
+
+* Estudio y análisis previo 
+* Selección de la licencia 
+* Preparación del código para la distribución 
+
+__Estudio y análisis previo__
+
+En esta fase se procede a analizar y estudiar las características del software en cuestión, teniendo especial cuidado en temas legales como puede ser la autoría. En el caso de nuestro proyecto este tema no representa mayor dilema, puesto que todos los desarrolles somos estudiantes de la asignatura y no hay problemas con los derechos. 
+
+En esta fase también se procede a identificar los distintos componentes presentes en el software y las licencias que se emplean o emplearán de estos para el completo desarrollo del proyecto. En el caso de nuestro proyecto se han empleado licencias de PostgreSQL, Datagrip, VS code, Virtual Box, licencia BSD de Django, Postman, Ubuntu, Chrome y Firefox. 
+
+__Selección de la licencia__
+
+La elección de la licencia para nuestro producto es un tema importante ya que una licencia es el contrato que existe entre aquel que posee los derechos de autoría y la entidad que está adquiréndolo.  
+
+Es necesario antes de poder distribuir el software analizar qué licencia es la más idónea de acuerdo a los intereses finales del sujeto interesado en la liberación para el modelo de negocio a desarrollar, teniendo en cuenta que hay varios tipos de licencias que se pueden ofrecer, en nuestro caso barajamos las siguientes: 
+
+- Licencias de Software Libre con protección Copyleft: Con este tipo de licencia se ofrece al consumidor el código fuente original; y además, se le otorga la facultad de usarlo, modificarlo y distribuirlo (con o sin modificaciones). Al estar protegidas con copylefts los programadores que quieran redistribuir el código deben seguir los lineamientos y restricciones que les hayas impuesto. El hecho de ser libre no implica que sea gratuito; además, tampoco significa que esté exento de regulaciones legales.  
+
+- Licencias GPL (Licencia Pública General Reducida de GNU): Es un ejemplo de software libre con protección copyleft; sin embargo, sus términos le permiten integrarse con módulos de software no libre y también poderse comercializar. Ya que está licencia declara de forma explícita que cualquier obra con licencia GPL puede ser vendida a cualquier precio o distribuida gratuitamente; dando así libertad a las empresas para beneficiarse con el uso de su extenso acervo de librerías; o bien, seguir aportando más software gratuito a la comunidad. 
+
+- Licencia de Software Propietario: Se trata de una clasificación donde el autor del proyecto limita los derechos de copia, modificación y redistribución de su proyecto. Y en caso de que el usuario final desee llevar a cabo cualquiera de estas acciones, requiere del pago de una cierta cantidad al autor/autores para tener derecho a hacerlo. 
+
+- Licencia de Software Comercial: Se le otorga este tipo de licencia a todo aquel software desarrollado con intenciones de ser comercializado. Y bien, podría por esta condición ser fácilmente confundido con el software propietario. Sin embargo, existe software comercial que puede ser libre o propietario, así como existe software que no es libre y tampoco es comercial. 
+
+Después de valorar nuestros intereses y teniendo en cuenta que este software se ha realizado dentro de una asignatura de la universidad y sin ningún tipo de intención lucrativa hemos considerado más conveniente una licencia de software libre con copyleft, la cual se ha definido anteriormente. Al incorporar este tipo de licencia favorecemos a la comunidad de desarrolladores; esto, a través de la retroalimentación y colaboración entre programadores. 
+
+__Preparación del código para la distribución__
+
+Una vez que se ha analizado el software y se ha seleccionado la licencia más adecuada para nuestro proyecto, es necesario realizar los actos preparatorios encaminados a la posterior distribución.  
+
+En nuestro caso la preparación del código consiste en verificar el buen funcionamiento de todas las funcionalidades implementadas, asegurar su comprensión para los futuros programadores que utilicen el software, incluir la autoría y tras la primera liberación incluir en la cabecera de los modificados la modificación realizada, así como su fecha. 
+
+### Gestión de despliegue
+
+En este apartado definiremos el proceso seguido a la hora de realizar un despliegue de nuestro código. 
+
+Ante todo, hay que remarcar que el despliegue se realiza sobre un código ya probado y preferiblemente en el que se encuentren las todas las funcionalidades de todos los miembros del equipo operativas y testeadas.   
+
+El despliegue para producción se ha realizado mediante la plataforma de heroku, tal y como se ha impartido en la asignatura, teniendo antes que pasar una serie de pruebas a través del servicio de integración continua Travis CI.  
+
+En el caso de nuestro proyecto para el módulo de cabina, contamos con dos repositorios, uno para el código de Django, el cual compartimos con los demás módulos de decide para poder integrarnos; y otro para el desarrollo del bot de telegram. El despliegue se ha implementado de forma automática en ambos.  
+
+Cabe destacar que el proyecto ha sido realizado de forma que, en ambos repositorios se han obtenido como producto final dos ramas, una en la que se encuentra el proyecto operativo sin contemplar los aspectos pertinentes a la integración con los otros módulos, y otra en la que si se contemplan dichos requisitos. Dicho esto, para el despliegue sin contemplar integración es necesario hacer push en el repositorio de decide desde la rama booth-principal, en el caso de realizar el despliegue con integración es necesario realizar el push desde la rama booth-integration. En el caso del repositorio del bot al igual que en decide el despliegue se realiza de forma automática al hacer push en la rama develop (sin integración) y en master (con integración). 
+
+### Gestión de entregas
+
+En este apartado definiremos el proceso seguido a la hora de realizar entregables del proyecto. Los entregables requeridos en la asignatura son: el diario del grupo, la documentación y el código. 
+
+ Los entregables mencionados anteriormente serán entregados para su evaluación por parte del profesorado de la asignatura a través del repositorio creado en github para el grupo de Decide-Palkia, y en el apartado de wiki serán incluidos el diario del grupo y la documentación. 
+
+Con respecto a la elaboración del diario del grupo se han ido recopilando las diferentes actas de las reuniones realizadas por el equipo de desarrollo del proyecto a lo largo del proceso de realización del producto. Dichas actas se agregarán en el apartado de la wiki correspondiente siguiendo una política de nombrado con el siguiente esquema: **ACTA AÑO-ID (DÍA-MES-AÑO).**  
+
+Con respecto a la documentación se ha seguido la directiva de dividir los diferentes apartados que la conforman entre los miembros del equipo para optimizar y agilizar su elaboración, aunque siempre se cuenta con la validación de los otros integrantes del equipo para catalogarla como documentación definitiva. Una vez completada será añadida al apartado de la wiki correspondiente siguiendo la estructura y el nombrado propuesto por la asignatura. 
+
+Finalmente, con respecto a la elaboración del código, se ha seguido una estructura basaba en la división de los incrementos funcionales entre el equipo. Todo el proceso de elaboración del código se puede observar a través de los diferentes commits realizados en los repositorios de git, los cuales siguen la siguiente política de nombrado <type>(<scope>): <subject>. 
+
+Al respeto del contenido de la wiki se establece que cada módulo de decide tendrá un apartado con su respectivo nombre, desde el que se accederá a la documentación y el diario elaborado por cada módulo. El código se encuentra en el repositorio de Decide-Palkia de forma conjunta, aunque cada equipo ha nombrado las ramas con su código propio de forma que lo primero que se ve el nombre del módulo al que pertenece, siguiendo la siguiente nomenclatura: <NombreDelMódulo>-<principal/feature/”otro”>/<NombreDeLaSubrama>.
+
+
+***
+
+
+## Ejercicio de propuesta de cambio
+Como equipo de cabina hemos trabajado en dos proyectos diferentes: 
+
+* Bot para Telegram. 
+
+* Decide. 
+
+Los procedimientos para implementar un cambio son muy similares en ambos proyectos, con ligeras diferencias por contar con un framework más complejo en Decide, como es el caso de Django. En este caso realizaremos un cambio en el Bot e iremos comentando las diferencias más significativas que existen respecto a si estuviéramos implementando un cambio en Decide. Como pasos comunes podríamos mencionar los siguientes, que posteriormente veremos con más detenimiento: 
+
+1. Crear una issue del incremento. 
+
+1. Crear una nueva rama a partir de la rama principal del desarrollo. 
+
+1. Configurar un entorno virtual. 
+
+1. Realizar el incremento. 
+
+1. Diseñar e implementar tests de la nueva funcionalidad. 
+
+1. Probar el incremento. 
+
+1. Integrar la rama con la principal del desarrollo. 
+
+1. Hacer push para correr las pruebas en travis y que se ejecute el despliegue automático en Heroku. 
+
+1. Probar el incremento en producción. 
+
+1. Cerrar la issue. 
+
+### Propuesta: Implementar un `/help` en el bot
+
+Es muy común que un Bot de Telegram implemente un comando de ayuda, el cuál no es más que una guía para el usuario. Actualmente nuestro Bot solo cuenta con los comandos: 
+
+* `/start` para inicarlo 
+
+* `/login` para inicar el proceso de inicio de sesión con Decide 
+
+* `/vote` para iniciar el proceso de votación. 
+
+* Un comando secreto que se puede configurar en el archivo data.json hacer un drop de la base de datos. 
+
+Por ello, vamos a implementar en este ejercicio un `/help`. Este incremento se va a desarrollar únicamente para este ejercicio y lo haremos tomando de base la versión del Bot que tenemos funcional para el Decide original, integrando el cambio en develop, por lo que el comando `/help` solo estará disponible en el Bot básico. 
+
+__1. Crear una issue del incremento__
+
+Como punto de partida creamos una issue indicando el desarrollo a realizar, intentando siempre que la información aportada sea lo más detallada posible. 
+
+
+
+***
+
+
+## Conclusiones y trabajo futuro
+
+Para terminar, se llevará a cabo una conclusión final de cómo hemos conseguido como grupo y organización que el trabajo funcionase de manera correcta y organizada, y del trabajo realizado y de todas las horas de investigación que se han empleado en que este proyecto funcione junto con todos nuestros incrementos, a la vez que se mostrarán algunas mejoras que pensamos para los módulos de cabina y visualización. 
+
+Este trabajo ha supuesto una experiencia que, de no cursar esta asignatura, no hubiéramos podido obtener y que será de ayuda para nuestro futuro laboral, ya que nos entregaban un proyecto funcional, pero del cual no conocíamos nada, únicamente para lo que servía, poder votar online. 
+
+Esta premisa nos será bastante familiar cuando nos tengamos que integrar en el equipo de alguna empresa cuando entremos en el mundo laboral, así que, con sus más y sus menos, es algo con lo que no nos sorprenderá tanto ni nos dejará tan perdidos. 
+
+También el hecho de el proyecto fuese ya funcional, y que nuestra labor fuese, “simplemente”, añadirle más funcionalidades e incrementos, no es algo que se vea en los anteriores años pues normalmente lo que hemos hecho en la carrera, o eran proyectos desde cero, o solo entender el funcionamiento de algoritmos aislados o implementar funcionalidades pero que no habían enseñado con anterioridad, lo que ha supuesto bastantes horas de entender el código y buscar ideas o de como implementarlas por Internet, que nos servirá para mejorar aún más nuestra faceta “autodidacta”. 
+
+Además hay que mencionar que en esta asignatura se hacía bastante hincapié, en que todo debería de estar muy bien organizado: crear issues, asignarlas, reportar bugs o errores, realizar commits con un estilo y una platilla predeterminada. Cosa que anteriormente no se nos hacía tanto énfasis en ello. Esto ayuda a que cualquier persona, que por ejmplo: 
+
+* Que quiera ponerse al día con el trabajo de los demás, pueda ver los commits realizados y así saber con exactitud qué es lo que implementa ese commit, debido al patrón que hemos seguido y a la descripción que debíamos realizar. 
+
+* Que quiera conocer cuáles han sido los errores o bugs encontrados en el proyecto y como se han solucionado 
+
+Estos pasos nos sirven para aprender a seguir un patrón y no escribir commits de cualquier cosa ni escribirlos con algo que no tenga nada que ver con lo que se está subiendo, cosa que también se nos exigirá en un futuro. 
+
+Para finalizar, una de las cosas que más nos ayudará es la integración con otro grupo, con el cual no tenemos nada en común, aparte del mismo proyecto. 
+
+Esto hace que nos tengamos que poner de acuerdo con otro equipo y tener que adaptar nuestras ideas a las suyas, realizar reuniones con ellos y así ponernos de acuerdo en los diferentes campos y zonas del código que se pisan o se complementan. 
+
+Esto nos ayuda a ver que no solo podemos seguir las ideas que tenemos inicialmente, sino habrá que modificarlas o desecharlas, por el bien del grupo o de la organización, dándonos a entender que nuestro código debe ser flexible y tolerante a cambios en su diseño y estructura. 
+
+
+En esta parte del documento nos centraremos en diferentes incrementos o cambios, que los alumnos de años posteriores puedan realizar y creemos que son interesantes: 
+
+* Con respecto al Bot de Telegram que tenemos integrado, se han pensado dos incrementos: 
+
+  * Uno de ellos es implementar un nuevo comando, que, al ejecutarlo, el Bot nos muestre todas las votaciones a las cuales el usuario que esta interaccionando con el Bot, tiene acceso y así poder elegir la votación que el usuario crea oportuna. 
+
+  * El segundo de los incrementos sería añadir un segundo comando nuevo, `/help`, con el que el Bot nos muestre todos los comandos que el usuario puede realizar, facilitando aun mas su uso para cualquier persona mas ajena al tema del uso de Bots. Este ejemplo específico, ha sido explicado mas arriba como uno de las propuestas de cambios. 
+
+* Una vez finalizado con los incrementos con el Bot, ahora se comentará otro incremento que esta relacionado con todo el tema de Login y Register con el que alguno de nuestros compañeros ha estado trabajando. El incremento consiste en que el usuario que lo prefiero, puedo realizar el registro y el login usando su cuenta de Google o Facebook, facilitándole y ahorrándole tiempo a la hora de entrar en la página. 
+
+* Para finalizar, el último incremento que se comentará será al módulo de visualización, ya que, aunque el módulo que tiene asignado el grupo es cabina, uno de nuestros compañeros ha estado trabajando sobre este. El incremento consiste en la introducción de gráficos que mostrasen más datos, debido a que los datos existentes únicamente son del numero de votos. Por ejemplo, que se pueda saber cuál es la opción mas votada por edad o por regiones. También alguna opción que permita, si tienes una cuenta de Facebook o Twitter asociada, poder compartir dicho gráfico en estas redes sociales. 
+
+
+
+
+***
