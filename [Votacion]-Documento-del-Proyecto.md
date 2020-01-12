@@ -119,6 +119,25 @@ Anteriormente, ya se ha hecho referencia a la gestión del código fuente, el us
 
 Para la gestión de los commits, se ha seguido el siguiente esquema:
 
+`<type>(<scope>): <subject>`
+
+### scope
+* init
+* runner
+* watcher
+* config
+* web-server
+* proxy
+* etc.
+
+### type
+* feat (new feature)
+* fix (bug fix)
+* docs (changes to documentation)
+* style (formatting, missing semi colons, etc; no code change)
+* refactor (refactoring production code)
+* test (adding missing tests, refactoring tests; no production code change)
+* chore (updating grunt tasks etc; no production code change)
 
 Por último, la base de datos ha sido gestionada mediante la herramiente DBiever, que proporciona una interfaz gráfica de la base de datos de PostgresSQL
 
