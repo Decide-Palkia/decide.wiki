@@ -20,7 +20,7 @@ Total de reuniones: 9
 Total de reuniones presenciales: 3  
 Total de reuniones virtuales: 6  
 Total de tiempo empleado en reuniones presenciales: 2 horas  
-Total de tiempo empleado en reuniones virtuales: 15 horas  
+Total de tiempo empleado en reuniones virtuales: 5 horas  
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 [Acta1](https://github.com/Decide-Palkia/decide/blob/postproc-actas/actas/Acta_13_11_2019_postprocesado.pdf)  
