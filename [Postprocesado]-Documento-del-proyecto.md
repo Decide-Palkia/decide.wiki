@@ -231,3 +231,33 @@ El proceso sería el siguiente:
 7. Por último, si el problema ha sido solucionado con éxito, se cerrará la Issue, escribiendo al final un comentario que describa un poco la solución tomada para arreglar el fallo.
 
 Al no existir integración de momento con ningún otro subsistema, no se pueden ver ejemplos de como se desarrollaría el proceso de esta Issue.
+
+# Conclusiones y trabajo futuro
+
+En este proyecto, tras haber completado la entrega a tiempo, se pueden obtener bastantes conclusiones a nivel de equipo y a nivel de proyecto.
+
+## Empecemos por las de nivel de equipo:
+
+Como conclusiones posibles a nivel de equipo podemos destacar el buen ambiente que ha existido entre los miembros del grupo, aunque al principio no nos conocíamos muy bien todos los integrantes el trato entre nosotros ha sido excepcional y no ha surgido ningún tipo de problema. También es importante nombrar la ayuda entre los miembros, si alguno tenía algún tipo de problema siempre podía preguntar por el grupo o en persona que alguien le iba a intentar ayudar como pudiese. 
+Por otro lado, en un principio existieron problemas de organización, ya que no sabíamos muy bien por dónde empezar ni cómo hacerlo, esto produjo un retraso en el comienzo del desarrollo del proyecto. 
+
+En el momento de empezar a trabajar, se asignaron tareas tanto de documentación como de implementación a los miembros del grupo, para ello usamos Trello, y así tener un pequeño control de como avanzaba el proyecto, algo que nos ayudó para que cada miembro tuviese claro que tenía que hacer en todo momento. Podemos catalogar esto como un aspecto positivo.
+Como conclusión final el equipo ha trabajado correctamente y ha abordado el proyecto de la forma más completa posible.
+
+## Ahora hablaremos sobre las conclusiones a nivel de proyecto:
+
+A nivel de proyecto podemos destacar que se entrega el proyecto acabado funcionando correctamente y se puede desplegar en Heroku sin ningún problema.
+
+Por otro lado, es importante destacar la falta de integración con otros subsistemas debido a la falta del subsistema de “Mixnet”, el cual no lo cogió nadie, que es el que llamaría al nuestro para poder realizar el post procesado de los votos.
+La conclusión general es que el proyecto tiene un buen acabado ya que todas las implementaciones funcionan correctamente y tienen bastantes tests de pruebas, lo que hace que el trabajo haya sido completo, pero nos mal sabor de boca el no haber podido integrarnos con otros grupos de Decide/Palkia.
+
+## MEJORAS
+
+Por último, tenemos un apartado de mejoras para futuros proyectos, tratando de las cosas que no han ido tan bien y que deberían mejorarse en futuros trabajos/entregas.
+
+Como mejora principal podemos destacar la mala organización al principio del proyecto para realizar las primeras tareas, no debería pasar algo así ya que produce un retraso considerable a la hora de llevar a cabo la implementación ya que nos vemos más justos de tiempo para la entrega final.
+
+Además, es importante recordar el mal nombramiento de ramas en algunos casos a la hora de crearlas, ya que había miembros que no tenían claro el patrón que había que seguir. Esto produjo cierto descontrol ya que no se sabía a ciencia cierta de donde había salido esa rama ni para que servía concretamente.
+
+Por último, comentar la falta de integración con otros subsistemas debido la falta del subsistema “Mixnet”, que no fue asignado a ningún grupo de “Decide/Palkia”.
+
