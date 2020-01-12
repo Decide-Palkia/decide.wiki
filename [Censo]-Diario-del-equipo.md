@@ -86,4 +86,4 @@ La gestión del código es algo primordial a la hora de desarrollar la funcional
 * Conclusiones
 Se va a simular un repositorio dentro del repositorio de la organización: la rama “census-feature” será, de forma interna, la conocida rama “develop” habitual. De esta forma, toda la funcionalidad que se implemente en esa rama debe de cumplir con los requisitos típicos de una rama “develop” convencional (el código debe de ser funcional, versión considerablemente estable…). Por otro lado, Para cada incremento que se vaya a realizar, se creará una rama “census-nombreFuncionalidad”, donde “nombreFuncionalidad” será el nombre de la funcionalidad que se vaya a realizar. Estas ramas, cada vez que posean la funcionalidad terminada y probada, se incorporarán a la rama “census-feature” mediante un “git merge”.
 
-Cada funcionalidad, bug o tarea a desarrollar en el proyecto será correctamente descrita en una issue. Poseerá mínimo el label “census”.  
+  Cada funcionalidad, bug o tarea a desarrollar en el proyecto será correctamente descrita en una issue. Poseerá mínimo el label “census”.  
