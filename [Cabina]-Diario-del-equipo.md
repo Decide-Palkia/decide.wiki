@@ -62,7 +62,7 @@ Diario del equipo de Cabina. Se recopilará el seguimiento de las reuniones que 
 * Asistentes: Todos los miembros del equipo. 
 * Acuerdos tomados: 
   * Acuerdo 2020-02-01: Realizaremos 4 despliegues automáticos en Heroku mediante Travis. 
-    * Respositorio decide-telegram-bot: Ramas develop (sin integración) y master (con integración). 
-    * Respositorio decide: Ramas booth-principal (sin integración) y master (con integración). 
+    * Respositorio decide-telegram-bot: Ramas develop (sin integración), y develop-integration y master (con integración). 
+    * Respositorio decide: Ramas booth-principal (sin integración), y booth-integration y master (con integración). 
 
 * Otros: Comentamos nuestros avances en los incrementos y nos ayudamos en las respectivas dificultades. 
