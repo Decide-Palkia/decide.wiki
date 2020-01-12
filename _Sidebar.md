@@ -2,4 +2,4 @@
 
 [Censo](https://github.com/Decide-Palkia/decide/wiki/%5BCenso%5D--Portada)
 
-[Votación](https://github.com/Decide-Palkia/decide/wiki/%5BVotacion%5D--Portada)
+[Votación](https://github.com/Decide-Palkia/decide/wiki/%5BVotacion%5D-Portada)
