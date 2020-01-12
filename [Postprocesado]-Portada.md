@@ -14,4 +14,5 @@
 * Ugarte Ruíz, Alejandro
 
 # Enlaces de interés:
-
+*[Documento del proyecto](https://github.com/Decide-Palkia/decide/wiki/%5BPostprocesado%5D-Documento-del-proyecto)
+*[Diario del equipo](https://github.com/Decide-Palkia/decide/wiki/%5BPostprocesado%5D-Diario-de-equipo)
