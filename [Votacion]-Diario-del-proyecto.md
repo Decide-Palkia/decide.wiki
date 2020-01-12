@@ -84,7 +84,12 @@ _Asistentes:_ Todos los miembros.
 
 _Conclusiones:_
 
-Reunión en la que se han visto los progresos de Decide y se ha acordado tenerlos todos resueltos para el dia 7/01/2020
+Reunión en la que se han visto los progresos de Decide y se ha acordado tenerlos todos resueltos para el dia 7/01/2020. Se han repartido las tareas a cada miembro:
+- Juan María Lorenzo Pérez: Validar datos del csv (asegurar el mínimo de candidatos por provincia y asegurar que han pasado un proceso de primarias)
+- David Campaña Álvarez: Crear archivos csv válidos y de partidos reales (podemos, psoe, pp y vox), validar los datos del csv (proporción género, máximo de candidatos y número de candidatos a presidencia), crear vista de información de una votación y poder copiarla.
+- Ángel Delgado Luna: Terminar de crear el modelo de candidato y candidatura (añadir restricciones, por ejemplo) y vista de ver la información de una votación (junto a David).
+- Manuel Cecilio Pérez Gutiérrez: Mejorar la interfaz de crear la votación y la del admnistrador
+- Antonio Cárdenas Luque: Junto a manu, hacer más amigable la interfaz del administrador y la de crear votaciones.
 
 ## Acta 7/12/2020 – Reunión para ver si se ha hecho todo lo que se mando en invierno y que quedaría
 **Tema:** Conclusion trabajo
@@ -92,6 +97,6 @@ _Asistentes:_ Todos los miembros.
 
 _Conclusiones:_
 
-Reunión en la que hemos revisado los incrementos acordados en la reunión del dia 21/12 y hemos concluido que habíamos estimado mal la complejidad de los incrementos por lo que no se han desarrollado las líneas suficientes de código. Se ha acordado realizar dos incrementos más:
-* Descripción de votación con Mark Down
-* Modulo de planificador de votaciones
+Reunión en la que hemos revisado los incrementos acordados en la reunión del dia 21/12 y hemos concluido que habíamos estimado mal la complejidad de los incrementos por lo que hay algunos integrantes que no han desarrollado las líneas suficientes de código. Se ha acordado realizar dos incrementos más:
+* Descripción de votación con Mark Down. Asignado a Juan María Lorenzo Pérez.
+* Modulo de planificador de votaciones. Asignado a Ángel Delgado Luna.
