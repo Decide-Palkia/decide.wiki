@@ -42,6 +42,8 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 ***
 ### Evidencias commits y lineas de código
 _En número de commits difiere con los estipulados ya que GitHub Insights no tiene encuenta los merge entre ramas_
+
+
 ![Commits y LoC DavCamAlv](https://i.imgur.com/XlcwKbo.jpg)
 ![Commits y LoC AntCarLuq](https://i.imgur.com/hWvgiQg.jpg)
 ![Commits y LoC AncDelLun](https://i.imgur.com/ByZ157k.jpg)
