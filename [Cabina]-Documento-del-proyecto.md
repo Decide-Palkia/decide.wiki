@@ -46,7 +46,7 @@ Después de este resumen mas general, se mostrará a continuación una tabla don
 | Gil Baeza, David | 80 | 41| 589 | 8 | 15 | 1. Base del Bot de junto a la implementación del login a través de él 2. Integración de la nueva votación con el Bot |
 | González Code, Julián | 35 | 15 | 584 | 0| 5 | 1. Internacionalización de decide 2.Unificación del idioma usado en decide |
 | López Vázquez, Vicente | 32 | 5 | 206 | 3 | 5 | 1. Elaboración de gráficos para mostrar los resultados de las votaciones |
-| TOTAL | 323 | 125 | 2499 | 23 | 47 | 12 |
+| TOTAL | tHH | tXX | tYY | tZZ | tII | Descripción breve |
 
 * David Gil: He medido las líneas de código usando el comando de git: "git log --author="<author>" --oneline --shortstat", sumando todas las inserciones realizadas por mí en los commits en las ramas master de los dos repositorios. Esto suma 689, que eliminado 100 líneas por dejar un margen, serían 589.
 
@@ -238,10 +238,11 @@ bot, provocó un trabajo secuencial, pero tuvo la ventaja de que los desarrollad
 * ### Gonzalez Conde, Julián
 | Programa usado | Versión | Porqué se ha empleado | Orden |
 |---|---|---|---|
-| Ubuntu bash | 18.04 | Herramienta descargada desde Microsoft Store usada como máquina virtual para arrancar y ejecutar pruebas en local  | 1 |
-| PyCharm Professional | 2019.2.5 | IDE usado para realizar los incrementos por su usabilidad, potencia e integración con git | 2 |
-| Google Chrome | 79.0 | Navegador usado para todas las pruebas de usuario realizadas  | 3 |
-| Docker Desktop | 2.1.0.4 | Instalado en Windows 10 Pro para algunas pruebas realizadas  | 4 |
+| Virtual Box | 6.0.12 | Herramienta para crear una máquina virtual donde dejar el entorno de desarrollo.  | 1 |
+| Ubuntu | 19.04 (64 bits) | Es el sistema operativo recomendado para todos los alumnos en las clases de prácticas| 2 |
+| Google Chrome | 79.0 (64 bits) | Navegador donde se han realizado todos los test | 2* |
+| Visual Studio Code | 1.41.1 (64 bits) | Se ha utilizado como entorno de desarrollo de todas las funcionalidades asignadas  | 3 |
+| Github Desktop | 2.2.4 (64 bits) | Interfaz gráfica utilizada para simplificar la gestión del código fuente del repositorio | 4 |
 
 * ### López Vázquez, Vicente
 | Programa usado | Versión | Porqué se ha empleado | Orden |
