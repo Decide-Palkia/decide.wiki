@@ -11,9 +11,9 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 |---|---|---|---|---|---|
 | Batista Núñez, Francisco | 68| 45| 200| 6| Capacidad para exportar censos en formato xlsx y navegabilidad del módulo censo en la web | Capacidad para exportar censos en formato xlsx y navegabilidad del módulo censo en la web |
 | Ferrete Molle, José Antonio | 70| 13| 314| 15| Creación de vista para listado de censos, listado de censos, diseño vistas módulo censo, integración de diseño con el resto de módulos.| Descripción breve |
-| González Gutiérrez, Jose Manuel | HH | XX | YY | ZZ | II | Descripción breve |
+| González Gutiérrez, Jose Manuel | 65 | 11 | 370 | 7 | Creación de vista y listados. Creación de la función de eliminar | Descripción breve |
 | Maestre Rodríguez, Jose Manuel | 50 | 5 | 125 | 6 | Creación de funcionalidad de exportar datos del censo a formatos CSV y PDF | Descripción breve |
-| Martínez Rojas, Antonio | HH | XX | YY | ZZ | II | Descripción breve |
+| Martínez Rojas, Antonio | 61 | 3 | 250 | 1 | Creación de la función añadir y clonar censos | Descripción breve |
 | TOTAL | tHH | tXX | tYY | tZZ | tII | Descripción breve |
 
 **Observaciones**: Algunos de los commits realizados por los integrantes del equipo no se han quedado reflejados en el repositorio debido a mala gestión de las ramas en momentos puntuales. Esto hizo que hubiera que revertir cambios y borrar ramas, teniendo que subir los cambios en un commit muchas veces realizados por otro miembro del equipo.
