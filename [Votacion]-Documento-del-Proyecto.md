@@ -121,7 +121,7 @@ Para la gestión de los commits, se ha seguido el siguiente esquema:
 
 `<type>(<scope>): <subject>`
 
-### scope
+**scope**
 * init
 * runner
 * watcher
@@ -130,7 +130,7 @@ Para la gestión de los commits, se ha seguido el siguiente esquema:
 * proxy
 * etc.
 
-### type
+**type**
 * feat (new feature)
 * fix (bug fix)
 * docs (changes to documentation)
