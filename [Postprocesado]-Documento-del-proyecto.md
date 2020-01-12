@@ -158,6 +158,26 @@ La integración de los cambios pasa por ir mergeando y probando las nuevas funci
 
 Una vez la rama principal es estable se mergea de la rama nuestra rama principal hacia develop y se pasan todos los test de todos los módulos. Si se requiere la implementación de nuevos test para ver como trabajan los módulos en su conjunto se implementarán.
 
+# Gestión de la construcción e integración continua
+
+## Herramientas utilizadas para la gestión de construcción e integración continua
+
+* Travis, que realiza una build del código siguiendo uno pasos dados en un archivo de configuración, que construye y prueba el código.
+* Codacy, que implementa métricas de calidad de código mediante Travis.
+* Heroku, para el despliegue en la nube.
+
+## Proceso de integración continua
+
+El proceso de integración continua comienza cunado un miembro del equipo hace commit a una de las ramas del proyecto. El proyecto tiene un archivo de configuración “.travis.yml” que contiene un script que utiliza Travis para realizar el build del proyecto. Este archivo de configuración define los servicios, los lenguajes y las versiones de estos, en este caso define de la versión 9.4 de PostgreSQL como servicio y la versión 3.6 de Python como lenguaje. Después crea y da permisos a un usuario de la base de datos que se va a utilizar para las pruebas, instala los requisitos del proyecto y la librería Codacy-coverage y por último pone en marcha todas las pruebas de todos los módulos del sistema y envía los datos a Codacy. Una vez que la build de Travis está marcada como “passed” el proyecto con cambio se despliega en Heroku.
+
+## Métricas de calidad de código
+
+* Código no usado: Eliminar completamente el código que no se estaba usando.
+* Código duplicado: Eliminar completamente el código duplicado.
+* Errores de código por indentación: No aumentar el número de errores por este 	motivo.
+* Cobertura del código por tests: Mantener, como mínimo, la cobertura inicial.
+* Complejidad ciclomática: Mantener, como mínimo, el valor inicial.
+
 # Entorno de desarrollo
 
 ## Herramientas utilizadas
