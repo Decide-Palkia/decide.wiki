@@ -48,7 +48,7 @@ Después de este resumen mas general, se mostrará a continuación una tabla don
 | López Vázquez, Vicente | 32 | 5 | 206 | 3 | 5 | Descripción breve |
 | TOTAL | tHH | tXX | tYY | tZZ | tII | Descripción breve |
 
-
+Una forma de controlar los commits que ha realizado un usuario es mediante el comando de git: "git log --author="<author>" --oneline --shortstat"
 
 ### Integración con otros equipos
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
@@ -58,7 +58,7 @@ También esta integrado el Bot con este módulo, pues desde el Bot se puede vota
 * Decide-Palkia-Censo: Como he comentado en el punto anterior, una de nuestras compañeras realizo el login, por tanto, se implementaron todos los nuevos campos en dicho formulario para que censo pueda recoger dichos datos de manera correcta y pueda asignarle las votaciones que dichos usuarios puedan realizar y por tanto que se muestren en la lista de votaciones.
 
 
-Todas las integraciones que se han llevado a cabo por nuestra parte, como añadir nuevos campos en los formularios y en el Bot y se han explicado en los párrafos de arriba, se han realizado en la rama de la organización “booth-integration”. 
+Todas las integraciones que se han llevado a cabo por nuestra parte, como añadir nuevos campos en los formularios y en el Bot y se han explicado en los párrafos de arriba, se han realizado en la rama de la organización “booth-integration” y en la rama "develop-integration" en el caso del Bot, en su propio repositorio. Las ramas de las integraciones finalmente se han mergeado en "master" en ambos casos. 
 
 Todos los cambios hechos para integrar, ya sean de nuestro módulo o de algún otro, estarán mergeados en la rama develop y por último, con todo hecho y testeado, en la rama master de la organización.  
 
