@@ -84,7 +84,7 @@ _Conclusiones:_
 Reunión en la que se han visto los progresos de Decide y se ha acordado tenerlos todos resueltos para el día 7/01/2020. Se han repartido las tareas a cada miembro:
 - Juan María Lorenzo Pérez: Validar datos del csv (asegurar el mínimo de candidatos por provincia y asegurar que han pasado un proceso de primarias)
 - David Campaña Álvarez: Crear archivos csv válidos y de partidos reales (podemos, psoe, pp y vox) y validar los datos del csv (proporción género, máximo de candidatos y número de candidatos a presidencia).
-- Ángel Delgado Luna: Terminar de crear el modelo de candidato y candidatura (añadir restricciones, por ejemplo) y vista de ver la información de una votación (junto a David).
+- Ángel Delgado Luna: Terminar de crear el modelo de candidato y candidatura (añadir restricciones, por ejemplo).
 - Manuel Cecilio Pérez Gutiérrez: Mejorar la interfaz de crear la votación y la del administrador
 - Antonio Cárdenas Luque: Junto a Manu, hacer más amigable la interfaz del administrador y la de crear votaciones.
 
