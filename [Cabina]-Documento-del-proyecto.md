@@ -385,12 +385,12 @@ También, se han creado etiquetas de Github para distinguir cada una de las Issu
 ## Gestión de la construcción e integración continua
 En este apartado se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto.
 
-###Gestión de la construcción 
+### Gestión de la construcción 
 La construcción gradual e iterativa de nuestro proyecto en el repositorio de Decide-Palkia ha sufrido varios cambios a lo largo del desarrollo del proyecto, ya que se considera como una nueva construcción o avance cada vez que se incorpora una nueva funcionalidad a la rama booth-principal o a la rama booth-integration, dependiendo si esa construcción se refleja con o sin integración. Aunque también hay que tener en cuenta que se van dando construcciones parciales en las ramas que después se mergean con las principales.   
 
 La construcción más significativa se da cuando una vez construidas en su totalidad las ramas de booth-principal y booth-integration, con todas las funcionalidades implementadas, se mergea la rama de booth-integration (que es la posee los elementos necesarios para la integración entre los diferentes equipos que componen decide-palkia) en develop y posteriormente en master. 
 
-###Gestión de la integración continua
+### Gestión de la integración continua
 Con respecto a la integración continua se ha llevado a cabo definiendo un proceso consensuado por parte de los diferentes módulos del proyecto decide. Este proceso consiste en la utilización de Travis CI, que es un servicio de integración continua alojado que se utiliza para construir y probar proyectos de software alojados en GitHub. 
 
 Gracias a la utilización de Travis CI podemos realizar integraciones automáticas del proyecto de forma frecuente para así poder identificar y detectar fallos lo antes posible, así como, se pueden realizar una serie de pasos y comprobar que se pasan todos los test de la aplicación antes de realizar un “build” de una versión del proyecto. 
@@ -408,7 +408,7 @@ Por otro lado, para implementar la integración continua con el bot de Telegram,
 
 Gracias a haber implementado esta estructura podemos ver que si las ramas están en buenas condiciones para integrarse con otras superiores o si en su defecto requieren de alguna mejora. 
 
-###Indicadores de calidad
+### Indicadores de calidad
 Durante las primeras sesiones de reunión llevadas a cabo con los distintos subequipos de Decide Palkia, se tomó la decisión de usar varios indicadores de calidad a la hora de realización de un build. A continuación, se especifica cada uno de los indicadores y que mide cada uno de ellos.  
 
 *Que no se encuentre código muerto 
