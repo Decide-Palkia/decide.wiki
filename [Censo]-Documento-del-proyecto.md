@@ -242,4 +242,13 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de las li
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
 
 ### Conclusiones y trabajo futuro
-se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
+El desarrollo del presente módulo ha servido al equipo para tener una visión realista de lo que significa trabajar en el desarrollo de un proyecto, ya que se han tenido que definir multitud de reglas y normas para la interacción con repositorio, tener reuniones formales, planear actuaciones y saber enfrentar situaciones de conflicto.
+
+Gracias al desarrollo de este proyecto, el equipo ha ganado experiencia en el desarrollo de un proyecto en una organización considerablemente grande, así como habilidades a nivel técnico, como puede ser el uso del framework Django, la herramienta de control de versiones Git, etcétera.
+
+El desarrollo del módulo de censo ha derivado en un incremento considerable, pero a continuación se listan un conjunto de mejoras que podrían realizarse como trabajo futuro:
+
+* Refactorización del código. Sería ideal refactorizar el código, puesto que la nomenclatura de los métodos no es la adecuada, ni de las variables. También la estructura en métodos directos, que podrían estar ubicados en clases en lugar de como se plantean actualmente en el código.
+* Creación de un "despachador" que unifique la exportación a distintos formatos, ya que actualmente, esta funcionalidad se lleva a cabo en 3 funciones distintas, en lugar de sacar "factor común".
+* Añadir un formulario de selección que permita qué datos exportar desde el censo.
+* Incluir un buscador para agilizar el proceso de buscar un censo concreto o un conjunto de censos.
