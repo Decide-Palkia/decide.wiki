@@ -32,7 +32,7 @@ Diario del equipo de Censo. Se recopilará el seguimiento de las reuniones que r
   * Francisco Batista Núñez
   * José Manuel Maestre Rodríguez
 
-* Puntos del dia:  
+* Puntos del día:  
   * Entorno de desarrollo que se va a usar a lo largo de la ejecución del proyecto.
   * Cómo se va a trabajar de forma grupal.
   * Cómo nos vamos a comunicar de forma interna.
@@ -52,8 +52,18 @@ Finalmente, se proponen varios canales (telegram, whatsapp, slack) y tipos de re
   * Se concluye con que el canal de comunicación será Telegram, mediante un grupo en el que estarán presentes los 5 integrantes del equipo. También se decide que el canal para las reuniones no presenciales será Jitsi. Finalmene, las reuniones presenciales se realizarán en la Escuela Técnica Superior de Ingeniería Informática.
 
 ## ACTA 2019-02
-* Asistentes: A, B, C
-* Acuerdos tomados:
-  * Acuerdo 2019-02-01: redacción del acuerdo
-  * ..
-  * Acuerdo 2019-02-NN: redacción del acuerdo
+* Asistentes: 
+  * José Manuel González Gutiérrez
+  * Antonio Martínez Rojas
+  * José Antonio Ferrete Molle
+  * Francisco Batista Núñez
+  * José Manuel Maestre Rodríguez
+
+* Puntos del día:  
+  * Integración con los demás equipos: Quien se encarga de coordinar nuestro equipo con el resto de equipos de la organización Decide-Palkia  
+
+* Discusión:  
+Debido a que nuestro equipo pretende integrarse con el resto de equipos, se necesita la figura de un coordinador, el cual será el encargado de comunicar nuestro equipo con el resto de equipos de la organización. Este será encargado de realizar las incorporaciones de las funcionalidades desarrolladas por nuestro equipo al resto, es decir, será el encargado de incorporar nuestras funcionalidades a la rama “develop” del repositorio de la organización, donde se encontrará una versión estable del proyecto Decide con las funcionalidades que hagan otros equipos de trabajo.   
+
+* Conclusiones:  
+Se decide que Francisco será el coordinador del equipo. Este tendrá que desempeñar las tareas anteriormente mencionadas, y también aquellas que surjan de forma conjunta entre equipos. 
