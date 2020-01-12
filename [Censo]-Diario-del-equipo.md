@@ -37,10 +37,10 @@ Diario del equipo de Censo. Se recopilará el seguimiento de las reuniones que r
   * Cómo se va a trabajar de forma grupal.
   * Cómo nos vamos a comunicar de forma interna.
 
-* Discusión
-Cada integrante del grupo tiene una forma de trabajar distinta, lo cual hace difícil consensuar un entorno de desarrollo que satisfagan las peticiones de todos los integrantes. Se proponen multitud de entornos, configuraciones y combinaciones de ellos.
+* Discusión:
+  Cada integrante del grupo tiene una forma de trabajar distinta, lo cual hace difícil consensuar un entorno de desarrollo que satisfagan las peticiones de todos los integrantes. Se proponen multitud de entornos, configuraciones y combinaciones de ellos.
 
-De forma grupal, se propone de forma consensuada el siguiente esquema de trabajo:
+  De forma grupal, se propone de forma consensuada el siguiente esquema de trabajo:
   * En primer lugar, se lleva a cabo el desarrollo de la funcionalidad, arreglo o mejora en el código.
   * Tras finalizar lo anterior, se probará de forma local la funcionalidad, y en caso de éxito, se realizará un despliegue aislado en docker para comprobar que efectivamente, la funcionalidad ha sido desarrollada de una forma desacoplada al equipo local del desarrollador
 Finalmente, se proponen varios canales (telegram, whatsapp, slack) y tipos de reunión (presencial, via skype/discord/teamviewer/jitsi), y se exponen pros y contras de cada uno de ellos, con el fin de llevar a cabo la comunicación interna del equipo.
