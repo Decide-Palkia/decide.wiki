@@ -383,12 +383,38 @@ También, se han creado etiquetas de Github para distinguir cada una de las Issu
 
 
 ## Gestión de la construcción e integración continua
+En este apartado se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto.
+
+###Gestión de la construcción 
+La construcción gradual e iterativa de nuestro proyecto en el repositorio de Decide-Palkia ha sufrido varios cambios a lo largo del desarrollo del proyecto, ya que se considera como una nueva construcción o avance cada vez que se incorpora una nueva funcionalidad a la rama booth-principal o a la rama booth-integration, dependiendo si esa construcción se refleja con o sin integración. Aunque también hay que tener en cuenta que se van dando construcciones parciales en las ramas que después se mergean con las principales.   
+
+La construcción más significativa se da cuando una vez construidas en su totalidad las ramas de booth-principal y booth-integration, con todas las funcionalidades implementadas, se mergea la rama de booth-integration (que es la posee los elementos necesarios para la integración entre los diferentes equipos que componen decide-palkia) en develop y posteriormente en master. 
+
+###Gestión de la integración continua
+Con respecto a la integración continua se ha llevado a cabo definiendo un proceso consensuado por parte de los diferentes módulos del proyecto decide. Este proceso consiste en la utilización de Travis CI, que es un servicio de integración continua alojado que se utiliza para construir y probar proyectos de software alojados en GitHub. 
+
+Gracias a la utilización de Travis CI podemos realizar integraciones automáticas del proyecto de forma frecuente para así poder identificar y detectar fallos lo antes posible, así como, se pueden realizar una serie de pasos y comprobar que se pasan todos los test de la aplicación antes de realizar un “build” de una versión del proyecto. 
+
+Cada vez que se realiza un push al repositorio, sea en la rama que sea, Travis CI está configurado automáticamente mediante el archivo travis.yml para instalar los requisitos necesarios especificados en el archivo requirements.txt, crear un usuario y una base de datos en PostgreSQL, realizar las migraciones pertinentes y correr los test de toda la aplicaión. Una vez acabados estos procesos se procede a la realización del “build”, el cual puede ser exitoso o no, para poder ver si el build ha resultado con éxito basta con mirar en el README.md del repositorio si se ha pasado:
+
 Se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto:
+![](https://i.imgur.com/cpjASA9.png)
 
-* Proceso de integración continua que usa
-* Herramientas que está usando para dar soporte a ese proceso
-* Cuáles son los (al menos) 5 indicadores de calidad de los builds que ha utilizado para guiar su proceso. De detalles sobre este aspecto.
+Si el  "build” resulta no exitoso aun así se podrá realizar el commit, pero no se desplegará en Heroku. 
 
+Tal y como ya se ha podido ver la herramienta empleada para dar soporte a la integración continua del proyecto en Decide-Palkia/decide ha sido Travis CI, ya que ha sido la herramienta impartida en clase y de aconsejada utilización. Además, es la que resultaba más fácil de implementar y seguir por parte de todos los equipos que nos hemos integrado, ya que todos teníamos una guía de su utilización proporcionada por la wiki de la asignatura y seguiríamos las mismas pautas para su configuración de forma que todo el proceso resulta más unificado. 
+
+Por otro lado, para implementar la integración continua con el bot de Telegram, se ha seguido una política similar. El código del bot se ha publicado en un repositorio aparte a la aplicación de Decide, y cada vez que se haga un push a la rama master (con la versión integrada) o a la rama develop (con la versión no integrada), se realiza una nueva build en Travis y se ejecutan los test asociados.  En caso de pasar los tests, el bot será desplegado automáticamente en Heroku. En caso de que falle, no se desplegará. De esta forma, si algún test falla, será el responsable el que se deba encargar de pushear los cambios necesarios para el arreglo y comenzará el proceso de nuevo, de forma que, tras pasar todos los test, el bot ya será desplegado automáticamente. 
+
+Gracias a haber implementado esta estructura podemos ver que si las ramas están en buenas condiciones para integrarse con otras superiores o si en su defecto requieren de alguna mejora. 
+
+###Indicadores de calidad
+Durante las primeras sesiones de reunión llevadas a cabo con los distintos subequipos de Decide Palkia, se tomó la decisión de usar varios indicadores de calidad a la hora de realización de un build. A continuación, se especifica cada uno de los indicadores y que mide cada uno de ellos.  
+
+*Que no se encuentre código muerto 
+*Que no se encuentre código duplicado: Para evitar generar más código de la cuenta y los archivos queden más ilegibles, de manera que se procuró que no hubiese código duplicado entre los archivos. 
+* Que se superen las pruebas unitarias: Varios de los miembros han desarrollado pruebas unitarias para sus incrementos funcionales. Estas han sido realizadas en Python empleando la librería unittest. Se han realizado comprobaciones de los métodos empleados y de la comunicación con base de datos (Tanto en el proyecto Decide como en el bot de Telegram, con pruebas unitarias insertando en sus correspondientes bases de datos). 
+* No aumentar la complejidad ciclomática inicial que tenía el proyecto de Decide heredado, ya que esto supondría la realización de un código con un rendimiento más bajo y de difícil comprensión.
 
 ***
 
