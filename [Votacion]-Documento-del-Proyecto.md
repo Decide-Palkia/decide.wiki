@@ -1,7 +1,7 @@
 # Documento del proyecto
 Este es el documento del proyecto desarrollado por el equipo de Votación de Decide-Palkia
 
-## Resumen ejecutivo (800 palabras aproximadamente)
+## Resumen ejecutivo
 Debido a los cambios que se enumerarán más adelante, el módulo de 'votación' queda modificado y muy diferenciado respecto a su posterior funcionamiento. 
 
 Anteriormente, la votación se hacía referida a una o más preguntas, dando las respectivas opciones. Ahora, la votación será para elegir al presidente del gobierno, así como los diputados de dicho gobierno.
@@ -42,9 +42,10 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 ### Integración con otros equipos
 
 * Cabina: la necesidad de generar una nueva interfáz de la cabina debido al cambio del modelo de la votación y el añadido de las candidaturas y candidatos.
-* Censo: 
 
-### Descripción del sistema (1.500 palabras aproximadamente)
+Pese a esto, el resto de módulos tienen una dependencia directa con nosotros ya que, al cambiar el concepto y modelo de votación, les es necesario realizar los cambios necesarios. 
+
+### Descripción del sistema
 Dento del diseño que tenía Decide, en concreto, el subsitema de 'votación', tenemos la necesidad de realizar las siguientes modificaciones:
 (Notese que las issues tienen otras relacionadas que aumentan la funcionalidad, pero aquí quedan estipuladas las generales)
 * [Diseño de Interfaz amigable - Formulario Votaciones](https://github.com/Decide-Palkia/decide/issues/39)
@@ -74,8 +75,9 @@ Debido a esto, los modelos que incorpora el módulo 'votación' reciben las sigu
    * start_date_selected: fecha por la cuál la votación empezará automáticamente.
    * end_date_selected: fecha en la que la votación finalizará automáticamente.
 
+***
 
-### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+### Visión global del proceso de desarrollo
 En primer lugar, se construyó una máquina virtual para tener todos lo miembros del equipo una misma configuración, el contenido de esta máquina se explicará en el siguiente punto.
 
 A continuación, determinamos que, para que el trabajo interno así como las futuras integraciones con otros módulos fuesen más ágiles, se propuso el uso de GitFlow, ayudados de la herramienta GitKraken, para así tener un mayor control del estado de las ramas de desarrollo.
@@ -83,6 +85,7 @@ Esto fue propuesto al resto de equipos y se aceptó, dando asi al nacimiento de 
 
 Posteriormente, dentro de la rama de trabajo de nuestro módulo, se prepararon diferentes ramas de 'features', las cuales fueron establecidas desde el análisis de los requisitos y la eliminación de dependecias entre sí. Dando lugar al conjunto de requisitos reflejados anteriormente, así como los requisitos que nacen de los principales.
 
+A partir de aquí, los requisitos quedaron asignados y priorizados y comenzó el desarrollo. 
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
 debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.
@@ -101,12 +104,8 @@ Céntrese en los aspectos particulares de su proyecto en concreto:
 * Elementos de las incidencias: prioridad, estado, tipo, roles
 * En este apartado sería ideal que pudiera tener un ejemplo de una incidencia que haya gestionado y que haya dado lugar a un proceso de depuración y cómo, usando el proceso definido, pudo solventarla.
 
-### Gestión del código fuente (1.500 palabras aproximadamente)
-se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto:
-
-* Guía de cómo y cuándo hacer commits: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías.
-* Usage model del repositorio: ¿cómo se gestiona el repositorio tanto del proyecto general como de su subproyecto?
-
+### Gestión del código fuente
+Anteriormente, ya se ha hecho referencia a la gestión del código fuente, el uso del tandem GitHub y GitKraken para la gestión del repositorio. Debido a la pluralidad de los equipos y a la multitud de desarrolladores, el uso de de GitFlow junto con estas herramientas, da la versatilidad necesaria para la integración entre todos los equipos.
 
 ### Gestión de la construcción e integración continua (1.500 palabras aproximadamente)
 Se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto:
