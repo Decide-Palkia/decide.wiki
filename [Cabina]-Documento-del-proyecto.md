@@ -538,6 +538,143 @@ __1. Crear una issue del incremento__
 
 Como punto de partida creamos una issue indicando el desarrollo a realizar, intentando siempre que la información aportada sea lo más detallada posible. 
 
+![](https://i.imgur.com/dzHTIDH.png)
+
+También es importante el uso de etiquetas para un mejor filtrado de las issues. En este caso hemos usado las etiquetas “booth”, “enhancement” y “test”. 
+
+__2. Crear una nueva rama a partir de la rama principal del desarrollo __
+
+Partiendo de la rama develop actualizada, crearemos una rama “feature/help” en la cual realizaremos el incremento. Lo realizaremos usando PyCharm. Este proceso podríamos hacerlo directamente desde la consola de git realizando “git checkout -b ‘feature/help’” si estamos situados en la rama develop. 
+
+![](https://i.imgur.com/CTgPA4G.png)
+
+Tras dar al botón de “OK” tendremos nueva rama lista para empezar a trabajar en el incremento. Es importante asegurarse de que estamos situados en la rama que acabamos de crear antes de empezar a trabajar. 
+
+__3. Configurar un entorno virtual  __
+
+Aquí tenemos que mencionar una clara diferencia respecto al proceso que seguiríamos si estuviéramos realizando un incremento en Decide, ya que para correr Decide trabajaríamos sobre Ubuntu debido a su añadido de contar con PostgresQL, y en particular en mi caso sobre Ubuntu Bash, una versión de la consola de Ubuntu disponible para descargar desde Microsoft Store. 
+
+Para crear el entorno virtual tendríamos que ejecutar `python3 -m venv <nombre>` y `source <nombre>/bin/actívate`. En nuestro caso lo vamos a hacer directamente desde PyCharm añadiéndolo como un nuevo intérprete, el cual se llamará venv. 
+
+![](https://i.imgur.com/DuXlsqb.png)
+
+Una vez creado y seleccionado el nuevo entorno instalaremos las dependencias del requirements.txt con el comando `pip install -r requirements.txt`.
+
+![](https://i.imgur.com/FTn4NHL.png)
+
+Como podemos ver, las dependencias han sido instaladas correctamente, por lo que ya podemos empezar a trabajar. 
+
+__4. Realizar el incremento   __
+
+A continuación debemos programar el incremento. Para ello crearemos un nuevo método en el archivo bot.py para definir el nuevo comando. 
+
+![](https://i.imgur.com/KJx3OwZ.png)
+
+Cuando el usuario introduzca `/help` el Bot le contestará con cuatro mensajes: 
+
+¡Aquí tienes la lista de comandos disponibles! 
+
+* `/start`: Inicio del Bot. 
+* `/login`: Inicia sesión en Decide con tus credenciales. 
+* `/vote`: Emite un voto en Decide. 
+
+En el código se indica que ese método hace referencia al comando `/help` en la cabecera `@bot.message_handler`. 
+
+__5. Diseñar e implementar tests de la nueva funcionalidad __
+
+En este caso es algo complicado diseñar un test unitario, por lo que realizaremos un test de prueba que siempre devolverá “true” simulando un test unitario. 
+
+![](https://i.imgur.com/aXKzAGK.png)
+
+Una vez creado el método `test_15_example` ejecutaremos los tests con el comando `python -m unittest tests.py`, los cuales se ejecutarán de manera satisfactoria.
+
+![](https://i.imgur.com/Tioml8j.png)
+
+Si estuviéramos haciendo un test en Decide debemos asegurarnos de tener las migraciones necesarias en la base de datos con el comando `python3 manage.py migrate` y correr los tests con `python3 manage.py test`. 
+
+__6. Probar el incremento  __
+
+Para probar la nueva funcionalidad modificaremos momentáneamente el data.json cambiando el token para conectar con un Bot de prueba. 
+
+![](https://i.imgur.com/Kg41mil.png)
+
+Una vez cambiado el token del data.json arrancaremos el Bot con `python bot.py` y probaremos a ejecutar el comando directamente en Telegram, en el Bot de prueba (`@decide_test_bot`).
+
+![](https://i.imgur.com/nMq599C.png)
+
+Como podemos observar, el incremento funciona como se esperaba. 
+
+__7. Integrar la rama con la principal del desarrollo   __
+
+El próximo paso es integrar el desarrollo en develop. Para ello antes tendremos que hacer commit y push en la rama en la que hemos trabajado, pero no antes de restaurar el contenido del data.json que cambiamos en el paso anterior. Una vez hecho esto ejecutaremos `git add bot.py test.py`, `git commit -m ‘feat(help): Implementación del comando help’` (importante seguir el formato de los commits) y `git push origin feature/help`. Una vez hecho esto cambiaremos a la rama develop con `git checkout develop` y ejecutaremos `git merge feature/help`. 
+
+![](https://i.imgur.com/cPT2k65.png)
+
+__8. Hacer push para correr las pruebas en travis y que se ejecute el despliegue automático en Heroku __
+
+Como no ha ocurrido ningún conflicto y el merge ha sido satisfactorio, ejecutaremos `git push origin develop`. 
+
+![](https://i.imgur.com/PCeeNL4.png)
+
+Inmediatamente en travis podemos comprobar como empieza el build, que primero instalará todas las dependencias del requirements.txt y correrá los tests, mandando un informe a codacy sobre el código. 
+
+![](https://i.imgur.com/RRMmxef.png)
+
+Podemos apreciar que las pruebas han sido satisfactorias, lo que provoca el despliegue automático en heroku. 
+
+![](https://i.imgur.com/FYEVA7N.png)
+
+Por último, comprobamos que la construcción ha finalizado y se ha desplegado correctamente la aplicación en heroku. 
+
+![](https://i.imgur.com/Sl3RTPk.png)
+
+__9. Probar el incremento en producción __
+
+Si volvemos al Bot de Telegram, en este caso al de producción (`@decide_palkia_bot`), y ejecutamos el comando `/help` podemos observar que funciona correctamente. 
+
+![](https://i.imgur.com/mKYfrqd.png)
+
+__10. Cerrar la issue __
+
+Puesto que el desarrollo ha finalizado y la issue se ha completado, la cerraremos para indicar al resto del equipo que ya ha sido finalizada la tarea. 
+
+![](https://i.imgur.com/aDI4jqH.png)
+
+### Archivos de configuración importantes
+
+Al hacer el push en la rama develop se han desencadenado varios eventos. Por un lado la construcción en travis con la ejecución de los tests y su posterior construcción en heroku. Para ello el repositorio debe contar con diferentes archivos de configuración. 
+
+__ Tavis __
+
+Para la construcción en travis se necesita el archivo `.travis.yml` con el siguiente contenido en este caso. 
+
+![](https://i.imgur.com/ArQELqB.png)
+
+En el bloque `install `se instalan todas las dependencias necesarias, en el `script` se lanzan los tests y el reporte a Codacy, y el bloque `deploy` se encarga de lanzar el despliegue en Heroku según la configuración indicada. 
+
+__ Heroku __
+
+Para el despliegue en heroku se necesitan tres archivos: `Procfile`, `runtime.txt` y `requirements.txt`. 
+
+![](https://i.imgur.com/ZOlVxOe.png)
+
+![](https://i.imgur.com/bNEIYoN.png)
+
+![](https://i.imgur.com/Ur3LyRY.png)
+
+Como podemos observar, en el archivo `Procfile `se indica un comando a ejecutar, el cual arrancará el Bot. En el archivo `runtime.txt` se indica el entorno a ejecutar y en el `requirements.txt` las dependencias necesarias. 
+
+__ Particularidades con Decide __
+
+El proceso de construcción en travis y heroku es más complejo para Decide. En el caso del fichero de travis habría que instanciar la base de datos de PostgresQL y en el bloque `before_script` renombrar el archivo `local_settings.travis.py` por `local_settings.py`, además de crear la base de datos. 
+
+![](https://i.imgur.com/3ZRRa1H.png)
+
+En cuanto al despliegue en heroku es muy importante que el archivo `settings.py` posea como BASEURL la url de la aplicación en heroku y que no exista ningún archivo `local_settings.py` en el repositorio o la aplicación no funcionará de manera correcta. Por otro lado en el `Procfile `habrá que definir `release` y `web`. 
+
+![](https://i.imgur.com/KUP4fzI.png)
+
+Al hacer un despliegue, cuando se hayan instalado todas las dependencias del `requirements.txt`, para finalizar se ejecutará el `release` y luego el `web`, quedando así la aplicación desplegada en su totalidad y completamente funcional. 
 
 
 ***
