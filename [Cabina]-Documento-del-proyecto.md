@@ -68,7 +68,9 @@ Todas las integraciones que se han llevado a cabo por nuestra parte, como añadi
 
 Todos los cambios hechos para integrar, ya sean de nuestro módulo o de algún otro, estarán mergeados en la rama develop y por último, con todo hecho y testeado, en la rama master de la organización.  
 
+***
 
+[**Volver al índice**](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#%C3%8Dndice)
 
 ***
 
@@ -206,6 +208,10 @@ equipo de desarrollo para el proyecto, incluyendo cambios funcionales y no funci
 
 ***
 
+[**Volver al índice**](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#%C3%8Dndice)
+
+***
+
 
 ## Visión global del proceso de desarrollo
 
@@ -260,6 +266,10 @@ Como conclusión, se puede observar que los incrementos funcionales han tenido u
 bot, provocó un trabajo secuencial, pero tuvo la ventaja de que los desarrolladores no sufrieron tantos cambios durante el proceso, debido a que era una funcionalidad desarrollada de forma totalmente independiente.
 
 
+
+***
+
+[**Volver al índice**](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#%C3%8Dndice)
 
 ***
 
@@ -323,6 +333,10 @@ bot, provocó un trabajo secuencial, pero tuvo la ventaja de que los desarrollad
 
 ***
 
+[**Volver al índice**](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#%C3%8Dndice)
+
+***
+
 
 ## Gestión de incidencias
 se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso.
@@ -338,6 +352,10 @@ Céntrese en los aspectos particulares de su proyecto en concreto:
 * Elementos de las incidencias: prioridad, estado, tipo, roles
 * En este apartado sería ideal que pudiera tener un ejemplo de una incidencia que haya gestionado y que haya dado lugar a un proceso de depuración y cómo, usando el proceso definido, pudo solventarla.
 
+
+***
+
+[**Volver al índice**](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#%C3%8Dndice)
 
 ***
 
@@ -473,6 +491,10 @@ También, se han creado etiquetas de Github para distinguir cada una de las Issu
 
 ***
 
+[**Volver al índice**](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#%C3%8Dndice)
+
+***
+
 
 ## Gestión de la construcción e integración continua
 Se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto:
@@ -481,6 +503,10 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de la con
 * Herramientas que está usando para dar soporte a ese proceso
 * Cuáles son los (al menos) 5 indicadores de calidad de los builds que ha utilizado para guiar su proceso. De detalles sobre este aspecto.
 
+
+***
+
+[**Volver al índice**](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#%C3%8Dndice)
 
 ***
 
@@ -555,6 +581,10 @@ Finalmente, con respecto a la elaboración del código, se ha seguido una estruc
 
 Al respeto del contenido de la wiki se establece que cada módulo de decide tendrá un apartado con su respectivo nombre, desde el que se accederá a la documentación y el diario elaborado por cada módulo. El código se encuentra en el repositorio de Decide-Palkia de forma conjunta, aunque cada equipo ha nombrado las ramas con su código propio de forma que lo primero que se ve el nombre del módulo al que pertenece, siguiendo la siguiente nomenclatura: <NombreDelMódulo>-<principal/feature/”otro”>/<NombreDeLaSubrama>. 
 
+
+***
+
+[**Volver al índice**](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#%C3%8Dndice)
 
 ***
 
@@ -747,6 +777,10 @@ Al hacer un despliegue, cuando se hayan instalado todas las dependencias del `re
 
 ***
 
+[**Volver al índice**](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#%C3%8Dndice)
+
+***
+
 
 ## Conclusiones y trabajo futuro
 
@@ -785,5 +819,8 @@ En esta parte del documento nos centraremos en diferentes incrementos o cambios,
 
 * Para finalizar, el último incremento que se comentará será al módulo de visualización, ya que, aunque el módulo que tiene asignado el grupo es cabina, uno de nuestros compañeros ha estado trabajando sobre este. El incremento consiste en la introducción de gráficos que mostrasen más datos, debido a que los datos existentes únicamente son del numero de votos. Por ejemplo, que se pueda saber cuál es la opción mas votada por edad o por regiones. También alguna opción que permita, si tienes una cuenta de Facebook o Twitter asociada, poder compartir dicho gráfico en estas redes sociales. 
 
+***
+
+[**Volver al índice**](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#%C3%8Dndice)
 
 ***
