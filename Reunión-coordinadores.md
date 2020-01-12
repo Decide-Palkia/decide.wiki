@@ -44,6 +44,25 @@ posible solución.
 * Cuando el responsable haya solucionado el incidente deberá cerrar la 
 issue dejando un breve comentario de lo que ha hecho.
 
+## Acta 08/11/2019 - Gestión de código
+**Asistentes:** _Coordinadores_
+**Tema:** Gestión de código
+_Conclusiones:_ 
+Tras deliberarlo entre todos se ha concluido: 
+1. La gestión del código se llevará a cabo en único repositorio de Git (a  
+excepción del bot de telegram de cabina). 
+2. El coordinador de cada grupo será owner del repositorio. 
+3. La configuración de las ramas será mediante una aproximación a  
+GitFlow en la que en general habrá: 
+   * Una rama master donde se subirán las versiones finales 
+   * Una rama develop donde se iran subiendo los incrementos de  
+cada modulo  
+   * Una rama <<modulo>>-principal por cada modulo que será el  
+nexo entre las ramas comunes a Decide-Palkia y las ramas de  
+cada módulo 
+   * Cada módulo a partir de su rama principal podrá establecer la  
+configuración
+
 ## Acta 20/11/2019 - Métricas
 **Asistentes:** _Todos los integrantes de los equipos_
 **Tema:** Métricas a tener en cuenta durante el desarrollo
@@ -58,6 +77,19 @@ unitarias
  * Métrica: Complejidad ciclomática -> Acción: Mantener la complejidad 
 ciclomática
 
+## Acta 22/11/2019 - Travis
+**Asistentes:** _Coordinadores_
+**Tema:** Configuración de Travis
+_Conclusiones:_ 
+ * Finalmente se ha logrado el objetivo de la reunión de configurar el Travis  
+y el Codacy en la rama master y se ha llegado al acuerdo de preguntar el  
+lunes 25/11/2019 acerca de cómo debemos afrontar el umbral de los  
+resultados del Codacy. Es decir si un build debe fallar si no se cumplen  
+los requisitos mínimos que marcamos o simplemente debemos de  
+controlarlo nosotros manualmente. 
+* (Añadido): Tras la consulta antes mencionada de Lunes 25 se ha llegado a  
+la conclusión de que el umbral se controla manualmente
+ 
 ## Acta 18/12/2019 - Avances de los módulos
 **Asistentes:** _Coordinadores_
 **Tema:** Avance de los módulos
