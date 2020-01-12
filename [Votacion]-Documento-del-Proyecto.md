@@ -41,11 +41,11 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 
 ***
 ### Evidencias commits y lineas de código
-![Commits y LoC DavCamAlv](https://imgur.com/XlcwKbo)
-![Commits y LoC AntCarLuq](https://imgur.com/hWvgiQg)
-![Commits y LoC AncDelLun](https://imgur.com/ByZ157k)
-![Commits y LoC JuaLorPer](https://imgur.com/6NzrPMU)
-![Commist y LoC ManPerGut](https://imgur.com/qT0Lvho)
+![Commits y LoC DavCamAlv](https://i.imgur.com/XlcwKbo.jpg)
+![Commits y LoC AntCarLuq](https://i.imgur.com/hWvgiQg.jpg)
+![Commits y LoC AncDelLun](https://i.imgur.com/ByZ157k.jpg)
+![Commits y LoC JuaLorPer](https://i.imgur.com/6NzrPMU.jpg)
+![Commist y LoC ManPerGut](https://i.imgur.com/qT0Lvho.jpg)
 
 
 ***
