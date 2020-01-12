@@ -16,8 +16,9 @@ Estas votaciones podrán ser visualizadas mediante un listado nuevo, pudiendo re
 
 Debido a la necesidad de integrarse con varios módulos, se ha generado una función para poder solicitar una votación mediante su id, para así obtener el objeto JSON y realizar las funciones que cada módulo considere oportuno.
 
+Además de estas percepciones técnicas, en este proyecto se ha tratado se seguir un flujo de trabajo ágil, incorporando GitFlow para la gestión de las ramas de trabajo.
 
-Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información:
+Conjunto a esto, para aprovechar las funcionalidades que aportan GitHub, además de alojamiento del repositorio, usamos las issues para reflejar las mejoras del proyecto y las necesidades de otros módulos de nuestro desarrollo.
 
 ### Indicadores del proyecto
 
@@ -45,9 +46,14 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 
 ### Descripción del sistema (1.500 palabras aproximadamente)
 Dento del diseño que tenía Decide, en concreto, el subsitema de 'votación', tenemos la necesidad de realizar las siguientes modificaciones:
-* mod1
-* mod2
-* mod3
+(Notese que las issues tienen otras relacionadas que aumentan la funcionalidad, pero aquí quedan estipuladas las generales)
+* [Diseño de Interfaz amigable - Formulario Votaciones](https://github.com/Decide-Palkia/decide/issues/39)
+* [Diseño Interfaz amigable - Lista de votaciones](https://github.com/Decide-Palkia/decide/issues/48)
+* [Customización de URL para Votacion](https://github.com/Decide-Palkia/decide/issues/80)
+* [Copiar votación](https://github.com/Decide-Palkia/decide/issues/63)
+* [Creación lista de candidatos](https://github.com/Decide-Palkia/decide/issues/61)
+* [Inicialización automatica de la votación](https://github.com/Decide-Palkia/decide/issues/79)
+* [Nuevo modelos - Candidato y Candidatura](https://github.com/Decide-Palkia/decide/issues/37)
 
 Debido a esto, los modelos que incorpora el módulo 'votación' reciben las siguientes modificaciones:
 * Question: es eliminado.
@@ -75,7 +81,8 @@ En primer lugar, se construyó una máquina virtual para tener todos lo miembros
 A continuación, determinamos que, para que el trabajo interno así como las futuras integraciones con otros módulos fuesen más ágiles, se propuso el uso de GitFlow, ayudados de la herramienta GitKraken, para así tener un mayor control del estado de las ramas de desarrollo.
 Esto fue propuesto al resto de equipos y se aceptó, dando asi al nacimiento de un equipo de trabajo en GitHub, donde se aloja nuestro repositorio principal y del cual, nace una rama por cada módulo a desarrollar.
 
-Posteriormente, dentro de la rama de trabajo de nuestro módulo, se prepararon diferentes ramas de 'features', las cuales fueron establecidas desde el análisis de los requisitos y la eliminación de dependecias entre sí.
+Posteriormente, dentro de la rama de trabajo de nuestro módulo, se prepararon diferentes ramas de 'features', las cuales fueron establecidas desde el análisis de los requisitos y la eliminación de dependecias entre sí. Dando lugar al conjunto de requisitos reflejados anteriormente, así como los requisitos que nacen de los principales.
+
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
 debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.
