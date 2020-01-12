@@ -40,7 +40,7 @@ Después de este resumen mas general, se mostrará a continuación una tabla don
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 |---|---|---|---|---|---|---|
-| Anglada Reina, Andrea | 62 | 16 | 226 | 0 | 13 | Descripción breve |
+| Anglada Reina, Andrea | 62 | 16 | 226 | 0 | 13 | Refactorización de la cabina, proceso guiado de votación y cabina con opciones múltiples |
 | Arenas Zayas, María del Carmen | HH | XX | YY | ZZ | II | Descripción breve |
 | Gaitán Barrientos, Francisco | HH | XX | YY | ZZ | II | Descripción breve |
 | Gil Baeza, David | HH | XX | YY | ZZ | II | Descripción breve |
@@ -48,13 +48,7 @@ Después de este resumen mas general, se mostrará a continuación una tabla don
 | López Vázquez, Vicente | 32 | 5 | 206 | 3 | 5 | Descripción breve |
 | TOTAL | tHH | tXX | tYY | tZZ | tII | Descripción breve |
 
-La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
-* Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
-* LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
-* Test: solo contar los test realizados por el equipo nuevos
-* Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
-* Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
 
 ### Integración con otros equipos
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
