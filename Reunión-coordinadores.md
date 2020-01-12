@@ -47,6 +47,7 @@ issue dejando un breve comentario de lo que ha hecho.
 ## Acta 08/11/2019 - Gestión de código
 **Asistentes:** _Coordinadores_
 **Tema:** Gestión de código
+
 _Conclusiones:_ 
 Tras deliberarlo entre todos se ha concluido: 
 1. La gestión del código se llevará a cabo en único repositorio de Git (a  
@@ -80,6 +81,7 @@ ciclomática
 ## Acta 22/11/2019 - Travis
 **Asistentes:** _Coordinadores_
 **Tema:** Configuración de Travis
+
 _Conclusiones:_ 
  * Finalmente se ha logrado el objetivo de la reunión de configurar el Travis  
 y el Codacy en la rama master y se ha llegado al acuerdo de preguntar el  
