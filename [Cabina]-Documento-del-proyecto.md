@@ -196,6 +196,9 @@ bot, provocó un trabajo secuencial, pero tuvo la ventaja de que los desarrollad
 
 ## Entorno de desarrollo
 
+En el siguiente apartado se procede a detallar el entorno de desarrollo empleado por los miembros del equipo para el desarrollo del proyecto.
+
+En general se ha optado por la utilización de un entorno dentro de una máquina virtual con sistema operativo Ubuntu, como se recomendaba en las clases de prácticas, ya que la mayoría de integrantes tienen como sistema operativo base **Windows 10**.
 
 * ### Anglada Reina, Andrea
 | Programa usado | Versión | Porqué se ha empleado | Orden |
