@@ -206,7 +206,7 @@ El proceso será:
 
 
 
-### Gestión del código fuente (1.500 palabras aproximadamente)
+### Gestión del código fuente
 #### Gestión interna
 Se simula un repositorio dentro del repositorio de la organización: la rama “census-feature” será, de forma interna, la conocida rama “develop” habitual en los repositorios git que siguen la metodología GitFlow. De esta forma, toda la funcionalidad que se implemente en esa rama debe de cumplir con los requisitos típicos de una rama “develop” convencional (el código debe de ser funcional, versión estable…).
 Por otro lado, Para cada incremento que se vaya a realizar, se creará una rama “census-nombreFuncionalidad”, donde “nombreFuncionalidad” será el nombre de la funcionalidad que se vaya a realizar (lo suficientemente descriptivo, pero sin alargar en exceso el nombre de dicha rama). Estas ramas, cada vez que posean la funcionalidad terminada y correctamente probada, se incorporarán a la rama “census-feature” mediante la acción “merge”.
