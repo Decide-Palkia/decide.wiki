@@ -24,11 +24,11 @@ Conjunto a esto, para aprovechar las funcionalidades que aportan GitHub, además
 
 | Miembro del equipo | Horas | Commits | Tests | LoC | Issues | Incremento |
 |---|---|---|---|---|---|---|
-| Campaña Álvarez, David | 80 | XX | 6 | YY | [7](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Adavcamalv) |  1. Show voting  2. Copy Voting  3. Validación csv  4. Formulario Votación 5.Creacion CSV|
+| Campaña Álvarez, David | 80 | 23 | 6 | YY | [7](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Adavcamalv) |  1. Show voting  2. Copy Voting  3. Validación csv  4. Formulario Votación 5.Creacion CSV|
 | Cárdenas Luque, Antonio | 80 | XX | 6 | YY | [8](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Aantcarluq) | 1. Lista Votaciones 2. CSS votaciones 3. Mejora CSS show 4. Descarga PDF 5. Coordinación y comunicación entre equipos |
-| Delgado Luna, Ángel | 70 | XX | 6 | YY | [9](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Aangel96+) | 1. Modelo Candidato 2. Modelo Candidatura 3. Url Custom 4. Show voting |
+| Delgado Luna, Ángel | 70 | 26 | 6 | YY | [9](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Aangel96+) | 1. Modelo Candidato 2. Modelo Candidatura 3. Url Custom 4. Show voting |
 | Lorenzo Pérez, Juan María | 70 | XX | 6 | YY | [6](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Ajualorper) | 1. Markdown  2. Css formulario votacion  3. Validacion CSV |
-| Pérez Gutiérrez, Manuel Cecilio | 50 | XX | 6 | YY | [8](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Amanelcecs+) | 1. Formulario Votación  2.Modelo Votación |
+| Pérez Gutiérrez, Manuel Cecilio | 50 | 27 | 6 | YY | [8](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Amanelcecs+) | 1. Formulario Votación  2.Modelo Votación |
 | TOTAL | 350 | tXX | 30 | tYY | 38 | 14 |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
