@@ -44,7 +44,7 @@ Después de este resumen mas general, se mostrará a continuación una tabla don
 | Arenas Zayas, María del Carmen | 69 | 35 | 615 | 5 | 5 | 1.-Elaboración del login/registro/logout/profile (lógica), 2.- Maquetación de las vistas login/registro/logout/profile/index (usabiliad de la página y unificación del estilo). |
 | Gaitán Barrientos, Francisco | 45 | 9 | 270 | 7 | 4 | 1.Habilitar la visualización de opciones en el chat del bot en Telegram, 2.Envío del voto encriptado desde el bot de Telegram |
 | Gil Baeza, David | 80 | 41| 589 | 8 | 15 | 1. Base del Bot de junto a la implementación del login a través de él 2. Integración de la nueva votación con el Bot |
-| González Code, Julián | 35 | 15 | 584 | 0| 5 | Descripción breve |
+| González Code, Julián | 35 | 15 | 584 | 0| 5 | 1. Internacionalización de decide 2.Unificación del idioma usado en decide |
 | López Vázquez, Vicente | 32 | 5 | 206 | 3 | 5 | 1. Elaboración de gráficos para mostrar los resultados de las votaciones |
 | TOTAL | tHH | tXX | tYY | tZZ | tII | Descripción breve |
 
