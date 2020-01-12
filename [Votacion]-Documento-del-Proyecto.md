@@ -139,6 +139,8 @@ Para la gestión de los commits, se ha seguido el siguiente esquema:
 * test (adding missing tests, refactoring tests; no production code change)
 * chore (updating grunt tasks etc; no production code change)
 
+_Tras cada commit, es necesario lanzar las pruebas antes de realizar el push al repositorio, para así verificar que el desarrollo realizado no ha sido corrompido_
+
 Por último, la base de datos ha sido gestionada mediante la herramiente DBiever, que proporciona una interfaz gráfica de la base de datos de PostgresSQL
 
 ### Gestión de la construcción e integración continua (1.500 palabras aproximadamente)
