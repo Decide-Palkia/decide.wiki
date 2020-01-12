@@ -69,7 +69,8 @@ _Asistentes:_ Todos los miembros.
 _Conclusiones:_
 
 En la reunión se ha llevado a cabo un balance de los progresos realizados en los distintos incrementos:
-- se han realizado modificaciones en los modelos de la clase model.py, añadiendo candidato (Candidate) y candidatura CandidatesGroup)
+- se han realizado modificaciones en los modelos de la clase model.py, añadiendo candidato (Candidate) y candidatura CandidatesGroup).
+
 Además se ha realizado correctamente la configuración de Decide para poder hacer el despliegue continuo de la aplicación en Heroku. 
 
 
