@@ -57,7 +57,9 @@ _En número de commits difiere con los estipulados ya que GitHub Insights no tie
 
 * Cabina: la necesidad de generar una nueva interfáz de la cabina debido al cambio del modelo de la votación y el añadido de las candidaturas y candidatos.
 
-Pese a esto, el resto de módulos tienen una dependencia directa con nosotros ya que, al cambiar el concepto y modelo de votación, les es necesario realizar los cambios necesarios. 
+* Censo: El sistema está integrado con Censo pese a que no ha sido necesario ningún acuerdo entre equipos. Cabe señalar que hemos estado integrado a nivel de comunicación. 
+
+* Postprocesado: Debido a que el modulo de Votacion y PostProcesado está unido mediante la Mixnet, y este es un modulo huerfano, el flujo de integración no tiene repercusión. Sin embargo a nivel de comunicación, de acuerdos y de modelos si ha habido integración.
 
 ### Descripción del sistema
 Dento del diseño que tenía Decide, en concreto, el subsitema de 'votación', tenemos la necesidad de realizar las siguientes modificaciones:
@@ -178,8 +180,21 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de la con
 Para este proyecto se ha elegido la licencia se software libre con copyleft, ya que, valorando el entorno en el que se desarrolla este proyecto, vemos que apostando por esta licencia favorecemos el intercambio de proyectos y conocimientos entre desarrolladores. En concreto, la licencia usada es: **GNU Affero General Public License v3.0**
 
 ### Proceso de despliegue
+
+1. Todo incremento valido, se remitira a la rama voting-principal.
+2. Esta, una vez realizada la subida, pedirá a travis realizar las gestiones de integración y entrega continua. Analizando que la aplicación cumpla con los requisitos minimos para evitar el maximo numero de errores posible.
+3. Una vez aceptado, travis gestionará el despliegue y llamará a heroku para generar la aplicación. Previamente, teniendo en cuenta, la inicialización previa de la aplicación web.
+
 ### Proceso de entregas
-### Politica de entregables
+
+El proceso de entrega seguirá los siguientes pasos:
+
+1.  Cumplimentar formulario PDF para la defensa o presentación del producto final.
+2.  Cumplimentar formulario online con los diferentes items necesarios para probar el producto.
+3.  Todos los incrementos se encontrarán disponibles en la rama <master>
+3.  Despliegue en la plataforma Heroku
+4.  Generación de la documentación correspondiente mediante redacción de diferentes wikis para reflejar el trabajo del equipo de desarrollo junto con su diario de equipo.
+
 ***
 ### Ejercicio de propuesta de cambio
 El esquema a seguir para realizar un cambio en el proyecto es el siguiente:
