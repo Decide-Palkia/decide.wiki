@@ -479,13 +479,13 @@ En este apartado definiremos el proceso seguido a la hora de realizar entregable
 
  Los entregables mencionados anteriormente serán entregados para su evaluación por parte del profesorado de la asignatura a través del repositorio creado en github para el grupo de Decide-Palkia, y en el apartado de wiki serán incluidos el diario del grupo y la documentación. 
 
-Con respecto a la elaboración del diario del grupo se han ido recopilando las diferentes actas de las reuniones realizadas por el equipo de desarrollo del proyecto a lo largo del proceso de realización del producto. Dichas actas se agregarán en el apartado de la wiki correspondiente siguiendo una política de nombrado con el siguiente esquema: **ACTA AÑO-ID (DÍA-MES-AÑO).**  
+Con respecto a la elaboración del diario del grupo se han ido recopilando las diferentes actas de las reuniones realizadas por el equipo de desarrollo del proyecto a lo largo del proceso de realización del producto. Dichas actas se agregarán en el apartado de la wiki correspondiente siguiendo una política de nombrado con el siguiente esquema: ACTA AÑO-ID (DÍA-MES-AÑO).  
 
 Con respecto a la documentación se ha seguido la directiva de dividir los diferentes apartados que la conforman entre los miembros del equipo para optimizar y agilizar su elaboración, aunque siempre se cuenta con la validación de los otros integrantes del equipo para catalogarla como documentación definitiva. Una vez completada será añadida al apartado de la wiki correspondiente siguiendo la estructura y el nombrado propuesto por la asignatura. 
 
 Finalmente, con respecto a la elaboración del código, se ha seguido una estructura basaba en la división de los incrementos funcionales entre el equipo. Todo el proceso de elaboración del código se puede observar a través de los diferentes commits realizados en los repositorios de git, los cuales siguen la siguiente política de nombrado <type>(<scope>): <subject>. 
 
-Al respeto del contenido de la wiki se establece que cada módulo de decide tendrá un apartado con su respectivo nombre, desde el que se accederá a la documentación y el diario elaborado por cada módulo. El código se encuentra en el repositorio de Decide-Palkia de forma conjunta, aunque cada equipo ha nombrado las ramas con su código propio de forma que lo primero que se ve el nombre del módulo al que pertenece, siguiendo la siguiente nomenclatura: <NombreDelMódulo>-<principal/feature/”otro”>/<NombreDeLaSubrama>.
+Al respeto del contenido de la wiki se establece que cada módulo de decide tendrá un apartado con su respectivo nombre, desde el que se accederá a la documentación y el diario elaborado por cada módulo. El código se encuentra en el repositorio de Decide-Palkia de forma conjunta, aunque cada equipo ha nombrado las ramas con su código propio de forma que lo primero que se ve el nombre del módulo al que pertenece, siguiendo la siguiente nomenclatura: <NombreDelMódulo>-<principal/feature/”otro”>/<NombreDeLaSubrama>. 
 
 
 ***
