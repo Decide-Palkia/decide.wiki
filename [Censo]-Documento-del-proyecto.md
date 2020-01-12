@@ -242,7 +242,7 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de las li
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
 
 ### Conclusiones y trabajo futuro
-El desarrollo del presente módulo ha servido al equipo para tener una visión realista de lo que significa trabajar en el desarrollo de un proyecto, ya que se han tenido que definir multitud de reglas y normas para la interacción con repositorio, tener reuniones formales, planear actuaciones y saber enfrentar situaciones de conflicto.
+El desarrollo del presente módulo ha servido al equipo para tener una visión realista de lo que significa trabajar en el desarrollo de un proyecto, ya que se han tenido que definir multitud de reglas y normas para la interacción con el repositorio, tener reuniones formales, planear actuaciones y saber enfrentar situaciones de conflicto, saber gestionar las tareas y como llevarlas a cabo...
 
 Gracias al desarrollo de este proyecto, el equipo ha ganado experiencia en el desarrollo de un proyecto en una organización considerablemente grande, así como habilidades a nivel técnico, como puede ser el uso del framework Django, la herramienta de control de versiones Git, etcétera.
 
