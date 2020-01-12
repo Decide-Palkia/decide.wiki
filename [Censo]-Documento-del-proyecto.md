@@ -9,7 +9,7 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 
 | Miembro del equipo | Horas | Commits | LoC | Issues | Incremento |
 |---|---|---|---|---|---|
-| Batista Núñez, Francisco | 68| 45| 200| 6| II | Capacidad para exportar censos en formato xlsx y navegabilidad del módulo censo en la web |
+| Batista Núñez, Francisco | 68| 45| 200| 6| Capacidad para exportar censos en formato xlsx y navegabilidad del módulo censo en la web | Capacidad para exportar censos en formato xlsx y navegabilidad del módulo censo en la web |
 | Ferrete Molle, José Antonio | 70| 13| 314| 15| Creación de vista para listado de censos, listado de censos, diseño vistas módulo censo, integración de diseño con el resto de módulos.| Descripción breve |
 | González Gutiérrez, Jose Manuel | HH | XX | YY | ZZ | II | Descripción breve |
 | Maestre Rodríguez, Jose Manuel | 50 | 5 | 125 | 6 | Creación de funcionalidad de exportar datos del censo a formatos CSV y PDF | Descripción breve |
