@@ -117,6 +117,11 @@ Como ejemplo de issue creada hacia nosostros por otro grupo: [None al recuperar 
 ### Gestión del código fuente
 Anteriormente, ya se ha hecho referencia a la gestión del código fuente, el uso del tandem GitHub y GitKraken para la gestión del repositorio. Debido a la pluralidad de los equipos y a la multitud de desarrolladores, el uso de de GitFlow junto con estas herramientas, da la versatilidad necesaria para la integración entre todos los equipos.
 
+Para la gestión de los commits, se ha seguido el siguiente esquema:
+
+
+Por último, la base de datos ha sido gestionada mediante la herramiente DBiever, que proporciona una interfaz gráfica de la base de datos de PostgresSQL
+
 ### Gestión de la construcción e integración continua (1.500 palabras aproximadamente)
 Se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto:
 
