@@ -342,7 +342,7 @@ Para el nombrado de las ramas de gitHub hemos decidido primero poner el nombre d
 
 Los entregas de documentación serán nombrado por el modulo correspondiente entre corchetes, en este caso [postprocesado], continuado del documento del que se trata. Por ejemplo si estamos ante el Diario de grupo, sería [postprocesado] Diario del equipo. 
 
-Para el código, en la rama máster, este contiene una etiqueta 1.0 para nombrar la última versión lista para la entrega y la cual esta desplegada correctamente.
+Para el código, en la rama máster, este contiene una etiqueta 1.0 para nombrar la última versión lista para la entrega y la cual está desplegada correctamente.
 
 # Propuesta de cambio
 
