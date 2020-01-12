@@ -326,7 +326,7 @@ El proyecto está desplegado en la plataforma ya mencionada con la ultima versi�
 ## Política de nombrado e identificación de los entregables
 
 
-## Propuesta de cambio
+# Propuesta de cambio
 
 La propuesta del cambio que vamos a explicar es como implementar el algoritmo simple paso a paso.
 Comenzamos yendo a nuestro repositorio de Decide/Palkia y cogiendo la URL de este para hacernos un git clone en nuestro ordenador donde queramos, ya sea directamente en el escritorio o en alguna carpeta concreta.
