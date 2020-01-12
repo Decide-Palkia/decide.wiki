@@ -16,11 +16,11 @@ Diario del equipo de Censo. Se recopilará el seguimiento de las reuniones que r
 * Martínez Rojas, Antonio
 
 # Resumen de total de reuniones empleadas en el equipo
-* Total de reuniones: TR
-* Total de reuniones presenciales: TRP
-* Total de reuniones virtuales: TRV
-* Total de tiempo empleado en reuniones presenciales: TTRP
-* Total de tiempo empleado en reuniones virtuales: TTRP
+* Total de reuniones: 4
+* Total de reuniones presenciales: 1
+* Total de reuniones virtuales: 3
+* Total de tiempo empleado en reuniones presenciales: 1h
+* Total de tiempo empleado en reuniones virtuales: 1h y 25 min
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2019-01
