@@ -46,7 +46,7 @@ Después de este resumen mas general, se mostrará a continuación una tabla don
 | Gil Baeza, David | 80 | 41| 589 | 8 | 15 | 1. Base del Bot de junto a la implementación del login a través de él 2. Integración de la nueva votación con el Bot |
 | González Code, Julián | 35 | 15 | 584 | 0| 5 | 1. Internacionalización de decide 2.Unificación del idioma usado en decide |
 | López Vázquez, Vicente | 32 | 5 | 206 | 3 | 5 | 1. Elaboración de gráficos para mostrar los resultados de las votaciones |
-| TOTAL | tHH | tXX | tYY | tZZ | tII | Descripción breve |
+| TOTAL | 323 | 125 | 2499 | 23 | 47 | 12 |
 
 * David Gil: He medido las líneas de código usando el comando de git: "git log --author="<author>" --oneline --shortstat", sumando todas las inserciones realizadas por mí en los commits en las ramas master de los dos repositorios. Esto suma 689, que eliminado 100 líneas por dejar un margen, serían 589.
 
