@@ -2,19 +2,32 @@
 Este es el documento del proyecto desarrollado por el equipo de Cabina de Decide-Palkia
 
 ## Resumen ejecutivo (800 palabras aproximadamente)
-Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información:
+En un principio, nuestro iba a encargarse de todo lo relacionado con el modulo de Decide, Cabina, pero al ver que no encontrábamos ideas para realizar y entre las que teníamos no había trabajo para todos los integrantes del grupo, decidimos realizar otras tareas y trabajos en Decide, sin descuidar nuestro módulo de Cabina. 
+
+Dos de nuestros compañeros, David y Francisco, se encargaron de la parte realmente de Cabina, realizando un bot en Telegram para realizar las votaciones en el móvil. 
+
+Por otra parte, Andrea y María del Carmen, se dedicaron a “darle” a Decide un aspecto más intuitivo y fácil para los usuarios, dotándola de una página de index donde los usuarios puedan registrarse o loguearse. Una vez ya dentro podrán realizar las votaciones que quieran o puedan realizar.  
+
+Todo esto llevo a que otro compañero, Julián, se encargará a internacionalización de la página, pudiendo pasar de español a inglés, si así lo precisa el usuario. 
+
+Por último, Vicente, se encargó de un módulo “huérfano” de Decide, Visualización. Así que realizo una página, donde al pulsar los botones que allí se pueden ver, muestra dos gráficos donde se pueden ver los votos de cada opción y sus porcentajes. 
+
+Gracias a todo esto, Decide ha pasado de una página donde para pasar de un módulo a otro se poner directamente la url del módulo específico, junto a una id o a través del menú de administrador que te ofrecía, a otra donde cualquier usuario podría entrar y realizar diferentes operaciones, sin tener que conocer urls ni ids de los diferentes objetos o incluso poder realizar dichas operaciones en tu dispositivo móvil si tienes la aplicación de Telegram, facilitando su uso en otros entornos menos conocedores del mundo de la informática en general. 
+
+
+Después de este resumen mas general, se mostrará a continuación una tabla donde se mostrarán los Indicadores del proyecto, que no es mas que una tabla donde se guardan constancia del número de horas trabajadas en el proyecto o el número de commits o líneas de código realizadas en el proyecto: 
 
 ### Indicadores del proyecto
 (debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces)
 
-| Miembro del equipo | Horas | Commits | LoC | Issues | Incremento |
-|---|---|---|---|---|---|
-| Apellidos, nombre | HH | XX | YY | ZZ | II | Descripción breve |
-| Apellidos, nombre | HH | XX | YY | ZZ | II | Descripción breve |
-| Apellidos, nombre | HH | XX | YY | ZZ | II | Descripción breve |
-| Apellidos, nombre | HH | XX | YY | ZZ | II | Descripción breve |
-| Apellidos, nombre | HH | XX | YY | ZZ | II | Descripción breve |
-| Apellidos, nombre | HH | XX | YY | ZZ | II | Descripción breve |
+| Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
+|---|---|---|---|---|---|---|
+| Anglada Reina, Andrea | HH | XX | YY | ZZ | II | Descripción breve |
+| Arenas Zayas, María del Carmen | HH | XX | YY | ZZ | II | Descripción breve |
+| Gaitán Barrientos, Francisco | HH | XX | YY | ZZ | II | Descripción breve |
+| Gil Baeza, David | HH | XX | YY | ZZ | II | Descripción breve |
+| González Code, Julián | HH | XX | YY | ZZ | II | Descripción breve |
+| López Vázquez, Vicente | 32 | 5 | 206 | 5 | II | Descripción breve |
 | TOTAL | tHH | tXX | tYY | tZZ | tII | Descripción breve |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
@@ -28,9 +41,15 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 ### Integración con otros equipos
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
 
-* Nombre-del-equipo: breve descripción de la integración
-* Nombre-del-equipo: breve descripción de la integración
-* Nombre-del-equipo: breve descripción de la integración
+* Decide-Palkia-Votación: Como algunos de nuestros compañeros han estado realizando diferentes vistas para decide, nos hemos integrado con votación en la medida de que cuando un usuario tiene votaciones asignadas y activas, se le pueda mostrar una lista de todas ellas, donde se muestran diferentes datos de la votación, y también dando la opción de poder votar, donde se han añadido todos los campos nuevos creado por ellos. 
+También esta integrado el Bot con este módulo, pues desde el Bot se puede votar y contempla los nuevos cambios que han implementado. 
+* Decide-Palkia-Censo: Como he comentado en el punto anterior, una de nuestras compañeras realizo el login, por tanto, se implementaron todos los nuevos campos en dicho formulario para que censo pueda recoger dichos datos de manera correcta y pueda asignarle las votaciones que dichos usuarios puedan realizar y por tanto que se muestren en la lista de votaciones.
+
+
+Todas las integraciones que se han llevado a cabo por nuestra parte, como añadir nuevos campos en los formularios y en el Bot y se han explicado en los párrafos de arriba, se han realizado en la rama de la organización “booth-integration”. 
+
+Todos los cambios hechos para integrar, ya sean de nuestro módulo o de algún otro, estarán mergeados en la rama develop y por último, con todo hecho y testeado, en la rama master de la organización.  
+
 
 
 ***
@@ -178,7 +197,60 @@ Debe dar una visión general del proceso que ha seguido enlazándolo con las her
 
 
 ## Entorno de desarrollo (800 palabras aproximadamente)
-debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.
+
+
+* ### Anglada Reina, Andrea
+| Programa usado | Versión | Porqué se ha empleado | Orden |
+|---|---|---|---|
+| Virtual Box | 6.0.12 | Herramienta para crear una máquina virtual donde dejar el entorno de desarrollo.  | 1 |
+| Ubuntu | 19.04 (64 bits) | Es el sistema operativo que se nos recomendó a todos los alumnos en las clases de prácticas| 2 |
+| Firefox Browser | 71.0 (64 bits) | Navegador donde se han llevado a cabo todas las comprobaciones | 2* |
+| Visual Studio Code | 1.41.1 (64 bits) | Se ha utilizado como entorno de desarrollo de todas las funcionalidades asignadas  | 3 |
+| Github Desktop | 2.2.4 (64 bits) | Interfaz gráfica utilizada para simplificar la gestión del código fuente del repositorio | 4 |
+
+* ### Arenas Zayas, María del Carmen
+| Programa usado | Versión | Porqué se ha empleado | Orden |
+|---|---|---|---|
+| Virtual Box | 6.0.12 | Herramienta para crear una máquina virtual donde dejar el entorno de desarrollo.  | 1 |
+| Ubuntu | 19.04 (64 bits) | Es el sistema operativo que se nos recomendó a todos los alumnos en las clases de prácticas| 2 |
+| Firefox Browser | 71.0 (64 bits) | Navegador donde se han llevado a cabo todas las comprobaciones | 2* |
+| Visual Studio Code | 1.41.1 (64 bits) | Se ha utilizado como entorno de desarrollo de todas las funcionalidades asignadas  | 3 |
+| Github Desktop | 2.2.4 (64 bits) | Interfaz gráfica utilizada para simplificar la gestión del código fuente del repositorio | 4 |
+
+* ### Gaitán Barrientos, Fancisco
+| Programa usado | Versión | Porqué se ha empleado | Orden |
+|---|---|---|---|
+| Virtual Box | 6.0.12 | Herramienta para crear una máquina virtual donde dejar el entorno de desarrollo.  | 1 |
+| Ubuntu | 19.04 (64 bits) | Es el sistema operativo que se nos recomendó a todos los alumnos en las clases de prácticas| 2 |
+| Firefox Browser | 71.0 (64 bits) | Navegador donde se han llevado a cabo todas las comprobaciones | 2* |
+| Visual Studio Code | 1.41.1 (64 bits) | Se ha utilizado como entorno de desarrollo de todas las funcionalidades asignadas  | 3 |
+| Github Desktop | 2.2.4 (64 bits) | Interfaz gráfica utilizada para simplificar la gestión del código fuente del repositorio | 4 |
+
+* ### Gil Baeza, David
+| Programa usado | Versión | Porqué se ha empleado | Orden |
+|---|---|---|---|
+| Ubuntu bash | 18.04 | Herramienta descargada desde Microsoft Store usada como máquina virtual para arrancar y ejecutar pruebas en local  | 1 |
+| PyCharm Professional | 2019.2.5 | IDE usado para realizar los incrementos por su usabilidad, potencia e integración con git | 2 |
+| Google Chrome | 79.0 | Navegador usado para todas las pruebas de usuario realizadas  | 3 |
+| Docker Desktop | 2.1.0.4 | Instalado en Windows 10 Pro para algunas pruebas realizadas  | 4 |
+
+* ### Gonzalez Conde, Julián
+| Programa usado | Versión | Porqué se ha empleado | Orden |
+|---|---|---|---|
+| Ubuntu bash | 18.04 | Herramienta descargada desde Microsoft Store usada como máquina virtual para arrancar y ejecutar pruebas en local  | 1 |
+| PyCharm Professional | 2019.2.5 | IDE usado para realizar los incrementos por su usabilidad, potencia e integración con git | 2 |
+| Google Chrome | 79.0 | Navegador usado para todas las pruebas de usuario realizadas  | 3 |
+| Docker Desktop | 2.1.0.4 | Instalado en Windows 10 Pro para algunas pruebas realizadas  | 4 |
+
+* ### López Vázquez, Vicente
+| Programa usado | Versión | Porqué se ha empleado | Orden |
+|---|---|---|---|
+| Virtual Box | 6.0.12 | Herramienta para crear una máquina virtual donde dejar el entorno de desarrollo.  | 1 |
+| Ubuntu | 19.04 (64 bits) | Es el sistema operativo que se nos recomendó a todos los alumnos en las clases de prácticas| 2 |
+| Firefox Browser | 71.0 (64 bits) | Navegador donde se han llevado a cabo todas las comprobaciones | 2* |
+| Visual Studio Code | 1.41.1 (64 bits) | Se ha utilizado como entorno de desarrollo de todas las funcionalidades asignadas  | 3 |
+| Google Chrome | 79.0 (64 bits) | Navegador donde se han realizado todos los test | 4 |
+| Selenium | 3.16.1 | Se ha usado la extensión de Chrome para la realización de las pruebas de vistas | 5 |
 
 
 ***
@@ -202,7 +274,7 @@ Céntrese en los aspectos particulares de su proyecto en concreto:
 ***
 
 
-## Gestión del código fuente (1.500 palabras aproximadamente)
+## Gestión del código fuente
 
 La gestión del código fuente se ha llevado a cabo mediante el software de control de versiones
 Git. El equipo en general se ha decantado por esta herramienta ya que es la más utilizada
@@ -507,8 +579,6 @@ En esta parte del documento nos centraremos en diferentes incrementos o cambios,
 * Una vez finalizado con los incrementos con el Bot, ahora se comentará otro incremento que esta relacionado con todo el tema de Login y Register con el que alguno de nuestros compañeros ha estado trabajando. El incremento consiste en que el usuario que lo prefiero, puedo realizar el registro y el login usando su cuenta de Google o Facebook, facilitándole y ahorrándole tiempo a la hora de entrar en la página. 
 
 * Para finalizar, el último incremento que se comentará será al módulo de visualización, ya que, aunque el módulo que tiene asignado el grupo es cabina, uno de nuestros compañeros ha estado trabajando sobre este. El incremento consiste en la introducción de gráficos que mostrasen más datos, debido a que los datos existentes únicamente son del numero de votos. Por ejemplo, que se pueda saber cuál es la opción mas votada por edad o por regiones. También alguna opción que permita, si tienes una cuenta de Facebook o Twitter asociada, poder compartir dicho gráfico en estas redes sociales. 
-
-
 
 
 ***
