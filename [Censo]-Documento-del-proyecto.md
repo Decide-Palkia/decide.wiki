@@ -9,7 +9,7 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 
 | Miembro del equipo | Horas | Commits | LoC | Issues | Incremento |
 |---|---|---|---|---|---|
-| Batista Núñez, Francisco | HH| XX| YY| ZZ| II | Descripción breve |
+| Batista Núñez, Francisco | 68| 45| YY| ZZ| II | Descripción breve |
 | Ferrete Molle, José Antonio | 70| 13| 314| 15| Creación de vista para listado de censos, listado de censos, diseño vistas módulo censo, integración de diseño con el resto de módulos.| Descripción breve |
 | González Gutiérrez, Jose Manuel | HH | XX | YY | ZZ | II | Descripción breve |
 | Maestre Rodríguez, Jose Manuel | 50 | 5 | 125 | 6 | Creación de funcionalidad de exportar datos del censo a formatos CSV y PDF | Descripción breve |
