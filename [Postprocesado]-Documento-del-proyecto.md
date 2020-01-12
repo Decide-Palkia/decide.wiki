@@ -42,7 +42,11 @@ Cambios que se han desarrollado para el proyecto:
 
 3. Soportar diferentes tipos de votación: el módulo de postprocesado dispone de las opciones de votación según la ley D’Hondt (con o sin paridad) y según la ley de la mayoría simple (con o sin paridad).
 
+# Visión global del proceso de desarrollo
 
+Para hacernos una idea de como es nuestro proceso de desarrollo vamos a poner como ejemplo como se ha desarrollado la nueva funcionalidad de la votación con la ley d'hodnt. Esta funcionalidad consiste en que la asignación de escaños de las distintas votaciones se hagan por medio de la ley d'hodnt, para saber más de ella consultar aquí: [d'hodnt](https://es.wikipedia.org/wiki/Sistema_D'Hondt)
+
+Para el proceso de desarrollo hemos utilizado herramientas de gestión de equipo como Trello y Github para definir las tareas que debemos hacer y asignarlas a los distintos miembros del equipo. Definir las tareas y asignarlas a los miembros del equipo es lo primero que se hace.
 
 
 # Gestión del código fuente
@@ -158,3 +162,55 @@ Una vez tenemos esto hecho ya podemos correr el proyecto de decide con el comand
 `python3 ./manage.py runserver`
 
 o bien correr los test con `./manage.py test`
+
+# Gestión de incidencias
+
+## Forma de gestionar incidencias internas
+
+En cuanto a la forma de gestionar las incidencias, en el caso de que el problema sea por algún fallo de un miembro de nuestro propio equipo de desarrollo, se creará una Issue donde se adjuntará el miembro o los miembros relacionados con ese error para que pueda tener constancia del fallo cometido.
+El proceso sería el siguiente:
+
+1. Un miembro del equipo descubre un fallo en la aplicación o al pasar los tests de Travis, dicho fallo es de nuestro propio subsistema. Lo que tendrá que hacer será:
+
+2. Ir a GitHub, concretamente al repositorio “Decide/Palkia”.
+
+3. Crear una Issue de la siguiente forma: el título será “Problema PostProcesado” seguido de un comentario significativo para poder identificar rápidamente la Issue a la hora de buscarla en el repositorio.
+
+4. En la descripción de este se explicará el problema encontrado y los errores que salían. Aparte de una posible solución, en el caso de que se nos ocurriese.
+
+5. El miembro o miembros asignados a resolver el error serán avisados por el grupo de WhatsApp, y además verán la Issue para obtener más información acerca del problema, en este momento realizará los cambios oportunos para solucionarlo.
+
+6. Una vez solucionado, se avisará al resto de miembros del equipo de desarrollo para que comprobemos si realmente el problema ha sido resuelto.
+
+7. Por último, si el problema ha sido solucionado con éxito, se cerrará la Issue, escribiendo al final un comentario que describa un poco la solución tomada para arreglar el fallo.
+
+Ahora veremos un ejemplo de una incidencia interna gestionada correctamente: [incidencia 1](https://github.com/Decide-Palkia/decide/issues/78)
+
+En esta Issue, se informa de un error encontrado al analizar los tests de mayoría simple, ya que al realizar una modificación en el algoritmo, los tests que devolvían números decimales difieren en algunos casos con los resultados esperados.
+
+Un miembro del equipo crea la Issue en el repositorio “Decide/Palkia” y asigna a ella los miembros relacionados con esa parte del código ya que ellos habían sido los encargados de realizar dicha implementación. Estos miembros son avisados vía WhatsApp por el grupo que usamos para comunicarnos. En este momento la Issue está abierta y los miembros asignados a esta tarea empiezan a trabajar en las modificaciones necesarias para el correcto funcionamiento.
+Una vez el problema ha sido solucionado, se avisa a los otros miembros del grupo para que ellos mismos comprueben si realmente se ha arreglado. En este caso, usamos Travis para comprobar que los tests pasan las pruebas y así asegurar su correcto funcionamiento.
+
+En este commit se soluciona el error: [commit](https://github.com/Decide-Palkia/decide/commit/39f27c1a580f01658858892485093c6bbc7459e2)
+
+Al ver los demás miembros que el problema está realmente solucionado y que los tests pasan las pruebas de Travis sin ningún problema, se podrá cerrar la Issue con un comentario significativo para dejar claro que el fallo ha sido resuelto.
+
+## Forma de gestionar incidencias externas
+
+Por otro lado, en nuestro grupo de trabajo hemos decidido, que al tener un mismo repositorio “Decide/Palkia” podemos crear Issues y adjuntar a los miembros del grupo con los que tenemos conflictos para que así vean el problema entre ambos subsistemas para poder solucionarlos.
+El proceso sería el siguiente:
+1. Un miembro del equipo descubre un fallo en la aplicación, dicho fallo no es de nuestro subsistema, sino de otro grupo. Lo que tendrá que hacer será:
+
+2. Ir a GitHub, concretamente al repositorio “Decide/Palkia”
+
+3. Crear una Issue de la siguiente forma: el título será “Problema PostProcesado-Cabina” si existiera un problema entre nuestro subsistema y el de cabina, seguido de algún comentario significativo.
+
+4. En la descripción de este se explicará el problema encontrado y los errores que salían. Aparte de una posible solución, en el caso de que se nos ocurriese.
+
+5. El equipo asignado será avisado por el grupo de WhatsApp del repositorio de “Decide/Palkia” y verá la Issue, en este momento realizará los cambios oportunos para solucionar el problema.
+
+6. Una vez solucionado, nos avisarán para que volvamos a comprobar si se ha solucionado o no dicho error.
+
+7. Por último, si el problema ha sido solucionado con éxito, se cerrará la Issue, escribiendo al final un comentario que describa un poco la solución tomada para arreglar el fallo.
+
+Al no existir integración de momento con ningún otro subsistema, no se pueden ver ejemplos de como se desarrollaría el proceso de esta Issue.
