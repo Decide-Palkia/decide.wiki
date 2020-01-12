@@ -315,6 +315,7 @@ Otra como Shareware es el software disponible con el permiso para que sea redis
 Como conclusión, se ha seleccionado la Licencia de Software libre con Copyleft, esperando así poder hacer un buen uso académico del software y sin la necesidad de pagos.
 
 ## Gestión del despliegue
+
 A continuación se detallará la gestión del depliegue que hemos llevado a cabo en el modulo de postprocesado.
 
 La herramienta utilizada para este despligue ha sido Heroku, una plataforma de computación en la nube, siguiendo las prácticas recomendadas en la asignatura. 
@@ -323,8 +324,25 @@ Una vez el código esté estable, esto quiere decir, cumple la funcionalidad que
 El proyecto está desplegado en la plataforma ya mencionada con la ultima versión de nuestro proyecto. El despliegue del proyecto está automatizado, al subir nuevas versiones del proyecto, se pasan las pruebas en travis y si estas son exitosas se despliega en Heroku con la nueva versión. Las pruebas de travis se han debido pasar correcta y previamente en una rama, derivada de la principal, de trabajo. Así evitaremos errores y posibles conflictos en la rama principal.
 
 ## Gestión de entregas
+
+En la entrega del proyecto en el M3 debemos tener listo la portada y Documento del proyecto, el Diario de grupo y el código del proyecto correspondiente al modulo de Postprocesado.
+
+La documentación la entregaremos a través de la wiki de GitHub, empezando por el Diario de grupo, este documento deberá incluir, a parte de los nombres de los miembros y el módulo al que pertenecemos, las actas de las reuniones realizadas con sus respectivas descripciones para facilitar la corrección y el entendimiento del motivo de estas.
+
+La portada incluirá los nombres del equipo y el nombre del proyecto. La documentación describe todo lo relacionado con la gestión del proyecto. Incluirá un resumen ejecutivo, que contiene el resumen del trabajo individual de cada miembro y una descripción breve de nuestro módulo. 
+También la descripción del sistema y el entorno de desarrollo, además de la gestión de incidencias, del código fuente, la construcción e integración continua y la gestión de gestión de liberaciones, despliegue y entregas. Incluirá una propuesta de cambio para el proyecto y conclusiones y mejoras para futuros trabajos.
+
+El código se entregara por GitHub, subido a repositorios comunes con los miembros del equipo, ademas de estar desplegado en Heroku. El código deberá contener la última versión y cumplir todas las funcionalidades propuestas por el módulo de postprocesado.
+
+Estos documentos serán revisados por el grupo y deberán estar a tiempo para la entrega de ellos.
+
 ## Política de nombrado e identificación de los entregables
 
+Para el nombrado de las ramas de gitHub hemos decidido primero poner el nombre del modulo continuado de un guión y el algoritmo que se implementa. La rama principal se llama postprocesado-principal. 
+
+Los entregas de documentación serán nombrado por el modulo correspondiente entre corchetes, en este caso [postprocesado], continuado del documento del que se trata. Por ejemplo si estamos ante el Diario de grupo, sería [postprocesado] Diario del equipo. 
+
+Para el código, en la rama máster, este contiene una etiqueta 1.0 para nombrar la última versión lista para la entrega y la cual esta desplegada correctamente.
 
 # Propuesta de cambio
 
