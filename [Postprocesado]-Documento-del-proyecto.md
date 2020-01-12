@@ -294,6 +294,38 @@ El proceso sería el siguiente:
 Al no existir integración de momento con ningún otro subsistema, no se pueden ver ejemplos de como se desarrollaría el proceso de esta Issue.
 
 
+# Gestión de liberaciones, despliegue y entregas
+En el apartado actual explicaremos como hemos llevado a cabo la gestión de liberaciones, el despliegue y las entregas del modulo de postporcesado.
+
+## Gestión de las liberaciones
+La gestion de liberaciones, o las diferentes versiones del proyecto, es responsable de planificar, programar y controlar la construcción, prueba e implementación de cada una de estas liberaciones. Debe proporcionar las diferentes funcionalidades que son requeridas y ademas proteger la integridad de los servicios existentes, es decir, añadir nuevas funcionalidades sin dañar versiones antiguas.
+
+La herramienta utlizada para el desarrollo de las diferentes funcionalidades del proyecto que hemos decidido añadir ha sido Github. Se han creado tres ramas principalmente a partir de la rama principal de postprocesado. En cada una de estas ramas hemos diseñado los algoritmos e implementado las pruebas necesarias para el correcto funcionamiento de estos. Cuando el código tiene forma se realizan los commits oportunos y se comprueba con travis que el código cumple los requisitos definidos con anterioridad. Lo recomendable sería un commit por semana, así poder ir obteniendo los resultados previstos y unos resultados exitosos.
+Cuando la nueva versión, con la funcionalidad añadida, está estable se mezcla con la rama principal, así obteniendo una nueva versión del proyecto estable y funcionando correctamente. 
+
+## Elección de licencia software para el proyecto
+
+Cuando se contribuye a un proyecto existente, la versión modificada se debe publicar bajo la misma licencia que la obra original. Es bueno cooperar con quienes mantienen el proyecto, y usar una licencia distinta para las modificaciones suele dificultar la cooperación. Debe hacerlo únicamente cuando exista una razón de peso que lo justifique.
+
+Para las diferentes herramientas que hemos utilizado, como Visual Estudio, PostgreSQL, Virtual Box, Django y Ubuntu, entre otras, hemos decidido utilizar la licencias de Software Libre con protección Copyleft. Esta decisión se ha tomado debido a que nuestro proyecto solo tiene una finalidad académica, cuyo objetivo es el aprendizaje de la evolución y gestión de la configuración en un proyecto informático. 
+
+Copyleft significa que cualquiera que redistribuya el software, con o sin cambios, debe transmitir la libertad de poder seguir haciendo más copias y cambios. El copyleft garantiza que cualquier usuario tenga libertad. 
+Tambien cabe mencionar otras licencias disponibles, como la Licencia Apache 2.0, para programas mas pequeños, se trata de una licencia de software laxa (sin copyleft) que contiene cláusulas para evitar que contribuidores y distribuidores sean demandados por violación de patentes.  La Licencia Pública General GNU (GNU General Public License GPL) la cual no serviría debido a que en vez de limitar la distribución del software que protege, llega hasta impedir que este software sea integrado en software propietario, por lo que no sería una opción. 
+Otra como Shareware es el software disponible con el permiso para que sea redistribuido, pero su utilización implica el pago. Generalmente, el código fuente no se encuentra disponible, y por lo tanto es imposible realizar modificaciones, siendo otro motivo por el cual no es apta para la elección. 
+Como conclusión, se ha seleccionado la Licencia de Software libre con Copyleft, esperando así poder hacer un buen uso académico del software y sin la necesidad de pagos.
+
+## Gestión del despliegue
+A continuación se detallará la gestión del depliegue que hemos llevado a cabo en el modulo de postprocesado.
+
+La herramienta utilizada para este despligue ha sido Heroku, una plataforma de computación en la nube, siguiendo las prácticas recomendadas en la asignatura. 
+Una vez el código esté estable, esto quiere decir, cumple la funcionalidad que se le ha asignado, pasa las pruebas realizadas en el proyecto para esa funcionalidad y además también pasa las pruebas de travis en la integración continua, entonces podemos decir que el código esta en una versión estable y listo para ser desplegado. 
+
+El proyecto está desplegado en la plataforma ya mencionada con la ultima versión de nuestro proyecto. El despliegue del proyecto está automatizado, al subir nuevas versiones del proyecto, se pasan las pruebas en travis y si estas son exitosas se despliega en Heroku con la nueva versión. Las pruebas de travis se han debido pasar correcta y previamente en una rama, derivada de la principal, de trabajo. Así evitaremos errores y posibles conflictos en la rama principal.
+
+## Gestión de entregas
+## Política de nombrado e identificación de los entregables
+
+
 ## Propuesta de cambio
 
 La propuesta del cambio que vamos a explicar es como implementar el algoritmo simple paso a paso.
