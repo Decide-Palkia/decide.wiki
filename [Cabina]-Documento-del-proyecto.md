@@ -48,9 +48,9 @@ Después de este resumen mas general, se mostrará a continuación una tabla don
 | López Vázquez, Vicente | 32 | 5 | 206 | 3 | 5 | 1. Elaboración de gráficos para mostrar los resultados de las votaciones |
 | TOTAL | 326 | 125 | 2.490 | 34 | 47 | 13 |
 
-* David Gil: He medido las líneas de código usando el comando de git: "git log --author="<author>" --oneline --shortstat", sumando todas las inserciones realizadas por mí en los commits en las ramas master de los dos repositorios. Esto suma 689, que eliminado 100 líneas por dejar un margen, serían 589.
+* David Gil: He medido las líneas de código usando el comando de git: `git log --author="<author>" --oneline --shortstat`, sumando todas las inserciones realizadas por mí en los commits en las ramas master de los dos repositorios. Esto suma 689, que eliminado 100 líneas por dejar un margen, serían 589.
 
-*Vicente López Vázquez: Las líneas de código referentes a generar colores aleatorios, excepto la de color_por_opcion están sacadas de: https://desarrolloweb.com/articulos/2005.php
+ *Vicente López Vázquez: Las líneas de código referentes a generar colores aleatorios, excepto la de color_por_opcion están sacadas de: https://desarrolloweb.com/articulos/2005.php
 
 ### Integración con otros equipos
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
