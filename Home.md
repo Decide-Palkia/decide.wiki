@@ -15,8 +15,11 @@ De momento los documentos se han nombrado de la siguiente forma:
 * [Documento del proyecto](https://github.com/Decide-Palkia/decide/wiki/%5BCenso%5D-Documento-del-proyecto)
 * [Diario del equipo](https://github.com/Decide-Palkia/decide/wiki/%5BCenso%5D-Diario-del-equipo)
 
-## Documentos Decide-Palkia-Cabina
-* [Portada](https://github.com/Decide-Palkia/decide/wiki/%5BVotacion%5D-Portada)
+## Documentos Decide-Palkia-Votacion
+* [Votacion - Portada](https://github.com/Decide-Palkia/decide/wiki/%5BVotacion%5D-Portada)
+
+## Reuniones de los coordinadores
+* [Reuinones coordinadores]()
 
 # Formato para los commits
 Se ha decidido que se usará el siguiente formato:
