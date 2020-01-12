@@ -162,8 +162,10 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de las li
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
 
 ### Conclusiones y trabajo futuro
+
 **Conclusiones**
 * El desconocimiento del framework es un paso importante en la ejecución y desarrollo de este proyecto, por lo cuál, es necesario más implicación por parte de los alumnos para aprender los conocimientos necesarios para el exito del proyecto.
 * El proceso de comunicación entre los módulos es vital así como el análisis de los requisitos a abordar en el estadio temprano del proyecto.
 * Una gestión ágil del repositorio es bueno para facilitar la integración futura entre módulos.
+
 **Trabajo Futuro**
