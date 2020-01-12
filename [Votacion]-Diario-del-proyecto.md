@@ -16,4 +16,11 @@ Diario del equipo de VOtación. Se recopilará el seguimiento de las reuniones q
 * Total de tiempo empleado en reuniones presenciales: 
 * Total de tiempo empleado en reuniones virtuales: 
 
-# Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
+# Actas
+
+## Acta 00/00/20XX - Tema
+**Tema:**
+_Asistentes:_
+
+_Conclusiones:_
+   * 
