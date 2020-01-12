@@ -67,3 +67,23 @@ Debido a que nuestro equipo pretende integrarse con el resto de equipos, se nece
 
 * Conclusiones:  
 Se decide que Francisco será el coordinador del equipo. Este tendrá que desempeñar las tareas anteriormente mencionadas, y también aquellas que surjan de forma conjunta entre equipos. 
+
+## ACTA 2019-03
+* Asistentes: 
+  * José Manuel González Gutiérrez
+  * Antonio Martínez Rojas
+  * José Antonio Ferrete Molle
+  * Francisco Batista Núñez
+  * José Manuel Maestre Rodríguez
+
+* Puntos del día: 
+  * Repositorio de GIT: Cómo va a trabajar nuestro equipo en el repositorio de GitHub de la organización de Decide-Palkia.
+  * Trabajo en paralelo: Estructura de commits, issues…
+
+* Discusión:  
+La gestión del código es algo primordial a la hora de desarrollar la funcionalidad del proyecto Decide. Es por ello que se debe decidir la estrategia de ramificación que vamos a seguir de forma interna. También se deben de establecer pautas y estructuras para las issues y commits, para así poder organizar el trabajo de la forma más correcta posible.  
+
+* Conclusiones
+Se va a simular un repositorio dentro del repositorio de la organización: la rama “census-feature” será, de forma interna, la conocida rama “develop” habitual. De esta forma, toda la funcionalidad que se implemente en esa rama debe de cumplir con los requisitos típicos de una rama “develop” convencional (el código debe de ser funcional, versión considerablemente estable…). Por otro lado, Para cada incremento que se vaya a realizar, se creará una rama “census-nombreFuncionalidad”, donde “nombreFuncionalidad” será el nombre de la funcionalidad que se vaya a realizar. Estas ramas, cada vez que posean la funcionalidad terminada y probada, se incorporarán a la rama “census-feature” mediante un “git merge”.
+
+Cada funcionalidad, bug o tarea a desarrollar en el proyecto será correctamente descrita en una issue. Poseerá mínimo el label “census”.  
