@@ -16,7 +16,7 @@ De momento los documentos se han nombrado de la siguiente forma:
 * [Diario del equipo](https://github.com/Decide-Palkia/decide/wiki/%5BCenso%5D-Diario-del-equipo)
 
 ## Documentos Decide-Palkia-Votacion
-* [Votacion - Portada](https://github.com/Decide-Palkia/decide/wiki/%5BVotacion%5D-Portada)
+* [Portada](https://github.com/Decide-Palkia/decide/wiki/%5BVotacion%5D-Portada)
 
 ## Reuniones de los coordinadores
 * [Reuinones coordinadores](https://github.com/Decide-Palkia/decide/wiki/Reuni%C3%B3n-coordinadores)
