@@ -158,6 +158,20 @@ Para este proyecto se ha elegido la licencia se software libre con copyleft, ya 
 ### Politica de entregables
 ***
 ### Ejercicio de propuesta de cambio
+El esquema a seguir para realizar un cambio en el proyecto es el siguiente:
+1. Crear la issue y asignarla a un miembro del equipo.
+2. Actualizar el repositorio.
+3. Generar la nueva rama _feature_ para el cambio.
+4. Generar el entorno virtual e instalar los requisitos.
+5. Lanzar las pruebas.
+6. Hacer los cambios oportunos.
+7. Hacer los test necesarios y relanzar las pruebas.
+8. Hacer commit de los cambios.
+9. Hacer pull de los cambios.
+10. Merge de las ramas.
+11. Cerrar la issue del cambio.
+
+
 **Añadir en la lista de votaciones un saludo al administrador**
 1. Se crea la incidencia en github y se asigna. (Suponemos que es la número 999)
 En este caso sería: 
@@ -165,9 +179,13 @@ En este caso sería:
 	- Descripicón: Añadir un saludo al administrador (Hola admin) en la vista de listar las votaciones.
 	- Labels: frontend, voting, enhancement
 	- Asignado: 
-2. Actualizar nuestra rama develop (voting-develop): git checkout voting-develop, git pull
+2. Actualizar nuestra rama develop (voting-develop): 
+
+   2.1. `git checkout voting-develop`
+
+   2.2. `git pull`
 3. Crear a partir de develop actualizad, una rama feature con un nombre descriptivo (voting-feature/saludo-admin): git checkout -b voting-feature/saludo-admin
-4. En un entorno virtual, instalar el requirements.txt por si hubiera paquetes nuevos: source bin/activate, pip install -r requirements.txt
+4. En un entorno virtual, instalar el requirements.txt por si hubiera paquetes nuevos: `source bin/activate, pip install -r requirements.txt`
 5. Lanzar las pruebas para asegurarnos que el sistema es estable: `./manage.py test voting`
 6. Hacer el cambio con visual studio: `voting -> templates -> votings.html -> <p> Hola admin </p>`. Para ver los resultados: `./manage.py runserver`
 7. Relanzar las pruebas, para verificar la integridad del sistema: `./manage.py test voting`
