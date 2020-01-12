@@ -129,11 +129,35 @@ Nuestro equipo se ha encargado del incremento del modulo llamado “Census” au
   A partir de ahí, teniendo en máster ya toda la nueva funcionalidad, este volvería a ser desplegado en Heroku  
 
 
-### Entorno de desarrollo (800 palabras aproximadamente)
+### Entorno de desarrollo
 Cada integrante del grupo tiene una forma de trabajar distinta, lo cual hace difícil consensuar un entorno de desarrollo que satisfagan las peticiones de todos los integrantes. Es por esto por lo que cada integrante posee un entorno de trabajo distinto. A continuación, se listan las distintas configuraciones del entorno de trabajo que han habido en el equipo:
-* Máquina virtual Ubuntu 18.04 con Visual Studio Code 2019. Entorno virtual con Python 3.6, Docker 19.03
-* Máquina virtual Ubuntu 18.04 con PyCharm Community Edition 2019. Entorno virtual con Python 3.6, Docker 19.03
-* Máquina virtual Ubuntu 19.10 con Visual Studio Code 2019, Python 3.8, Docker 19.03
+
+| Sistema operativo | IDE | Entorno Virtual | Python | Docker | Git | Navegador |
+|---|---|---|---|---|---|---|
+| Máquina virtual Ubuntu 18.04 | Visual Studio Code 2019 | Sí | 3.6 | 19.03 | CLI | Google Chrome |
+| Máquina virtual Ubuntu 18.04 | PyCharm Community Edition 2019 | Sí | 3.6 | 19.03 | CLI | Mozilla Firefox |
+| Máquina virtual Ubuntu 19.10 | Visual Studio Code 2019 | No | 3.8 | 19.03 | CLI | Google Chrome |
+
+Para comenzar a trabajar con el sistema, en primer lugar se debe clonar el repositorio mediante el uso del comando "git clone [URL del repositorio]".
+En caso de trabajar con un entorno virtual, es necesario crearlo y después, activarlo (cada vez que se comience a interacturar con el ejecutable de python "manage.py" del proyecto). Para ello, una vez instalada la funcionalidad "venv":
+* python3 -m venv <myenvname> (para crear el virtual environment).
+* source <myenvname> (para activar el virtual environment, en la carpeta "bin" del mismo).
+* deactivate (para desactivar el entorno virtual que se encuentre activo).
+
+Una vez hecho esto, se ha de instalar los requisitos del proyecto. Esto se hace mediante la orden "pip install -r requirements.txt" en la raíz del proyecto.
+
+Acto seguido, se ha de crear y configurar la base de datos local. Mediante los comandos:
+* sudo su - postgres 
+* psql-c "create user decide with password 'decide'"
+* psql-c "create database decide owner decide"
+
+A continuación, es necesario congigurar un archivo local_settings.py en el proyecto, en el cual se establecen las configuraciones necesarias para que el proyecto se despliegue.
+
+Seguidamente, se ha de ejecutar la orgen "python manage.py migrate", para aplicar el modelo de datos, y la orden "python manage.py createsuperuser" para la creación del superusuario.
+
+Finalmente, ejecutar la orden "python manage.py runserver" para desplegar la aplicación.
+
+(La anterior información ha sido extraída del PDF de la práctica 2 de la asignatura, relacionada con el despliegue del proyecto Decide: https://1984.lsi.us.es/wiki-egc/images/egc/7/7b/02-Decide-Install_1920.pdf)
 
 ### Gestión de incidencias (1.500 palabras aproximadamente)
 se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso.
