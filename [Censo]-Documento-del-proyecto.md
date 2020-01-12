@@ -138,6 +138,7 @@ Cada integrante del grupo tiene una forma de trabajar distinta, lo cual hace dif
 | Máquina virtual Ubuntu 19.10 | Visual Studio Code 2019 | No | 3.8 | 19.03 | CLI | Google Chrome |
 
 Para comenzar a trabajar con el sistema, en primer lugar se debe clonar el repositorio mediante el uso del comando "git clone [URL del repositorio]".
+
 En caso de trabajar con un entorno virtual, es necesario crearlo y después, activarlo (cada vez que se comience a interacturar con el ejecutable de python "manage.py" del proyecto). Para ello, una vez instalada la funcionalidad "venv":
 * python3 -m venv <myenvname> (para crear el virtual environment).
 * source <myenvname> (para activar el virtual environment, en la carpeta "bin" del mismo).
