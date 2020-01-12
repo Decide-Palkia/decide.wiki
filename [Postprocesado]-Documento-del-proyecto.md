@@ -275,6 +275,72 @@ El proceso sería el siguiente:
 
 Al no existir integración de momento con ningún otro subsistema, no se pueden ver ejemplos de como se desarrollaría el proceso de esta Issue.
 
+
+PROPUESTA DE CAMBIO
+La propuesta del cambio que vamos a explicar es como implementar el algoritmo simple paso a paso.
+Comenzamos yendo a nuestro repositorio de Decide/Palkia y cogiendo la URL de este para hacernos un git clone en nuestro ordenador donde queramos, ya sea directamente en el escritorio o en alguna carpeta concreta.
+Lo siguiente que debemos hacer ajustar los archivos LocalSettings, Dockerfile y demás archivos que tengamos que poner nuestra información para que no de errores.
+Después nos creamos una rama siguiendo el patrón establecido por nuestro equipo de desarrollo, para ello hacemos git branch “nombreRama” y asi la creamos, para cambiarnos a esa rama hacemos git checkout “nombreRama”.
+Una vez en la rama, podemos empezar a trabajar, usaremos por ejemplo Visual Studio Code para realizar la implementación de dicho algoritmo. 
+Recordemos que el algoritmo simple se basa en dividir entre un mismo divisor los votos de los diferentes partidos, siendo el reparto proporcional equitativo entre todos. En general, no es posible alcanzar la proporcionalidad exacta, ya que no es posible asignar un número decimal de escaños. Este problema lo hemos solucionado asignando el resto de los escaños a la mayor parte decimal restante de forma decreciente.
+Una vez tenemos el algoritmo acabado debemos comprobar que funciona correctamente, para ello realizaremos unos tests para poder saber si realmente la implementación del algoritmo ha sido exitosa. 
+Importante mencionar que cada cambio que hagamos debemos hacerle un git commit + git push para subirlo a nuestra rama y no perder lo que llevemos hecho.
+Por ultimo para comprobar que estos tests pasan las pruebas y el algoritmo funciona debemos probarlo usando el comando “python3 ./manage.py test” y si todo va bien se sube con commit+push. Luego travis también pasará las pruebas automaticamente. Recordar que para poder usar el Travis tenemos que ponerle la clave que sacaremos del mismo repositorio en la aplicación de Codacy.
+Si todo funciona y sale bien, podremos hacerle git merge a nuestra rama con la principal para juntarlo con el resto de algoritmos implementados.
+PROPUESTA DE CAMBIO
+La propuesta del cambio que vamos a explicar es como implementar el algoritmo simple paso a paso.
+Comenzamos yendo a nuestro repositorio de Decide/Palkia y cogiendo la URL de este para hacernos un git clone en nuestro ordenador donde queramos, ya sea directamente en el escritorio o en alguna carpeta concreta.
+Lo siguiente que debemos hacer ajustar los archivos LocalSettings, Dockerfile y demás archivos que tengamos que poner nuestra información para que no de errores.
+Después nos creamos una rama siguiendo el patrón establecido por nuestro equipo de desarrollo, para ello hacemos git branch “nombreRama” y asi la creamos, para cambiarnos a esa rama hacemos git checkout “nombreRama”.
+Una vez en la rama, podemos empezar a trabajar, usaremos por ejemplo Visual Studio Code para realizar la implementación de dicho algoritmo. 
+Recordemos que el algoritmo simple se basa en dividir entre un mismo divisor los votos de los diferentes partidos, siendo el reparto proporcional equitativo entre todos. En general, no es posible alcanzar la proporcionalidad exacta, ya que no es posible asignar un número decimal de escaños. Este problema lo hemos solucionado asignando el resto de los escaños a la mayor parte decimal restante de forma decreciente.
+Una vez tenemos el algoritmo acabado debemos comprobar que funciona correctamente, para ello realizaremos unos tests para poder saber si realmente la implementación del algoritmo ha sido exitosa. 
+Importante mencionar que cada cambio que hagamos debemos hacerle un git commit + git push para subirlo a nuestra rama y no perder lo que llevemos hecho.
+Por ultimo para comprobar que estos tests pasan las pruebas y el algoritmo funciona debemos probarlo usando el comando “python3 ./manage.py test” y si todo va bien se sube con commit+push. Luego travis también pasará las pruebas automaticamente. Recordar que para poder usar el Travis tenemos que ponerle la clave que sacaremos del mismo repositorio en la aplicación de Codacy.
+Si todo funciona y sale bien, podremos hacerle git merge a nuestra rama con la principal para juntarlo con el resto de algoritmos implementados.
+PROPUESTA DE CAMBIO
+La propuesta del cambio que vamos a explicar es como implementar el algoritmo simple paso a paso.
+Comenzamos yendo a nuestro repositorio de Decide/Palkia y cogiendo la URL de este para hacernos un git clone en nuestro ordenador donde queramos, ya sea directamente en el escritorio o en alguna carpeta concreta.
+Lo siguiente que debemos hacer ajustar los archivos LocalSettings, Dockerfile y demás archivos que tengamos que poner nuestra información para que no de errores.
+Después nos creamos una rama siguiendo el patrón establecido por nuestro equipo de desarrollo, para ello hacemos git branch “nombreRama” y asi la creamos, para cambiarnos a esa rama hacemos git checkout “nombreRama”.
+Una vez en la rama, podemos empezar a trabajar, usaremos por ejemplo Visual Studio Code para realizar la implementación de dicho algoritmo. 
+Recordemos que el algoritmo simple se basa en dividir entre un mismo divisor los votos de los diferentes partidos, siendo el reparto proporcional equitativo entre todos. En general, no es posible alcanzar la proporcionalidad exacta, ya que no es posible asignar un número decimal de escaños. Este problema lo hemos solucionado asignando el resto de los escaños a la mayor parte decimal restante de forma decreciente.
+Una vez tenemos el algoritmo acabado debemos comprobar que funciona correctamente, para ello realizaremos unos tests para poder saber si realmente la implementación del algoritmo ha sido exitosa. 
+Importante mencionar que cada cambio que hagamos debemos hacerle un git commit + git push para subirlo a nuestra rama y no perder lo que llevemos hecho.
+Por ultimo para comprobar que estos tests pasan las pruebas y el algoritmo funciona debemos probarlo usando el comando “python3 ./manage.py test” y si todo va bien se sube con commit+push. Luego travis también pasará las pruebas automaticamente. Recordar que para poder usar el Travis tenemos que ponerle la clave que sacaremos del mismo repositorio en la aplicación de Codacy.
+Si todo funciona y sale bien, podremos hacerle git merge a nuestra rama con la principal para juntarlo con el resto de algoritmos implementados.
+PROPUESTA DE CAMBIO
+La propuesta del cambio que vamos a explicar es como implementar el algoritmo simple paso a paso.
+Comenzamos yendo a nuestro repositorio de Decide/Palkia y cogiendo la URL de este para hacernos un git clone en nuestro ordenador donde queramos, ya sea directamente en el escritorio o en alguna carpeta concreta.
+Lo siguiente que debemos hacer ajustar los archivos LocalSettings, Dockerfile y demás archivos que tengamos que poner nuestra información para que no de errores.
+Después nos creamos una rama siguiendo el patrón establecido por nuestro equipo de desarrollo, para ello hacemos git branch “nombreRama” y asi la creamos, para cambiarnos a esa rama hacemos git checkout “nombreRama”.
+Una vez en la rama, podemos empezar a trabajar, usaremos por ejemplo Visual Studio Code para realizar la implementación de dicho algoritmo. 
+Recordemos que el algoritmo simple se basa en dividir entre un mismo divisor los votos de los diferentes partidos, siendo el reparto proporcional equitativo entre todos. En general, no es posible alcanzar la proporcionalidad exacta, ya que no es posible asignar un número decimal de escaños. Este problema lo hemos solucionado asignando el resto de los escaños a la mayor parte decimal restante de forma decreciente.
+Una vez tenemos el algoritmo acabado debemos comprobar que funciona correctamente, para ello realizaremos unos tests para poder saber si realmente la implementación del algoritmo ha sido exitosa. 
+Importante mencionar que cada cambio que hagamos debemos hacerle un git commit + git push para subirlo a nuestra rama y no perder lo que llevemos hecho.
+Por ultimo para comprobar que estos tests pasan las pruebas y el algoritmo funciona debemos probarlo usando el comando “python3 ./manage.py test” y si todo va bien se sube con commit+push. Luego travis también pasará las pruebas automaticamente. Recordar que para poder usar el Travis tenemos que ponerle la clave que sacaremos del mismo repositorio en la aplicación de Codacy.
+Si todo funciona y sale bien, podremos hacerle git merge a nuestra rama con la principal para juntarlo con el resto de algoritmos implementados.
+
+# Propuesta de cambio
+La propuesta del cambio que vamos a explicar es como implementar el algoritmo simple paso a paso.
+
+Comenzamos yendo a nuestro repositorio de Decide/Palkia y cogiendo la URL de este para hacernos un git clone en nuestro ordenador donde queramos, ya sea directamente en el escritorio o en alguna carpeta concreta.
+
+Lo siguiente que debemos hacer ajustar los archivos LocalSettings, Dockerfile y demás archivos que tengamos que poner nuestra información para que no de errores.
+
+Después nos creamos una rama siguiendo el patrón establecido por nuestro equipo de desarrollo, para ello hacemos git branch “nombreRama” y asi la creamos, para cambiarnos a esa rama hacemos git checkout “nombreRama”.
+Una vez en la rama, podemos empezar a trabajar, usaremos por ejemplo Visual Studio Code para realizar la implementación de dicho algoritmo. 
+
+Recordemos que el algoritmo simple se basa en dividir entre un mismo divisor los votos de los diferentes partidos, siendo el reparto proporcional equitativo entre todos. En general, no es posible alcanzar la proporcionalidad exacta, ya que no es posible asignar un número decimal de escaños. Este problema lo hemos solucionado asignando el resto de los escaños a la mayor parte decimal restante de forma decreciente.
+
+Una vez tenemos el algoritmo acabado debemos comprobar que funciona correctamente, para ello realizaremos unos tests para poder saber si realmente la implementación del algoritmo ha sido exitosa. 
+
+Importante mencionar que cada cambio que hagamos debemos hacerle un git commit + git push para subirlo a nuestra rama y no perder lo que llevemos hecho.
+
+Por ultimo para comprobar que estos tests pasan las pruebas y el algoritmo funciona debemos probarlo usando el comando “python3 ./manage.py test” y si todo va bien se sube con commit+push. Luego travis también pasará las pruebas automaticamente. Recordar que para poder usar el Travis tenemos que ponerle la clave que sacaremos del mismo repositorio en la aplicación de Codacy.
+
+Si todo funciona y sale bien, podremos hacerle git merge a nuestra rama con la principal para juntarlo con el resto de algoritmos implementados.
+
 # Conclusiones y trabajo futuro
 
 En este proyecto, tras haber completado la entrega a tiempo, se pueden obtener bastantes conclusiones a nivel de equipo y a nivel de proyecto.
