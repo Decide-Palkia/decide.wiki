@@ -90,3 +90,26 @@ La gestión del código es algo primordial a la hora de desarrollar la funcional
 
   Finalmente, los commits deberán de respetar las buenas prácticas de la asignatura: Deberán de tener un título y una descripción concisa y adecuada. Para normalizar el mensaje de los commits, se desarrollará un archivo “.gitmessage” al que se incorporará una estructura predefinida para la correcta realización de los commits al repositorio. 
 
+## ACTA 2019-04
+* Asistentes: 
+  * José Manuel González Gutiérrez
+  * Antonio Martínez Rojas
+  * José Antonio Ferrete Molle
+  * Francisco Batista Núñez
+  * José Manuel Maestre Rodríguez
+
+* Puntos del día: 
+  * Seguimiento del proyecto: Cuál es la situación actual del desarrollo de las funcionalidades, y como vamos a dar fin a las tareas restantes.
+
+* Discusión:  
+  El desarrollo de las funcionalidades del proyecto está viéndose retrasado, ya que los integrantes del equipo han atravesado una época de varias entregas, exámenes, etc. Ciertas funcionalidades, como la de exportar los datos del censo a formato CSV, están terminadas, pero aún quedan bastantes funcionalidades y tareas por llevar a cabo.   
+
+  Se plantea la problemática existente en cuanto a la integración con los demás equipos, ya que tanto los integrantes de nuestro equipo como los de los demás, carecen de experiencia previa (por norma general) en una integración conjunta con un número tan grande de personas/equipos, lo cual ha sido otra de las principales causas del retraso en el desarrollo de las funcionalidades.  
+
+  Debido a que se acerca el período de vacaciones de Navidad, se deben de acordar ciertos asuntos para poder cumplir con el objetivo del proyecto.  
+
+* Conclusiones:  
+  De cara a las vacaciones de navidad, donde las fechas y el desplazamiento de los integrantes es complicado, se acuerda realizar un reporte diario individual (leve) del avance de cada integrante en el desarrollo de sus tareas, para así mantener una visión clara del estado actual del desarrollo. Este reporte se realizará mediante Telegram.   
+
+  Se acuerda también un reparto de tareas, volcadas en issues en el repositorio de GitHub de la organización Decide-Palkia. 
+
