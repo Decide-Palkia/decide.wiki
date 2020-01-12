@@ -43,7 +43,7 @@ Después de este resumen mas general, se mostrará a continuación una tabla don
 | Anglada Reina, Andrea | 62 | 16 | 226 | 0 | 13 | 1. Refactorización de la cabina, 2. Proceso guiado de votación, 3. Cabina con opciones múltiples |
 | Arenas Zayas, María del Carmen | HH | XX | YY | ZZ | II | Descripción breve |
 | Gaitán Barrientos, Francisco | HH | XX | YY | ZZ | II | Descripción breve |
-| Gil Baeza, David | HH | XX | 689 | ZZ | II | Descripción breve |
+| Gil Baeza, David | 80 | 41| 689 | ZZ | II | Descripción breve |
 | González Code, Julián | HH | XX | YY | ZZ | II | Descripción breve |
 | López Vázquez, Vicente | 32 | 5 | 206 | 3 | 5 | Descripción breve |
 | TOTAL | tHH | tXX | tYY | tZZ | tII | Descripción breve |
