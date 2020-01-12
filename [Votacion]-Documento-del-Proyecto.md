@@ -39,6 +39,8 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
 * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
 
+***
+
 ### Integración con otros equipos
 
 * Cabina: la necesidad de generar una nueva interfáz de la cabina debido al cambio del modelo de la votación y el añadido de las candidaturas y candidatos.
@@ -89,11 +91,11 @@ A partir de aquí, los requisitos quedaron asignados y priorizados y comenzó el
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
 debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.
-
+***
 ### Gestión de incidencias (1.500 palabras aproximadamente)
 En este punto, se describe el proceso de gestión de incidencias, la creación, la asignación y el cierre.
 
-###Incidencias Internas
+### Incidencias Internas
 Deberá contener un título descriptivo, así como un mensaje en el cual se detalle el error encontrado y si procede, los pasoso a seguir para replicarlo junto a capturas para indicar el problema. Además, se enlaza al requisito al cual debe hacer referencia.
 
 Deberán añadirse las etiquetas `voting` y otra indicando el estado de criticidad del problema.
@@ -104,14 +106,14 @@ Si se acepta, el desarrollador realiza el análisis necesario para restaurar la 
 
 Ejemplo de issue interna: [Bug en la validación](https://github.com/Decide-Palkia/decide/issues/60)
 
-###Incidencias Externas
+### Incidencias Externas
 Deberá contener un título descriptivo, así como un mensaje en el cual se detalle el error encontrado y si procede, los pasoso a seguir para replicarlo junto a capturas para indicar el problema. Además, se enlaza al requisito al cual debe hacer referencia.
 
 Deberán añadirse las etiquetas `voting` y otra indicando el estado de criticidad del problema y el módulo al que pertenece.
 El creador de la issue deberá comunicar la creación de errores al coordinador de grupos para que este comunique al grupo referenciado dicha issue quedando la gestión en manos del grupo objetivo.
 
 Como ejemplo de issue creada hacia nosostros por otro grupo: [None al recuperar candidaturas](https://github.com/Decide-Palkia/decide/issues/103)
-
+***
 ### Gestión del código fuente
 Anteriormente, ya se ha hecho referencia a la gestión del código fuente, el uso del tandem GitHub y GitKraken para la gestión del repositorio. Debido a la pluralidad de los equipos y a la multitud de desarrolladores, el uso de de GitFlow junto con estas herramientas, da la versatilidad necesaria para la integración entre todos los equipos.
 
@@ -121,7 +123,7 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de la con
 * Proceso de integración continua que usa
 * Herramientas que está usando para dar soporte a ese proceso
 * Cuáles son los (al menos) 5 indicadores de calidad de los builds que ha utilizado para guiar su proceso. De detalles sobre este aspecto.
-
+***
 ### Gestión de liberaciones, despliegue y entregas (1.500 palabras aproximadamente)
 Se explicarán los procesos, técnicas y herramientas para la gestión de las liberaciones, despliegue y entregas del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto:
 
@@ -129,9 +131,10 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de las li
 * Proceso definido para el despliegue
 * Proceso definido para las entregas
 * Política de nombrado e identificación de los entregables
-
+***
 ### Ejercicio de propuesta de cambio
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
 
 ### Conclusiones y trabajo futuro
-se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
+* El desconocimiento del framework es un paso importante en la ejecución y desarrollo de este proyecto, por lo cuál, es necesario más implicación por parte de los alumnos para aprender los conocimientos necesarios para el exito del proyecto.
+* El proceso de comunicación entre los módulos es vital así como el análisis de los requisitos a abordar en el estadio temprano del proyecto.
