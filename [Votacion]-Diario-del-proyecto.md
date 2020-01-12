@@ -56,6 +56,7 @@ _Conclusiones:_
 _Asistentes:_ Todos los miembros.
 
 _Conclusiones:_
+
 Reunión en la que hemos revisado los incrementos acordados en la reunión del dia 21/12 y hemos concluido que habíamos estimado mal la complejidad de los incrementos por lo que no se han desarrollado las líneas suficientes de código. Se ha acordado realizar dos incrementos más:
 * Descripción de votación con Mark Down
 * Modulo de planificador de votaciones
