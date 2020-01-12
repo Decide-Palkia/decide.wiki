@@ -14,7 +14,7 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 | González Gutiérrez, Jose Manuel | 65 | 11 | 370 | 7 | Creación de vista y listados. Creación de la función de eliminar | Descripción breve |
 | Maestre Rodríguez, Jose Manuel | 50 | 5 | 125 | 6 | Creación de funcionalidad de exportar datos del censo a formatos CSV y PDF | Descripción breve |
 | Martínez Rojas, Antonio | 61 | 3 | 250 | 1 | Creación de la función añadir y clonar censos | Descripción breve |
-| TOTAL | tHH | tXX | tYY | tZZ | tII | Descripción breve |
+| TOTAL | 314 | 77 | 1259 | 28 |  | Descripción breve |
 
 **Observaciones**: Algunos de los commits realizados por los integrantes del equipo no se han quedado reflejados en el repositorio debido a mala gestión de las ramas en momentos puntuales. Esto hizo que hubiera que revertir cambios y borrar ramas, teniendo que subir los cambios en un commit muchas veces realizados por otro miembro del equipo.
 
