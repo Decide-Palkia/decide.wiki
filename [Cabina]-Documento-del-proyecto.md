@@ -542,7 +542,7 @@ Como punto de partida creamos una issue indicando el desarrollo a realizar, inte
 
 También es importante el uso de etiquetas para un mejor filtrado de las issues. En este caso hemos usado las etiquetas “booth”, “enhancement” y “test”. 
 
-__2. Crear una nueva rama a partir de la rama principal del desarrollo __
+__ 2. Crear una nueva rama a partir de la rama principal del desarrollo __
 
 Partiendo de la rama develop actualizada, crearemos una rama “feature/help” en la cual realizaremos el incremento. Lo realizaremos usando PyCharm. Este proceso podríamos hacerlo directamente desde la consola de git realizando “git checkout -b ‘feature/help’” si estamos situados en la rama develop. 
 
@@ -550,7 +550,7 @@ Partiendo de la rama develop actualizada, crearemos una rama “feature/help” 
 
 Tras dar al botón de “OK” tendremos nueva rama lista para empezar a trabajar en el incremento. Es importante asegurarse de que estamos situados en la rama que acabamos de crear antes de empezar a trabajar. 
 
-__3. Configurar un entorno virtual  __
+__ 3. Configurar un entorno virtual  __
 
 Aquí tenemos que mencionar una clara diferencia respecto al proceso que seguiríamos si estuviéramos realizando un incremento en Decide, ya que para correr Decide trabajaríamos sobre Ubuntu debido a su añadido de contar con PostgresQL, y en particular en mi caso sobre Ubuntu Bash, una versión de la consola de Ubuntu disponible para descargar desde Microsoft Store. 
 
@@ -564,7 +564,7 @@ Una vez creado y seleccionado el nuevo entorno instalaremos las dependencias del
 
 Como podemos ver, las dependencias han sido instaladas correctamente, por lo que ya podemos empezar a trabajar. 
 
-__4. Realizar el incremento   __
+__ 4. Realizar el incremento   __
 
 A continuación debemos programar el incremento. Para ello crearemos un nuevo método en el archivo bot.py para definir el nuevo comando. 
 
@@ -580,7 +580,7 @@ Cuando el usuario introduzca `/help` el Bot le contestará con cuatro mensajes:
 
 En el código se indica que ese método hace referencia al comando `/help` en la cabecera `@bot.message_handler`. 
 
-__5. Diseñar e implementar tests de la nueva funcionalidad __
+__ 5. Diseñar e implementar tests de la nueva funcionalidad __
 
 En este caso es algo complicado diseñar un test unitario, por lo que realizaremos un test de prueba que siempre devolverá “true” simulando un test unitario. 
 
@@ -592,7 +592,7 @@ Una vez creado el método `test_15_example` ejecutaremos los tests con el comand
 
 Si estuviéramos haciendo un test en Decide debemos asegurarnos de tener las migraciones necesarias en la base de datos con el comando `python3 manage.py migrate` y correr los tests con `python3 manage.py test`. 
 
-__6. Probar el incremento  __
+__ 6. Probar el incremento  __
 
 Para probar la nueva funcionalidad modificaremos momentáneamente el data.json cambiando el token para conectar con un Bot de prueba. 
 
@@ -604,13 +604,13 @@ Una vez cambiado el token del data.json arrancaremos el Bot con `python bot.py` 
 
 Como podemos observar, el incremento funciona como se esperaba. 
 
-__7. Integrar la rama con la principal del desarrollo   __
+__ 7. Integrar la rama con la principal del desarrollo   __
 
 El próximo paso es integrar el desarrollo en develop. Para ello antes tendremos que hacer commit y push en la rama en la que hemos trabajado, pero no antes de restaurar el contenido del data.json que cambiamos en el paso anterior. Una vez hecho esto ejecutaremos `git add bot.py test.py`, `git commit -m ‘feat(help): Implementación del comando help’` (importante seguir el formato de los commits) y `git push origin feature/help`. Una vez hecho esto cambiaremos a la rama develop con `git checkout develop` y ejecutaremos `git merge feature/help`. 
 
 ![](https://i.imgur.com/cPT2k65.png)
 
-__8. Hacer push para correr las pruebas en travis y que se ejecute el despliegue automático en Heroku __
+__ 8. Hacer push para correr las pruebas en travis y que se ejecute el despliegue automático en Heroku __
 
 Como no ha ocurrido ningún conflicto y el merge ha sido satisfactorio, ejecutaremos `git push origin develop`. 
 
@@ -628,13 +628,13 @@ Por último, comprobamos que la construcción ha finalizado y se ha desplegado c
 
 ![](https://i.imgur.com/Sl3RTPk.png)
 
-__9. Probar el incremento en producción __
+__ 9. Probar el incremento en producción __
 
 Si volvemos al Bot de Telegram, en este caso al de producción (`@decide_palkia_bot`), y ejecutamos el comando `/help` podemos observar que funciona correctamente. 
 
 ![](https://i.imgur.com/mKYfrqd.png)
 
-__10. Cerrar la issue __
+__ 10. Cerrar la issue __
 
 Puesto que el desarrollo ha finalizado y la issue se ha completado, la cerraremos para indicar al resto del equipo que ya ha sido finalizada la tarea. 
 
