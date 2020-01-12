@@ -240,9 +240,9 @@ bot, provocó un trabajo secuencial, pero tuvo la ventaja de que los desarrollad
 |---|---|---|---|
 | Virtual Box | 6.0.12 | Herramienta para crear una máquina virtual donde dejar el entorno de desarrollo.  | 1 |
 | Ubuntu | 19.04 (64 bits) | Es el sistema operativo recomendado para todos los alumnos en las clases de prácticas| 2 |
-| Google Chrome | 79.0 (64 bits) | Navegador donde se han realizado todos los test | 2* |
-| Visual Studio Code | 1.41.1 (64 bits) | Se ha utilizado como entorno de desarrollo de todas las funcionalidades asignadas  | 3 |
-| Github Desktop | 2.2.4 (64 bits) | Interfaz gráfica utilizada para simplificar la gestión del código fuente del repositorio | 4 |
+| Google Chrome | 79.0 (64 bits) | Navegador donde se han realizado todos los test | 3 |
+| Visual Studio Code | 1.41.1 (64 bits) | Se ha utilizado como entorno de desarrollo de todas las funcionalidades asignadas  | 4 |
+| Github Desktop | 2.2.4 (64 bits) | Interfaz gráfica utilizada para simplificar la gestión del código fuente del repositorio | 5 |
 
 * ### López Vázquez, Vicente
 | Programa usado | Versión | Porqué se ha empleado | Orden |
