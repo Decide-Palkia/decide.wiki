@@ -14,5 +14,5 @@
 * Pérez Gutiérrez, Manuel Cecilio ()
 
 # Enlaces de interés:
-* [Documento del proyecto]
+* [Documento del proyecto](https://github.com/Decide-Palkia/decide/wiki/%5BVotacion%5D-Documento-del-Proyecto)
 * [Diario del equipo]
