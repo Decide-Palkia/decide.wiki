@@ -70,7 +70,7 @@ Todos los cambios hechos para integrar, ya sean de nuestro módulo o de algún o
 
 ***
 
-[**Volver al índice**](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#%C3%8Dndice)
+[**Volver al índice**](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#documento-del-proyecto)
 
 ***
 
@@ -208,7 +208,7 @@ equipo de desarrollo para el proyecto, incluyendo cambios funcionales y no funci
 
 ***
 
-[**Volver al índice**](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#%C3%8Dndice)
+[**Volver al índice**](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#documento-del-proyecto)
 
 ***
 
@@ -269,7 +269,7 @@ bot, provocó un trabajo secuencial, pero tuvo la ventaja de que los desarrollad
 
 ***
 
-[**Volver al índice**](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#%C3%8Dndice)
+[**Volver al índice**](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#documento-del-proyecto)
 
 ***
 
@@ -333,7 +333,7 @@ bot, provocó un trabajo secuencial, pero tuvo la ventaja de que los desarrollad
 
 ***
 
-[**Volver al índice**](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#%C3%8Dndice)
+[**Volver al índice**](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#documento-del-proyecto)
 
 ***
 
@@ -355,7 +355,7 @@ Céntrese en los aspectos particulares de su proyecto en concreto:
 
 ***
 
-[**Volver al índice**](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#%C3%8Dndice)
+[**Volver al índice**](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#documento-del-proyecto)
 
 ***
 
@@ -491,7 +491,7 @@ También, se han creado etiquetas de Github para distinguir cada una de las Issu
 
 ***
 
-[**Volver al índice**](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#%C3%8Dndice)
+[**Volver al índice**](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#documento-del-proyecto)
 
 ***
 
@@ -506,7 +506,7 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de la con
 
 ***
 
-[**Volver al índice**](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#%C3%8Dndice)
+[**Volver al índice**](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#documento-del-proyecto)
 
 ***
 
@@ -584,7 +584,7 @@ Al respeto del contenido de la wiki se establece que cada módulo de decide tend
 
 ***
 
-[**Volver al índice**](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#%C3%8Dndice)
+[**Volver al índice**](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#documento-del-proyecto)
 
 ***
 
@@ -777,7 +777,7 @@ Al hacer un despliegue, cuando se hayan instalado todas las dependencias del `re
 
 ***
 
-[**Volver al índice**](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#%C3%8Dndice)
+[**Volver al índice**](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#documento-del-proyecto)
 
 ***
 
@@ -821,6 +821,6 @@ En esta parte del documento nos centraremos en diferentes incrementos o cambios,
 
 ***
 
-[**Volver al índice**](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#%C3%8Dndice)
+[**Volver al índice**](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#documento-del-proyecto)
 
 ***
