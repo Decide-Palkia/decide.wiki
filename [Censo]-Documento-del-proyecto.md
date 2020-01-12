@@ -9,12 +9,11 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 
 | Miembro del equipo | Horas | Commits | LoC | Issues | Incremento |
 |---|---|---|---|---|---|
-| Apellidos, nombre | HH | XX | YY | ZZ | II | Descripción breve |
-| Apellidos, nombre | HH | XX | YY | ZZ | II | Descripción breve |
-| Apellidos, nombre | HH | XX | YY | ZZ | II | Descripción breve |
-| Apellidos, nombre | HH | XX | YY | ZZ | II | Descripción breve |
-| Apellidos, nombre | HH | XX | YY | ZZ | II | Descripción breve |
-| Apellidos, nombre | HH | XX | YY | ZZ | II | Descripción breve |
+| Batista Núñez, Francisco | 70| 13| 314| 15| II | Descripción breve |
+| Ferrete Molle, José Antonio | HH | XX | YY | ZZ | II | Descripción breve |
+| González Gutiérrez, Jose Manuel | HH | XX | YY | ZZ | II | Descripción breve |
+| Maestre, Jose Manuel | HH | XX | YY | ZZ | II | Descripción breve |
+| Martínez Rojas, Antonio | HH | XX | YY | ZZ | II | Descripción breve |
 | TOTAL | tHH | tXX | tYY | tZZ | tII | Descripción breve |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
