@@ -265,8 +265,9 @@ bot, provocó un trabajo secuencial, pero tuvo la ventaja de que los desarrollad
 
 ## Gestión de incidencias
 El procedimiento de actuar en el caso de encontrar errores o incidencias suele variar en el caso de que la incidencia se produzca de forma interna, es decir, en el propio equipo o externa, refiriéndonos a la integración entre subsistemas. Tras la verificación de la incidencia, habría que identificar cual sería el alcance de dicha incidencia, es decir, módulos y personas afectadas por dicha incidencia.
-El alcance es necesario determinarlo para restringir dicha incidencia a un solo proyecto o a varios.
-Si la incidencia afecta a más de un proyecto estaríamos hablando de incidencias externas, y si solo afectan a un subsistema serían incidencias de carácter interno.
+
+El alcance es necesario determinarlo para restringir dicha incidencia a un solo proyecto o a varios. Si la incidencia afecta a más de un proyecto estaríamos hablando de incidencias externas, y si solo afectan a un subsistema serían incidencias de carácter interno.
+
 La forma de reportar dichas incidencias sería mediante la creación de issues en Github. Detallaremos, a continuación, el proceso de generar incidencias y sus correspondientes issues a continuación dependiendo de si estas son internas o externas, como hemos explicado anteriormente.
 
 ### Incidencias externas
