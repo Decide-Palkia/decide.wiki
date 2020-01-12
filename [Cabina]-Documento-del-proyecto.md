@@ -22,7 +22,7 @@ Después de este resumen mas general, se mostrará a continuación una tabla don
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 |---|---|---|---|---|---|---|
-| Anglada Reina, Andrea | HH | 16 | 226 | 0 | 3 | Descripción breve |
+| Anglada Reina, Andrea | HH | 16 | 226 | 0 | 13 | Descripción breve |
 | Arenas Zayas, María del Carmen | HH | XX | YY | ZZ | II | Descripción breve |
 | Gaitán Barrientos, Francisco | HH | XX | YY | ZZ | II | Descripción breve |
 | Gil Baeza, David | HH | XX | YY | ZZ | II | Descripción breve |
