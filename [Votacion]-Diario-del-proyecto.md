@@ -62,12 +62,29 @@ Reunión post M1 en la que una vez recibido el feedback del tutor acerca de los 
    * RQ-004-Votacion: Añadir formato y estilo a la descripcion de la votacion. (Necesita integracion con cabina)
    * RQ-005-Votacion: Poder programar la fecha de inicio y fin de las votaciones y que se lancen automaticamente.
 
+## Acta 14/12/2019 – Reunión para preparar la M2
+**Tema:** M2
+_Asistentes:_ Todos los miembros.
+
+_Conclusiones:_
+   * Reunión para preparar la M2 en la que se ha hecho balance de los progresos de los incrementos y se ha configurado Decide para hacer un despliegue continuo en Heroku. 
+
+
+
 ## Acta 21/12/2019 – Reunión para ver cómo vamos a afrontar las navidades
 **Tema:** Navidades
 _Asistentes:_ Todos los miembros.
 
 _Conclusiones:_
    * Reunión en la que se han visto los progresos de Decide y se ha acordado tenerlos todos resueltos para el dia 7/01/2020
+
+## Acta 21/12/2019 – Reunión para ver cómo vamos a afrontar las navidades
+**Tema:** Conclusion trabajo
+_Asistentes:_ Todos los miembros.
+
+_Conclusiones:_
+
+Reunión en la que se han visto los progresos de Decide y se ha acordado tenerlos todos resueltos para el dia 7/01/2020
 
 ## Acta 7/12/2020 – Reunión para ver si se ha hecho todo lo que se mando en invierno y que quedaría
 **Tema:** Conclusion trabajo
