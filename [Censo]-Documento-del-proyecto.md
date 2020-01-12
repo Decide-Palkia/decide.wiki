@@ -12,7 +12,7 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 | Batista Núñez, Francisco | HH| XX| YY| ZZ| II | Descripción breve |
 | Ferrete Molle, José Antonio | 70| 13| 314| 15| Creación de vista para listado de censos, listado de censos, diseño vistas módulo censo, integración de diseño con el resto de módulos.| Descripción breve |
 | González Gutiérrez, Jose Manuel | HH | XX | YY | ZZ | II | Descripción breve |
-| Maestre, Jose Manuel | HH | XX | YY | ZZ | II | Descripción breve |
+| Maestre Rodríguez, Jose Manuel | 59 | 5 | YY | 6 | Creación de funcionalidad de exportar datos del censo a formatos CSV y PDF | Descripción breve |
 | Martínez Rojas, Antonio | HH | XX | YY | ZZ | II | Descripción breve |
 | TOTAL | tHH | tXX | tYY | tZZ | tII | Descripción breve |
 
