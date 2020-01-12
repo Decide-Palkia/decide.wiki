@@ -25,7 +25,7 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 * Nombre-del-equipo: breve descripción de la integración
 * Nombre-del-equipo: breve descripción de la integración
 
-### Descripción del sistema (1.500 palabras aproximadamente)
+### Descripción del sistema
 Decide es un sistema de voto electrónico que implementa un sistema básico de votación, lo que aporta muchas ventajas, como la reducción de costes, mayor accesibilidad para personas con movilidad reducida, o la posibilidad de ser usado por votantes de forma concurrente y desde cualquier parte del mundo en el que se disponga de conexión a internet. 
 
 El sistema Decide está basado en Agora-Voting, un software de votación segura online, y a su vez está compuesto de varios módulos independientes que están conectados mediante API requests. Los módulos son los siguientes: módulo base, módulo autenticación, módulo censo, módulo votación, módulo cabina, módulo mixnet,  módulo postprocesado, y módulo visualización. Nuestro equipo se encarga del módulo censo, por lo que hablaremos de este módulo con más detalle. No obstante, haremos una ligera descripción del resto de módulos para entender mejor cómo funciona el sistema en su totalidad.
