@@ -24,12 +24,12 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 
 | Miembro del equipo | Horas | Commits | LoC | Issues | Incremento |
 |---|---|---|---|---|---|
-| Campaña Álvarez, David | HH | XX | YY | ZZ | II | Descripción breve |
-| Cárdenas Luque, Antonio | HH | XX | YY | ZZ | II | Descripción breve |
-| Delgado Luna, Ángel | HH | XX | YY | ZZ | II | Descripción breve |
-| Lorenzo Pérez, Juan María | HH | XX | YY | ZZ | II | Descripción breve |
+| Campaña Álvarez, David | HH | XX | YY | [7](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Adavcamalv) | II | * Show voting  * Copy Voting  * Validación csv  * Formulario Votación |
+| Cárdenas Luque, Antonio | HH | XX | YY | [8](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Aantcarluq) | II | Descripción breve |
+| Delgado Luna, Ángel | HH | XX | YY | [9](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Aangel96+) | II | Descripción breve |
+| Lorenzo Pérez, Juan María | HH | XX | YY | [6](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Ajualorper) | II | Descripción breve |
 | Pérez Gutiérrez, Manuel Cecilio | HH | XX | YY | [8](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Amanelcecs+) | II | Descripción breve |
-| TOTAL | tHH | tXX | tYY | tZZ | tII | Descripción breve |
+| TOTAL | tHH | tXX | tYY | 38 | tII | Descripción breve |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
