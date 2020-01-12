@@ -56,10 +56,20 @@ Céntrese en los aspectos particulares de su proyecto en concreto:
 * En este apartado sería ideal que pudiera tener un ejemplo de una incidencia que haya gestionado y que haya dado lugar a un proceso de depuración y cómo, usando el proceso definido, pudo solventarla.
 
 ### Gestión del código fuente (1.500 palabras aproximadamente)
-se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto:
+#### Gestión interna
+Se simula un repositorio dentro del repositorio de la organización: la rama “census-feature” será, de forma interna, la conocida rama “develop” habitual en los repositorios git que siguen la metodología GitFlow. De esta forma, toda la funcionalidad que se implemente en esa rama debe de cumplir con los requisitos típicos de una rama “develop” convencional (el código debe de ser funcional, versión estable…).
+Por otro lado, Para cada incremento que se vaya a realizar, se creará una rama “census-nombreFuncionalidad”, donde “nombreFuncionalidad” será el nombre de la funcionalidad que se vaya a realizar (lo suficientemente descriptivo, pero sin alargar en exceso el nombre de dicha rama). Estas ramas, cada vez que posean la funcionalidad terminada y correctamente probada, se incorporarán a la rama “census-feature” mediante la acción “merge”.
 
-* Guía de cómo y cuándo hacer commits: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías.
-* Usage model del repositorio: ¿cómo se gestiona el repositorio tanto del proyecto general como de su subproyecto?
+Cada funcionalidad, bug o tarea a desarrollar en el proyecto será correctamente descrita en una issue. Poseerá mínimo el label “census”, y otras (si procede), como puede ser “bug”. Las issues podrán ser autoasignadas o no, y deberán de ser cerradas una vez que se haya subido el commit al repositorio que de fin al desarrollo de lo descrito en dicha issue. Las issues que describan un bug, deberán poseer una descripción tanto del error, como de la forma de replicarlo, y un screenshoot si procede.
+
+Finalmente, los commits deberán de respetar las buenas prácticas de la asignatura: Deberán de tener un título y una descripción concisa y adecuada. Para normalizar el mensaje de los commits, se desarrollará un archivo “.gitmessage” al que se incorporará una estructura predefinida para la correcta realización de los commits al repositorio. Una buena práctica que se podrá emplear es la asociación de un commit a la issue que de respaldo (usando #XX, donde XX es el id de la issue). Los commits han de realizarse cuando el desarrollador haya hecho un avance considerable en la funcionalidad que esté desarrollando, por lo que hay que evitar hacer commits de forma continua, o en caso contrario, un solo commit cuando la funcionalidad esté totalmente terminada (en caso de que conlleve una gran cantidad de horas de trabajo).
+
+Un ejemplo de lo anteriormente descrito, puede ser la funcionalidad descrita en la issue [127](https://github.com/Decide-Palkia/decide/issues/127), la cual se solventa en la rama [census-pdf](https://github.com/Decide-Palkia/decide/tree/census-pdf) mediante el commit [f542b0e](https://github.com/Decide-Palkia/decide/commit/f542b0e9a3042a6cd4676957d71755231e48215d). Como se puede observar, la funcionalidad no presenta dificultades ni exceso de horas de trabajo en su desarrollo, por lo cual se resuelve en un commit, el cual es asociado con la issue en su título. Posteriormente, cuando la funcionalidad ha sido ya desarrollada y correctamente situada en el repositorio, se realiza un merge a la rama "census-feature", en la cual están todas las funcionalidades de forma estable.
+
+#### Gestión externa
+La gestión del código de cara a la integración con el resto de módulos, es responsabilidad del coordinador del equipo de desarrollo. Su función en cuanto a la gestión del código, será la de establecer un canal de comunicación con el resto de equipos, y cuando se citen todos los equipos para integrar sus funcionalidades, es el encargado de realizar la acción de "merge" de la rama "census-feature" (donde estará presente la versión del proyecto incrementado más estable) en la rama "develop". También resuelverá aquellos conflictos que surjan durante la integración.
+
+Si surgen fallos de código durante la integración, o él mismo detecta necesidades para llevar a cabo dicha acción, deberá levantar issues solicitando dichas necesidades correctamente descritas.
 
 
 ### Gestión de la construcción e integración continua (1.500 palabras aproximadamente)
