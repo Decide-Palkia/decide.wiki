@@ -44,9 +44,18 @@ Reunión post M1 en la que una vez recibido el feedback del tutor acerca de los 
    * RQ-004-Votacion: Añadir formato y estilo a la descripcion de la votacion. (Necesita integracion con cabina)
    * RQ-005-Votacion: Poder programar la fecha de inicio y fin de las votaciones y que se lancen automaticamente.
 
-## Acta 00/00/20XX - Tema
-**Tema:**
+## Acta 21/12/2019 – Reunión para ver cómo vamos a afrontar las navidades
+**Tema:** Navidades
 _Asistentes:_ Todos los miembros.
 
 _Conclusiones:_
-   * 
+   * Reunión en la que se han visto los progresos de Decide y se ha acordado tenerlos todos resueltos para el dia 7/01/2020
+
+## Acta 7/12/2020 – Reunión para ver si se ha hecho todo lo que se mando en invierno y que quedaría
+**Tema:** Conclusion trabajo
+_Asistentes:_ Todos los miembros.
+
+_Conclusiones:_
+Reunión en la que hemos revisado los incrementos acordados en la reunión del dia 21/12 y hemos concluido que habíamos estimado mal la complejidad de los incrementos por lo que no se han desarrollado las líneas suficientes de código. Se ha acordado realizar dos incrementos más:
+* Descripción de votación con Mark Down
+* Modulo de planificador de votaciones
