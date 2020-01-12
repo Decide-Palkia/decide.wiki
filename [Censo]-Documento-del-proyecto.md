@@ -93,8 +93,27 @@ Así pues, los cambios realizados por el equipo Decide-Palkia-Censo son los sigu
 
 7.	Añadida funcionalidad de exportación de los censos en formato csv.
 
-### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción.
+## Visión global del proceso de desarrollo
+
+Nuestro equipo se ha encargado del incremento del modulo llamado “Census” aunque posteriormente ha realizado incrementos en “autentificación”. Tras una primera reunión del grupo y ver que no teníamos gran capacidad de maniobra, se decidió llevar a cabo una interfaz para el control de los censos. Además, nos centraríamos en integrarnos con otros equipos para llevar a cabo sus solicitudes a Censo o a autentificación si se necesitara más información sobre los usuarios.
+Algunas tareas o funcionalidades llevadas a cabo por cada miembro del equipo:
+José Manuel González Gutierrez: Realización de la vista de tabla de censo web tomando información del subsistema votación y el subsistema autentificación, la función de eliminar un censo y añadir información adicional a los usuarios.
+Francisco Batista Núñez: Encargado de las pruebas, ha llevado a cabo funcionalidades de exportación de los datos tomando información del subsistema votación y el subsistema autentificación. Además, se ha encargado de los merges y la comunicación con otros subsistemas.
+José Manuel Maestre Rodríguez: Se ha encargado de funcionalidades de exportación de datos tomando información del subsistema votación y el subsistema autentificación, así como de Travis CI.
+Antonio Martínez Rojas: Se ha encargado de implementar la funcionalidad para añadir usuarios al censo de una votación tomando información del subsistema votación y el subsistema autentificación, así como clonar los censos de una votación a otra para no tener que añadir los usuarios manualmente.
+José Antonio Ferrete Molle: Encargado de documentación y ha implementado los estilos y mantenidos para que tuvieran concordancia con los otros subsistemas, encargado de hacer el subsistema accesible desde el resto de los subsistemas.
+
+### Procesos para el desarrollo del trabajo
+Cada tarea o problema por subsanar se hacía mediante una incidencia en la plataforma GitHub. Esto se reflejaba en el tablero específico para censo. Normalmente era asignado a la persona responsable de la funcionalidad o mas cercana a ella por similitud a sus funcionalidades pasadas para aprovechar el conocimiento que tenia adquirido de estas. En caso de que la carga fuera excesiva para una sola persona o esta ya tuviera demasiada caraga de trabajo se le asignaba a la siguiente más cercana siguiendo este criterio.
+El proceso para desarrollar el trabajo a sido simple. En la organización Decide-Palkia se ha generado una rama “census-feature” la cual equivale a la rama “develop” del equipo si nos guiamos por Git Flow. De esta rama cada integrante creaba otra subrama con el nombre de la funcionalidad o cambio a realizar. Ahí se trabajaba en la funcionalidad, cuando esta era terminada la rama se mergeaba con census-feature. Cuando el incremento fuera importante o hubiera dependencias entre subsistemas las subramas de cada subsistema eran integradas con la rama principal. Todos los integrantes han ido realizando sus funcionalidades en paralelo. Debido a que las funcionalidades eran bastante disjuntas esto no han tenido problemas de cohesión y dependencias.
+Antes de hacer un commit al servidor remoto el sistema debía haber probado la funcionalidad y comprobar que corrían todos los test. En el caso de lanzar un push al remoto y Travis fallar, el integrante debería reparar su código o subsanar el error. 
+
+### Proceso para abordar futuros posibles cambios
+Cualquier cambio que se debiera realizar se abordaría de la siguiente manera.
+En primer lugar, se abrirá una incidencia en la plataforma GitHub. Esta será asignada a la persona adecuada como hemos indicado en el apartado anterior.
+El desarrollo se llevaría a cabo como se ha indicado. Tras terminar Francisco (Encargado de los merges) se encargaría de integrar estos cambios con la rama principal.
+A partir de ahí, teniendo en máster ya toda la nueva funcionalidad, este volvería a ser desplegado en Heroku
+
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
 Cada integrante del grupo tiene una forma de trabajar distinta, lo cual hace difícil consensuar un entorno de desarrollo que satisfagan las peticiones de todos los integrantes. Es por esto por lo que cada integrante posee un entorno de trabajo distinto. A continuación, se listan las distintas configuraciones del entorno de trabajo que han habido en el equipo:
