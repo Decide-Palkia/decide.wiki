@@ -15,4 +15,4 @@
 
 # Enlaces de interés:
 * [Documento del proyecto](https://github.com/Decide-Palkia/decide/wiki/%5BVotacion%5D-Documento-del-Proyecto)
-* [Diario del equipo]
+* [Diario del equipo](https://github.com/Decide-Palkia/decide/wiki/%5BVotacion%5D-Diario-del-proyecto)
