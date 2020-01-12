@@ -28,7 +28,7 @@ Conjunto a esto, para aprovechar las funcionalidades que aportan GitHub, además
 | Cárdenas Luque, Antonio | 80 | 21 | 6 | 1654 | [8](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Aantcarluq) | 1. Lista Votaciones 2. CSS votaciones 3. Mejora CSS show 4. Descarga PDF 5. Coordinación y comunicación entre equipos |
 | Delgado Luna, Ángel | 70 | 23 | 6 | 627 | [9](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Aangel96+) | 1. Modelo Candidato 2. Modelo Candidatura 3. Url Custom 4. Show voting 5. Modulo planificador |
 | Lorenzo Pérez, Juan María | 70 | 10 | 6 | 1032 | [6](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Ajualorper) | 1. Markdown  2. Css formulario votacion  3. Validacion CSV |
-| Pérez Gutiérrez, Manuel Cecilio | 65 | 19 | 6 | 1453 | [8](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Amanelcecs+) | 1. Formulario Votación  2.Modelo Votación |
+| Pérez Gutiérrez, Manuel Cecilio | 65 | 27 | 6 | 1453 | [8](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Amanelcecs+) | 1. Formulario Votación  2.Modelo Votación |
 | TOTAL | 365 | 94 | 30 | 6474 | 38 | 14 |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
@@ -41,6 +41,7 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 
 ***
 ### Evidencias commits y lineas de código
+_En número de commits difiere con los estipulados ya que GitHub Insights no tiene encuenta los merge entre ramas_
 ![Commits y LoC DavCamAlv](https://i.imgur.com/XlcwKbo.jpg)
 ![Commits y LoC AntCarLuq](https://i.imgur.com/hWvgiQg.jpg)
 ![Commits y LoC AncDelLun](https://i.imgur.com/ByZ157k.jpg)
