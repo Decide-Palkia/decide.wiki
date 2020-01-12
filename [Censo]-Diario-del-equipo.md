@@ -20,7 +20,7 @@ Diario del equipo de Censo. Se recopilará el seguimiento de las reuniones que r
 * Total de reuniones presenciales: 1
 * Total de reuniones virtuales: 3
 * Total de tiempo empleado en reuniones presenciales: 1h
-* Total de tiempo empleado en reuniones virtuales: 1h y 25 min
+* Total de tiempo empleado en reuniones virtuales: 3h y 25 min
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2019-01
