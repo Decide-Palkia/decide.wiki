@@ -8,8 +8,8 @@ Dada la extensión del documento, se proporciona a continuación una lista de en
 * [Resumen ejecutivo](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#resumen-ejecutivo)
 * [Descripción del sistema](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#descripci%C3%B3n-del-sistema)
 * [Visión global del proceso de desarrollo](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#visi%C3%B3n-global-del-proceso-de-desarrollo)
-* [Entorno de desarrollo](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#entorno-de-desarrollo-800-palabras-aproximadamente)
-* [Gestión de incidencias](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#gesti%C3%B3n-de-incidencias-1500-palabras-aproximadamente)
+* [Entorno de desarrollo](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#entorno-de-desarrollo)
+* [Gestión de incidencias](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#gesti%C3%B3n-de-incidencias)
 * [Gestión del código fuente](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#gesti%C3%B3n-del-c%C3%B3digo-fuente)
 * [Gestión de la construcción e integración continua](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua)
 * [Gestión de liberaciones, despliegues y entregas](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#gesti%C3%B3n-de-liberaciones-despliegue-y-entregas)
@@ -264,7 +264,7 @@ bot, provocó un trabajo secuencial, pero tuvo la ventaja de que los desarrollad
 ***
 
 
-## Entorno de desarrollo (800 palabras aproximadamente)
+## Entorno de desarrollo
 
 
 * ### Anglada Reina, Andrea
