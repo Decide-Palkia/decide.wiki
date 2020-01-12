@@ -1,6 +1,6 @@
 # Decide-Palkia-Postprocesado
 * Grupo: 24
-* Id de opera: 172
+* Id de opera: 164
 * Curso escolar: 2019/2020
 * Asignatura: Evolución y gestión de la configuración
 * Milestone en el que se entrega la documentación: M3
