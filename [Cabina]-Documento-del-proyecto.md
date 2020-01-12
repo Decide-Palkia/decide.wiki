@@ -190,7 +190,57 @@ equipo de desarrollo para el proyecto, incluyendo cambios funcionales y no funci
 
 
 ## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción.
+
+Nuestro grupo ha desarrollado incrementos funcionales para el módulo de Cabina. Tras una reunión de primera toma de contacto, se realizó un brainstorming de ideas, de las cuales se consensuaron unas cuantas para los incrementos funcionales, las cuales podemos categorizar en 2 grandes bloques. Por un lado, tenemos las que se desarrollarían dentro de la propia aplicación de decide, y por otro, las que son externas a la aplicación de decide.
+
+Primero, abarcaremos una visión global de los incrementos funcionales desarrollados dentro de la propia aplicación de decide. Aquí podemos encontrar el incremento funcional de Maria del Carmen, Julián, Vicente y Andrea. En general, todos tuvieron que empezar por aprender sobre Django, y a manejarse dentro de la aplicación. Luego más concretamente, cada uno tuvo que abarcar distintos aspectos de su incremento funcional:
+
+- Maria del Carmen: Tuvo que desarrollar una nueva interfaz de registro y login para la aplicación. Comenzó averiguando como tratar las credenciales del usuario, y a partir de ahí amplió el modelo, lo cual sirvió para la integración y seguidamente desarrolló la interfaz de login empleando HTML y CSS. Para lograr un mejor resultado manejando esto último, empleó Boostrap de cara al diseño de la interfaz.
+
+- Vicente: Se ha encargado de hacer una interfaz en la que consultar estadísticas sobre las votaciones. Para ello, además de Django, ha tenido que tratar con Javascript. Empleó Canvas para hacer las gráficas y se encargó de hacer la visualización de estas también.
+
+- Julián: Se encargó de la internacionalización de la Página. Para ello, configuró las librerías de i18n en el proyecto, y se encargó de traducir las vistas del proyecto para su traducción. Además, es escalable, de forma que podrían llegar a configurarse más idiomas en el futuro. Al principio, tuvo que enfrentarse a la configuración que esto llevaba y del idioma, hasta que al final consiguió traducir las páginas HTML.
+
+- Andrea: Se encargó de la parte de visualización de las votaciones disponibles, ya que la aplicación de base no disponía de un listado de ellas, y además se encargó de hacer una cabina de votación, desde la cual, para una votación tu pudieses elegir qué opción querías votar y enviarlo. Durante el proceso, tuvo que enfrentarse a como realizar el envío del voto, así como tratar con la  encriptación de este para su posterior almacenamiento, tratando tanto archivos HTML, como Javascript, y el propio código de decide, así como configurar llamadas a la Decide empleando la librería requests de Python.
+
+Por otro lado, fuera de la propia aplicación de Decide, se procedió a desarrollar un bot en Telegram. La idea del bot era permitir el login a través de este, y que cualquier usuario ya logeado pudiese votar en el sistema. Es por ello que se hizo de forma totalmente independiente a la aplicación de Decide. Además, dado que el bot requeriría guardar la información que manda el usuario, así como distinguir cuando el usuario se estaba logeando, etc….Se incorporó al bot una base de datos aparte en SQLite 3 para poder manejar los datos necesarios en las distintas transacciones. Las llamadas a decide se realizarían mediante llamadas GET y llamadas POST. Los miembros que trabajaron en el bot son David y Francisco. Los distintos aspectos que tuvieron que abarcar durante el incremento funcional de cada uno fueron:
+
+- David: Se encargó del montaje inicial del bot. Para ello, empleó la librería de Python pyTelegramBotApi. Preparó los primeros mensajes, se encargó de montar la base de datos del bot y se encargó de implementar el login con la aplicación de Decide.
+
+- Francisco: Se encargó de implementar la opción a votar a través del bot. A partir del id de la votación, permite obtenerla y que se lleven las opciones a la pantalla y que el usuario decida que votar, y a partir de ahí que se envíe el voto del usuario a Decide.
+
+### Procesos para el desarrollo del trabajo
+
+Debido a que como hemos dicho, los incrementos funcionales estaban separados en 2 categorías bien diferenciadas, el desarrollo de trabajo ha sido distinto entre los integrantes del grupo. Primero de todo, todos emplearon Git
+como herramienta de control de versiones y de gestión de código. Se crearían las tareas correspondientes a lo que debían desarrollar siguiendo los patrones acordados, y a partir de ahí cada uno trabajaría sobre una rama propia.
+
+Los que desarrollaron un incremento funcional dentro de la aplicación de Decide, comenzaron a investigar cada uno en su rama su incremento funcional y a trabajar con la aplicación. Se generaron pequeñas dependencias entre ellos, ya que algunos compartían vistas y otros. Se empleó WhatsApp como herramienta de comunicación, y se fueron identificando las distintas dependencias que salían entre los desarrollos llevados en paralelo por Julián, Mari Carmen, Andrea y Vicente. 
+Tras desarrollar investigar inicialmente como realizar su funcionalidad e ir resolviendo las distintas dependencias, dejaban su rama con su tarea realizada y procedían a mergearla en la rama booh-principal, la cual servía para luego unir todos los incrementos desarrollados por ellos.
+
+Paralelamente, David y Fran fueron desarrollando en un repositorio aparte, las funcionalidades del bot. El proceso era el mismo: Dejaban una rama sobre la que se procedería a implementar los incrementos, fueron desarrollando las funcionalidades del bot. En este caso concreto, primero fue necesaria la implementación del incremento funcional de David para que Fran pudiese realizar el suyo.
+
+Los miembros realizarían test de sus respectivas funcionalidades, y la aplicación de Decide y el Bot serían configurados y desplegados aparte, de forma que pudiesen realizar la comunicación estando desplegados.
+
+## Proceso para abordar futuros posibles cambios
+
+De cara a abortar posibles cambios, dependería de en qué parte fuese, si en la propia aplicación de Decide o en el bot de Telegram. Dentro de la propia aplicación de Decide, cualquier cambio se abarcaría de forma parecida a como se han descrito los anteriores incrementos funcionales. Se crearía una rama nueva siguiendo la nomenclaura establecida, se investigaría, se llevaría a cabo su producción, y se resolverían posibles dependencias con vistas y código que tuviesen anteriores incrementos funcionales. Donde puede que variase más el proceso, sería en el bot. Imaginemos que queremos implementar el siguiente incremento funcional: Añadir un comando de `/help` que muestre al usuario el funcionamiento de los otros comandos existentes. Pues bien, de cara a poder resolverlo, se llevaría a cabo el siguiente proceso:
+
+- Se crearía la actividad y se asignaría a uno de los miembros que ha trabajado con el Bot.
+
+- Se crearía una nueva rama en la que el asignado deberá desarrollar el nuevo incremento funcional.
+
+- El desarrollador llevaría a cabo su proceso de investigación y de implementación del nuevo incremento funcional en dicha rama.
+
+- Una vez lo tiene implementado, se encargaría de testear dicha funcionalidad en Telegram, empleando datos existentes en la aplicación de decide para provocar la casuística necesaria para el testeo de la nueva funcionalidad. En este ejemplo concreto, el usuario no requeriría de login ni de ningún tipo de información relevante a la votación, y se podría testear simplemente escribiendo /help al bot Decide Palkia en Telegram. Si la funcionalidad esperada está bien implementada, el usuario recibiría una lista con los distintos comandos disponibles en el bot, así como la explicación de para qué sirve cada uno de ellos.
+
+- Por último, sería mergeado el incremento funcional realizado a la rama máster del repositorio del bot.
+
+A partir de ahí, teniendo en máster ya toda la nueva funcionalidad, este volvería
+a ser desplegado en Heroku.
+
+Como conclusión, se puede observar que los incrementos funcionales han tenido un proceso de desarrollo muy variado y que cambiaba bastante en función de si pertenecía a la propia aplicación de Decide, o de si pertenecía al bot de Telegram que fue implementado aparte. Mientras que la aplicación de Decide sí permitió un trabajo más paralelo entre los que trabajaron en él, a costa de tener pequeñas dependencias que tenían que ir resolviendo por el camino, el bot al principio, debido a que el resto de incrementos dependían primero de que fuese desarrollado el incremento funcional de login desde el
+bot, provocó un trabajo secuencial, pero tuvo la ventaja de que los desarrolladores no sufrieron tantos cambios durante el proceso, debido a que era una funcionalidad desarrollada de forma totalmente independiente.
+
 
 
 ***
@@ -542,7 +592,7 @@ Como punto de partida creamos una issue indicando el desarrollo a realizar, inte
 
 También es importante el uso de etiquetas para un mejor filtrado de las issues. En este caso hemos usado las etiquetas “booth”, “enhancement” y “test”. 
 
-__ 2. Crear una nueva rama a partir de la rama principal del desarrollo __
+__2. Crear una nueva rama a partir de la rama principal del desarrollo__
 
 Partiendo de la rama develop actualizada, crearemos una rama “feature/help” en la cual realizaremos el incremento. Lo realizaremos usando PyCharm. Este proceso podríamos hacerlo directamente desde la consola de git realizando “git checkout -b ‘feature/help’” si estamos situados en la rama develop. 
 
@@ -550,7 +600,7 @@ Partiendo de la rama develop actualizada, crearemos una rama “feature/help” 
 
 Tras dar al botón de “OK” tendremos nueva rama lista para empezar a trabajar en el incremento. Es importante asegurarse de que estamos situados en la rama que acabamos de crear antes de empezar a trabajar. 
 
-__ 3. Configurar un entorno virtual  __
+__3. Configurar un entorno virtual__
 
 Aquí tenemos que mencionar una clara diferencia respecto al proceso que seguiríamos si estuviéramos realizando un incremento en Decide, ya que para correr Decide trabajaríamos sobre Ubuntu debido a su añadido de contar con PostgresQL, y en particular en mi caso sobre Ubuntu Bash, una versión de la consola de Ubuntu disponible para descargar desde Microsoft Store. 
 
@@ -564,7 +614,7 @@ Una vez creado y seleccionado el nuevo entorno instalaremos las dependencias del
 
 Como podemos ver, las dependencias han sido instaladas correctamente, por lo que ya podemos empezar a trabajar. 
 
-__ 4. Realizar el incremento   __
+__4. Realizar el incremento__
 
 A continuación debemos programar el incremento. Para ello crearemos un nuevo método en el archivo bot.py para definir el nuevo comando. 
 
@@ -580,7 +630,7 @@ Cuando el usuario introduzca `/help` el Bot le contestará con cuatro mensajes:
 
 En el código se indica que ese método hace referencia al comando `/help` en la cabecera `@bot.message_handler`. 
 
-__ 5. Diseñar e implementar tests de la nueva funcionalidad __
+__5. Diseñar e implementar tests de la nueva funcionalidad__
 
 En este caso es algo complicado diseñar un test unitario, por lo que realizaremos un test de prueba que siempre devolverá “true” simulando un test unitario. 
 
@@ -592,7 +642,7 @@ Una vez creado el método `test_15_example` ejecutaremos los tests con el comand
 
 Si estuviéramos haciendo un test en Decide debemos asegurarnos de tener las migraciones necesarias en la base de datos con el comando `python3 manage.py migrate` y correr los tests con `python3 manage.py test`. 
 
-__ 6. Probar el incremento  __
+__6. Probar el incremento__
 
 Para probar la nueva funcionalidad modificaremos momentáneamente el data.json cambiando el token para conectar con un Bot de prueba. 
 
@@ -604,13 +654,13 @@ Una vez cambiado el token del data.json arrancaremos el Bot con `python bot.py` 
 
 Como podemos observar, el incremento funciona como se esperaba. 
 
-__ 7. Integrar la rama con la principal del desarrollo   __
+__7. Integrar la rama con la principal del desarrollo__
 
 El próximo paso es integrar el desarrollo en develop. Para ello antes tendremos que hacer commit y push en la rama en la que hemos trabajado, pero no antes de restaurar el contenido del data.json que cambiamos en el paso anterior. Una vez hecho esto ejecutaremos `git add bot.py test.py`, `git commit -m ‘feat(help): Implementación del comando help’` (importante seguir el formato de los commits) y `git push origin feature/help`. Una vez hecho esto cambiaremos a la rama develop con `git checkout develop` y ejecutaremos `git merge feature/help`. 
 
 ![](https://i.imgur.com/cPT2k65.png)
 
-__ 8. Hacer push para correr las pruebas en travis y que se ejecute el despliegue automático en Heroku __
+__8. Hacer push para correr las pruebas en travis y que se ejecute el despliegue automático en Heroku__
 
 Como no ha ocurrido ningún conflicto y el merge ha sido satisfactorio, ejecutaremos `git push origin develop`. 
 
@@ -628,13 +678,13 @@ Por último, comprobamos que la construcción ha finalizado y se ha desplegado c
 
 ![](https://i.imgur.com/Sl3RTPk.png)
 
-__ 9. Probar el incremento en producción __
+__9. Probar el incremento en producción__
 
 Si volvemos al Bot de Telegram, en este caso al de producción (`@decide_palkia_bot`), y ejecutamos el comando `/help` podemos observar que funciona correctamente. 
 
 ![](https://i.imgur.com/mKYfrqd.png)
 
-__ 10. Cerrar la issue __
+__10. Cerrar la issue__
 
 Puesto que el desarrollo ha finalizado y la issue se ha completado, la cerraremos para indicar al resto del equipo que ya ha sido finalizada la tarea. 
 
@@ -644,7 +694,7 @@ Puesto que el desarrollo ha finalizado y la issue se ha completado, la cerraremo
 
 Al hacer el push en la rama develop se han desencadenado varios eventos. Por un lado la construcción en travis con la ejecución de los tests y su posterior construcción en heroku. Para ello el repositorio debe contar con diferentes archivos de configuración. 
 
-__ Tavis __
+__Tavis__
 
 Para la construcción en travis se necesita el archivo `.travis.yml` con el siguiente contenido en este caso. 
 
@@ -652,7 +702,7 @@ Para la construcción en travis se necesita el archivo `.travis.yml` con el sigu
 
 En el bloque `install `se instalan todas las dependencias necesarias, en el `script` se lanzan los tests y el reporte a Codacy, y el bloque `deploy` se encarga de lanzar el despliegue en Heroku según la configuración indicada. 
 
-__ Heroku __
+__Heroku__
 
 Para el despliegue en heroku se necesitan tres archivos: `Procfile`, `runtime.txt` y `requirements.txt`. 
 
@@ -664,7 +714,7 @@ Para el despliegue en heroku se necesitan tres archivos: `Procfile`, `runtime.tx
 
 Como podemos observar, en el archivo `Procfile `se indica un comando a ejecutar, el cual arrancará el Bot. En el archivo `runtime.txt` se indica el entorno a ejecutar y en el `requirements.txt` las dependencias necesarias. 
 
-__ Particularidades con Decide __
+__Particularidades con Decide__
 
 El proceso de construcción en travis y heroku es más complejo para Decide. En el caso del fichero de travis habría que instanciar la base de datos de PostgresQL y en el bloque `before_script` renombrar el archivo `local_settings.travis.py` por `local_settings.py`, además de crear la base de datos. 
 
