@@ -25,11 +25,11 @@ _Asistentes:_ Todos los miembros.
 _Conclusiones:_
 
 Reunión de constitución del equipo formado por los siguientes integrantes:
-o	Campaña Álvarez, David
-o	Cárdenas Luque, Antonio
-o	Delgado Luna, Ángel
-o	Pérez Gutiérrez, Manuel Cecilio
-o	Lorenzo Pérez, Juan María
+* Campaña Álvarez, David
+* Cárdenas Luque, Antonio
+* Delgado Luna, Ángel
+* Pérez Gutiérrez, Manuel Cecilio
+* Lorenzo Pérez, Juan María
 
 Se ha llegado al acuerdo de escoger como prioritario el módulo de Almacenamiento y en segundo lugar el de votación. En el caso de que algún modulo importante quedará huérfano acordamos hacernos cargo en favor de los intereses de todos los grupos involucrados en el proyecto.
 Por ultimo cabe destacar que se ha dejado manifiesto la disposición por coordinarnos con todos los grupos e ir a por la máxima calificación en el proyecto.
