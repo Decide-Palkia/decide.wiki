@@ -38,7 +38,6 @@ Diario del equipo de Censo. Se recopilará el seguimiento de las reuniones que r
   * Cómo nos vamos a comunicar de forma interna.
 
 * Discusión:  
-
   Cada integrante del grupo tiene una forma de trabajar distinta, lo cual hace difícil consensuar un entorno de desarrollo que satisfagan las peticiones de todos los integrantes. Se proponen multitud de entornos, configuraciones y combinaciones de ellos.
 
   De forma grupal, se propone de forma consensuada el siguiente esquema de trabajo:
