@@ -209,6 +209,7 @@ bot, provocó un trabajo secuencial, pero tuvo la ventaja de que los desarrollad
 | Firefox Browser | 71.0 (64 bits) | Navegador donde se han llevado a cabo todas las comprobaciones | 2* |
 | Visual Studio Code | 1.41.1 (64 bits) | Se ha utilizado como entorno de desarrollo de todas las funcionalidades asignadas  | 3 |
 | Github Desktop | 2.2.4 (64 bits) | Interfaz gráfica utilizada para simplificar la gestión del código fuente del repositorio | 4 |
+| DataGrip | 2019.3.1 (64 bits) | IDE multiplataforma para bases de datos, empleado para visualizar los datos insertados durante el desarrollo | 5 |
 
 * ### Arenas Zayas, María del Carmen
 | Programa usado | Versión | Porqué se ha empleado | Orden |
@@ -217,16 +218,18 @@ bot, provocó un trabajo secuencial, pero tuvo la ventaja de que los desarrollad
 | Ubuntu | 19.04 (64 bits) | Es el sistema operativo que se nos recomendó a todos los alumnos en las clases de prácticas| 2 |
 | Firefox Browser | 71.0 (64 bits) | Navegador donde se han llevado a cabo todas las comprobaciones | 2* |
 | Visual Studio Code | 1.41.1 (64 bits) | Se ha utilizado como entorno de desarrollo de todas las funcionalidades asignadas  | 3 |
-| Github Desktop | 2.2.4 (64 bits) | Interfaz gráfica utilizada para simplificar la gestión del código fuente del repositorio | 4 |
+| DataGrip | 2019.3.1 (64 bits) | IDE multiplataforma para bases de datos, empleado para visualizar los datos insertados durante el desarrollo | 4 |
+| Selenium | 3.16.1 | Se ha usado la extensión de Firefox para la realización de las pruebas de vistas | 5 |
 
 * ### Gaitán Barrientos, Fancisco
 | Programa usado | Versión | Porqué se ha empleado | Orden |
 |---|---|---|---|
 | Virtual Box | 6.0.12 | Herramienta para crear una máquina virtual donde dejar el entorno de desarrollo.  | 1 |
 | Ubuntu | 19.04 (64 bits) | Es el sistema operativo que se nos recomendó a todos los alumnos en las clases de prácticas| 2 |
-| Firefox Browser | 71.0 (64 bits) | Navegador donde se han llevado a cabo todas las comprobaciones | 2* |
 | Visual Studio Code | 1.41.1 (64 bits) | Se ha utilizado como entorno de desarrollo de todas las funcionalidades asignadas  | 3 |
-| Github Desktop | 2.2.4 (64 bits) | Interfaz gráfica utilizada para simplificar la gestión del código fuente del repositorio | 4 |
+| DB Browser for SQLite | 3.11.2  | Es una herramienta de software libre que permite realizar operaciones y modificar bases de datos en SQLite. Ha sido necesaria para el manejo de la base de datos externa del bot de telegram | 4 |
+| Postman | 7.13.0  | Herramienta utilizada para testear lasllamadas get y post realizadas a Decide de unamanera más rápida | 5 |
+| Telegram Desktop | 5.13.1 |  Versión de escritorio de la aplicación de Telegram empleada para probar el bot | 6 |
 
 * ### Gil Baeza, David
 | Programa usado | Versión | Porqué se ha empleado | Orden |
@@ -254,6 +257,7 @@ bot, provocó un trabajo secuencial, pero tuvo la ventaja de que los desarrollad
 | Google Chrome | 79.0 (64 bits) | Navegador donde se han realizado todos los test | 4 |
 | Selenium | 3.16.1 | Se ha usado la extensión de Chrome para la realización de las pruebas de vistas | 5 |
 
+2*: Navegador predeterminado que viene al instalar Ubuntu
 
 ***
 
