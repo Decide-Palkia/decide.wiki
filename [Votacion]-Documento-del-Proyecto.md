@@ -141,6 +141,7 @@ Anteriormente, ya se ha hecho referencia a la gestión del código fuente, el us
 Para la gestión de los commits, se ha seguido el siguiente esquema:
 
 `<type>(<scope>): <subject>`
+
 **type**
 * feat (new feature)
 * fix (bug fix)
