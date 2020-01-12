@@ -10,11 +10,11 @@ Diario del equipo de Votación. Se recopilará el seguimiento de las reuniones q
 * Pérez Gutiérrez, Manuel Cecilio
 
 # Resumen de total de reuniones empleadas en el equipo
-* Total de reuniones: 
-* Total de reuniones presenciales: 
-* Total de reuniones virtuales: 
-* Total de tiempo empleado en reuniones presenciales: 
-* Total de tiempo empleado en reuniones virtuales: 
+* Total de reuniones: 6
+* Total de reuniones presenciales: 6
+* Total de reuniones virtuales: 0
+* Total de tiempo empleado en reuniones presenciales: 6 horas
+* Total de tiempo empleado en reuniones virtuales: 0 horas
 
 # Actas
 
@@ -67,7 +67,10 @@ Reunión post M1 en la que una vez recibido el feedback del tutor acerca de los 
 _Asistentes:_ Todos los miembros.
 
 _Conclusiones:_
-   * Reunión para preparar la M2 en la que se ha hecho balance de los progresos de los incrementos y se ha configurado Decide para hacer un despliegue continuo en Heroku. 
+
+En la reunión se ha llevado a cabo un balance de los progresos realizados en los distintos incrementos:
+- se han realizado modificaciones en los modelos de la clase model.py, añadiendo candidato (Candidate) y candidatura CandidatesGroup)
+Además se ha realizado correctamente la configuración de Decide para poder hacer el despliegue continuo de la aplicación en Heroku. 
 
 
 
