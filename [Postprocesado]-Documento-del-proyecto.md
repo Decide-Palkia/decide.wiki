@@ -46,7 +46,24 @@ Cambios que se han desarrollado para el proyecto:
 
 Para hacernos una idea de como es nuestro proceso de desarrollo vamos a poner como ejemplo como se ha desarrollado la nueva funcionalidad de la votación con la ley d'hodnt. Esta funcionalidad consiste en que la asignación de escaños de las distintas votaciones se hagan por medio de la ley d'hodnt, para saber más de ella consultar aquí: [d'hodnt](https://es.wikipedia.org/wiki/Sistema_D'Hondt)
 
-Para el proceso de desarrollo hemos utilizado herramientas de gestión de equipo como Trello y Github para definir las tareas que debemos hacer y asignarlas a los distintos miembros del equipo. Definir las tareas y asignarlas a los miembros del equipo es lo primero que se hace.
+Para el proceso de desarrollo hemos utilizado herramientas de gestión de equipo como Trello y Github para definir las tareas que debemos hacer y asignarlas a los distintos miembros del equipo. Definir las tareas y asignarlas a los miembros del equipo es lo primero que se hace, siendo los miembros del equipo los que se ponen de acuerdo a la hora de asignarselas. En la implementación de la ley d'hodnt definimos las tareas en Trello de:
+
+* Implementación algoritmo de la ley d'hodnt.
+
+* Test de la ley d'hodnt.
+
+Estas no son las únicas tareas definidas para esta implementación, pero sí las principales. Las otras tareas son correciones de bugs, e integraciones con los otros algoritmos, como por ejemplo: [issue](https://github.com/Decide-Palkia/decide/issues/92)
+
+Una vez echo esto hay que codificar las tareas. Para ello hemos usado el editor Visual Studio Code y todas las herramientas descritas en el apartado [entorno de desarrollo](https://github.com/Decide-Palkia/decide/wiki/%5BPostprocesado%5D-Documento-del-proyecto#entorno-de-desarrollo). Como se puede observar en las tareas definidas hay dos tareas diferentes para hacer la implementación y los test, en este caso concreto las tareas han sido desarrolladas por mimbreros del equipo distintos, por lo que el que hace los test depende de que el primero termine su código y lo suba al repositorio compartido, que por cierto es el encargado de la implementación del algoritmo el que crea la nueva rama de trabajo [postproc-feature/dhodnt](https://github.com/Decide-Palkia/decide/tree/postproc-feature/dhondt). En esta rama trabajarán conjuntamente los dos miembros del equipo, ayudandose mutuamente ya que su trabajo está íntimamente relacionado. Cabe destacar que si más adelante surgen problemas relacionados con esta funcionalidad pueden resolverse en esta rama o en la principal, y quien resuelva estos problemas puede ser otro miembro del equipo que no tuviera relación previa con esta funcionalidad.
+
+Cuando uno de los miembros ha terminado una jornada de trabajo hace un commit a su rama de trabajo, en este caso postproc-feature/dhodnt. Este commit se realiza siempre que no se causen problemas a otros miembros del equipo, como por ejemplo que con el código nuevo dejen de funcionar otras funcionalidades o que no se pueda ejecutar el proyecto, o situaciones parecidas. Y así commit tras commit se realiza la tarea.
+
+Una vez están realizadas las tareas se cierran las issues o se mueven las tarjetas de Trello a la columna de hecho. Después, se mergea a o desarrollado a la rama postproc-principal, solucionando los conflictos. Por último se hace la integración con otras funcionalidades si fuera preciso.
+
+En este caso era necesario integrar el algoritmo d'hodnt con la ley de paridad y con la asignación de escaños sin paridad. La primera integración fue llevada acabo en la rama [postproc-feature/paridad](https://github.com/Decide-Palkia/decide/tree/postproc-feature/paridad), ya que necesitabamos el algoritmo d'hodnt para testear la ley de paridad. Y en cuanto a la otra fue hecha en la rama [postproc-principal](https://github.com/Decide-Palkia/decide/tree/postproc-principal).
+
+Una vez hecho esto ya tenemos completada nuestra nueva funcionalidad de la ley d'hodnt.
+
 
 
 # Gestión del código fuente
