@@ -10,6 +10,11 @@ De momento los documentos se han nombrado de la siguiente forma:
 * [Documento del proyecto](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto)
 * [Diario del equipo](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Diario-del-equipo)
 
+## Documentos Decide-Palkia-Censo
+* [Portada](https://github.com/Decide-Palkia/decide/wiki/%5BCenso%5D--Portada)
+* [Documento del proyecto](https://github.com/Decide-Palkia/decide/wiki/%5BCenso%5D-Documento-del-proyecto)
+* [Diario del equipo](https://github.com/Decide-Palkia/decide/wiki/%5BCenso%5D-Diario-del-equipo)
+
 ## Documentos Decide-Palkia-Cabina
 * [Portada](https://github.com/Decide-Palkia/decide/wiki/%5BVotacion%5D-Portada)
 
