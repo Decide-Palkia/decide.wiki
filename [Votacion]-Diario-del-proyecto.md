@@ -1,4 +1,4 @@
-Diario del equipo de VOtación. Se recopilará el seguimiento de las reuniones que realizará el equipo.
+Diario del equipo de Votación. Se recopilará el seguimiento de las reuniones que realizará el equipo.
 
 # Decide-Palkia-Votación
 
@@ -20,7 +20,7 @@ Diario del equipo de VOtación. Se recopilará el seguimiento de las reuniones q
 
 ## Acta 00/00/20XX - Tema
 **Tema:**
-_Asistentes:_
+_Asistentes:_ Todos los miembros.
 
 _Conclusiones:_
    * 
