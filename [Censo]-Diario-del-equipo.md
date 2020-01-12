@@ -32,7 +32,7 @@ Diario del equipo de Censo. Se recopilará el seguimiento de las reuniones que r
   * Francisco Batista Núñez
   * José Manuel Maestre Rodríguez
 
-* Puntos del dia:
+* Puntos del dia:  
   * Entorno de desarrollo que se va a usar a lo largo de la ejecución del proyecto.
   * Cómo se va a trabajar de forma grupal.
   * Cómo nos vamos a comunicar de forma interna.
