@@ -77,28 +77,17 @@ Todos los cambios hechos para integrar, ya sean de nuestro módulo o de algún o
 
 ## Descripción del sistema
 
-La aplicación de Decide originalmente contaba con una funcionalidad básica de votación
-mediante un formulario de opción única. El equipo ha querido modificar varios módulos de los
-que se componía la aplicación para mejorarla, además del asignado inicialmente:
+La aplicación de Decide originalmente contaba con una funcionalidad básica de votación mediante un formulario de opción única. El equipo ha querido modificar varios módulos de los que se componía la aplicación para mejorarla, además del asignado inicialmente:
 
 * Cabina
 * Visualización
 * Autenticación
 
-A su vez, los miembros del equipo se han dividido en dos proyectos. Por una parte, se han
-realizado mejoras funcionales y no funcionales sobre la aplicación web de Decide, creando una
-página web más accesible y con una mejor estética. Por otra parte, se ha desarrollado un bot
-para la plataforma de Telegram, la cual tiene soporte móvil lo cual permite que la aplicación
-sea más accesible.
+A su vez, los miembros del equipo se han dividido en dos proyectos. Por una parte, se han realizado mejoras funcionales y no funcionales sobre la aplicación web de Decide, creando una página web más accesible y con una mejor estética. Por otra parte, se ha desarrollado un bot para la plataforma de Telegram, la cual tiene soporte móvil lo cual permite que la aplicación sea más accesible.
 
 ### Requisitos planteados
 
-Durante las primeras reuniones con los demás módulos del proyecto principal, se llegó a una
-serie de acuerdos con respecto a la integración entre los diferentes módulos. Dado que se
-decidió que se iba a emplear una integración completa del proyecto, se tomaron en cuenta los
-cambios que iban a realizar otros equipos y como repercutiría en nuestro desarrollo de la
-aplicación, tomando estos cambios como un requisito más a satisfacer si se quería realizar
-dicha integración.
+Durante las primeras reuniones con los demás módulos del proyecto principal, se llegó a una serie de acuerdos con respecto a la integración entre los diferentes módulos. Dado que se decidió que se iba a emplear una integración completa del proyecto, se tomaron en cuenta los cambios que iban a realizar otros equipos y como repercutiría en nuestro desarrollo de la aplicación, tomando estos cambios como un requisito más a satisfacer si se quería realizar dicha integración.
 
 1. Se desea implementar una interfaz más intuitiva y accesible mediante el uso de plantillas de páginas web convencionales.
 1. Crear un mejorado sistema de autenticación y edición para los usuarios, con el que puedan registrarse y entrar en la página de manera sencilla, además de tener acceso a su perfil para poder modificarlo.
@@ -110,90 +99,25 @@ dicha integración.
 
 ### Funcionalidades de la solución planteada
 
-Dados los requisitos planteados anteriormente, se presentan a continuación
-esquemáticamente las funcionalidades de la solución propuesta por el equipo de desarrollo,
-así como la arquitectura y los componentes de dicha solución.
+Dados los requisitos planteados anteriormente, se presentan a continuación esquemáticamente las funcionalidades de la solución propuesta por el equipo de desarrollo, así como la arquitectura y los componentes de dicha solución.
 
-1. Nuevo sistema de **autenticación y registro**. Los usuarios tendrán que proporcionar
-adicionalmente sexo, edad y localidad al realizar su registro en la página. Esto ha sido añadido
-para que se puedan tener estadísticas más variadas a la hora de mostrar los resultados de las
-votaciones. Además de la refactorización de los métodos de login, logout y registro, se ha
-añadido la posibilidad de acceder a un perfil personal en el cual el usuario puede consultar y
-modificar sus datos. La funcionalidad al completo ha sido desarrollada utilizado el framework
-de Django. Se ha utilizado el patrón MVC para el desarrollo de esta funcionalidad haciendo uso
-de clases de Django como la clase Forms para la creación y manipulación de formularios.
-También se han añadido comprobaciones adicionales a estos métodos de cara al servidor.
+1. Nuevo sistema de **autenticación y registro**. Los usuarios tendrán que proporcionar adicionalmente sexo, edad y localidad al realizar su registro en la página. Esto ha sido añadido para que se puedan tener estadísticas más variadas a la hora de mostrar los resultados de las votaciones. Además de la refactorización de los métodos de login, logout y registro, se ha añadido la posibilidad de acceder a un perfil personal en el cual el usuario puede consultar y modificar sus datos. La funcionalidad al completo ha sido desarrollada utilizado el framework de Django. Se ha utilizado el patrón MVC para el desarrollo de esta funcionalidad haciendo uso de clases de Django como la clase Forms para la creación y manipulación de formularios. También se han añadido comprobaciones adicionales a estos métodos de cara al servidor.
 
-2. **Proceso guiado de votación**. Las votaciones originalmente no contaban con un proceso
-guiado en el proyecto principal, ya que había que acceder a ellas a través de URL, para lo cual
-necesitábamos conocer a priori el identificador de la votación. Utilizando también el
-framework de Django se ha seguido empleando el patrón MVC para crear esta nueva
-funcionalidad, la cual consiste en enlazar un botón en la página principal con una lista de
-votaciones que son propias del usuario. Utilizando los objetos de Django, se hacen las
-comprobaciones oportunas a las votaciones que se muestran e esta página (si son accesibles
-para el usuario logado, si el momento actual está comprendido entre las fechas de inicio y
-finalización de la votación, entre otras). Una vez recuperadas todas las votaciones, estas se
-muestran al usuario, el cual puede decidir qué votación quiere y mediante un solo click, puede
-acceder a la votación elegida.
+2. **Proceso guiado de votación**. Las votaciones originalmente no contaban con un proceso guiado en el proyecto principal, ya que había que acceder a ellas a través de URL, para lo cual necesitábamos conocer a priori el identificador de la votación. Utilizando también el framework de Django se ha seguido empleando el patrón MVC para crear esta nueva funcionalidad, la cual consiste en enlazar un botón en la página principal con una lista de votaciones que son propias del usuario. Utilizando los objetos de Django, se hacen las comprobaciones oportunas a las votaciones que se muestran e esta página (si son accesibles para el usuario logado, si el momento actual está comprendido entre las fechas de inicio y finalización de la votación, entre otras). Una vez recuperadas todas las votaciones, estas se muestran al usuario, el cual puede decidir qué votación quiere y mediante un solo click, puede acceder a la votación elegida.
 
-3. **Nueva cabina** de votación con opciones múltiples. Dado a que el grupo ha decidido
-integrarse con los demás módulos de la página, era primordial crear un tipo de votación
-múltiple ya que las votaciones para el congreso y la presidencia lo exigen. La cabina de
-votación ha sido totalmente refactorizada y adaptada al patrón MVC para seguir la
-homogeneidad de patrón en el propio equipo de desarrollo. La cabina original, ha sido
-trasladada a este patrón, añadiendo nuevas comprobaciones que en la anterior, hecha en
-Javascript, no se hacían. Todo esto ha sido refactorizado sin afectar a la comunicación con el
-modulo de store, el cual está encargado de guardar los votos, ya que estos se envían de la
-misma manera: una petición POST con los datos en formato JSON. Además, la nueva cabina
-cuenta con opciones múltiples ya que nos permite elegir tanto presidente (opción única y de
-obligatoria selección, con opción a voto nulo) como diputados (opción múltiple, pudiéndose
-mandar en blanco). Ambas elecciones (tanto la elección del presidente como de los diputados)
-se mandan a la cabina para su posterior encriptación. El método de la encriptación sigue
-siendo el mismo, solo que la opción a encriptar pasa por una reestructuración de manera que
-se separan los ids de los candidatos elegidos por “000”, lo cual se debe tener en cuenta para la
-posterior desencriptación.
+3. **Nueva cabina** de votación con opciones múltiples. Dado a que el grupo ha decidido integrarse con los demás módulos de la página, era primordial crear un tipo de votación múltiple ya que las votaciones para el congreso y la presidencia lo exigen. La cabina de votación ha sido totalmente refactorizada y adaptada al patrón MVC para seguir la homogeneidad de patrón en el propio equipo de desarrollo. La cabina original, ha sido trasladada a este patrón, añadiendo nuevas comprobaciones que en la anterior, hecha en Javascript, no se hacían. Todo esto ha sido refactorizado sin afectar a la comunicación con el modulo de store, el cual está encargado de guardar los votos, ya que estos se envían de la
+misma manera: una petición POST con los datos en formato JSON. Además, la nueva cabina cuenta con opciones múltiples ya que nos permite elegir tanto presidente (opción única y de obligatoria selección, con opción a voto nulo) como diputados (opción múltiple, pudiéndose mandar en blanco). Ambas elecciones (tanto la elección del presidente como de los diputados) se mandan a la cabina para su posterior encriptación. El método de la encriptación sigue siendo el mismo, solo que la opción a encriptar pasa por una reestructuración de manera que se separan los ids de los candidatos elegidos por “000”, lo cual se debe tener en cuenta para la posterior desencriptación.
 
-4. **Internacionalización** de la aplicación web. La internacionalización se ha realizado
-mediante el uso de la librería i18n, la cual se ha integrada en el proyecto Django que ha
-desarrollado el equipo. Se proporciona en la aplicación, un botón de selección de idioma
-mediante el cual el usuario tiene la posibilidad de cambiar toda la aplicación al idioma deseado
-(y disponible). La librería proporciona un sencillo método de traducción con el cual se pueden
-añadir todos los idiomas que se deseen a la página, modificando el archivo de traducciones 
-para ello. La librería escogida funciona siempre que en las plantillas html se referencie a las
-palabras que se deseen traducir mediante la palabra “trans”, lo cal ha hecho que nuestra
-interfaz sea totalmente traducible.
+4. **Internacionalización** de la aplicación web. La internacionalización se ha realizado mediante el uso de la librería i18n, la cual se ha integrada en el proyecto Django que ha desarrollado el equipo. Se proporciona en la aplicación, un botón de selección de idioma mediante el cual el usuario tiene la posibilidad de cambiar toda la aplicación al idioma deseado (y disponible). La librería proporciona un sencillo método de traducción con el cual se pueden añadir todos los idiomas que se deseen a la página, modificando el archivo de traducciones  para ello. La librería escogida funciona siempre que en las plantillas html se referencie a las palabras que se deseen traducir mediante la palabra “trans”, lo cal ha hecho que nuestra interfaz sea totalmente traducible.
 
-5. **Visualización gráfica** de los resultados. Esta funcionalidad, a diferencia de las
-anteriores las cuales necesitaban de un mayor procesado de datos para el servidor, se limita al
-uso de Javascript y componentes HTML para su implementación. Se han creado varias
-funciones de recuento de votos por opción, obtención de porcentajes, calculo total de número
-de votos, entre otras, para mostrar los resultados de la votación. Además, se han añadido
-funciones para el estilo y creación de las gráficas para que el resultado sea visual y agradable al
-usuario. Cabe destacar, que se pensaba ofrecer más opciones tras la integración total de la
-plataforma al añadir la votación para el congreso y presidencia, pero por la poca participación
-del equipo encargado del subsistema de postprocesado, no hemos conseguido que la
-visualización sea acorde al nuevo voto y ha sido mejorada con menos funcionalidades de las
-que se tenía prevista.
+5. **Visualización gráfica** de los resultados. Esta funcionalidad, a diferencia de las anteriores las cuales necesitaban de un mayor procesado de datos para el servidor, se limita al uso de Javascript y componentes HTML para su implementación. Se han creado varias funciones de recuento de votos por opción, obtención de porcentajes, calculo total de número
+de votos, entre otras, para mostrar los resultados de la votación. Además, se han añadido funciones para el estilo y creación de las gráficas para que el resultado sea visual y agradable al usuario. Cabe destacar, que se pensaba ofrecer más opciones tras la integración total de la plataforma al añadir la votación para el congreso y presidencia, pero por la poca participación del equipo encargado del subsistema de postprocesado, no hemos conseguido que la visualización sea acorde al nuevo voto y ha sido mejorada con menos funcionalidades de las que se tenía prevista.
 
-6. Integración de funcionalidad de cabina completa en **bot de Telegram**. El desarrollo del
-bot de telegram se ha realizado en un proyecto separado, en paralelo a la aplicación principal
-de Decide. Para esta funcionalidad se han creado dos archivos Python principalmente (además
-de los tests). El archivo “bot.py” el cual es el que se encarga del funcionamiento del bot. En
-este archivo encontramos dos tipos de método principalmente. Por una parte, el método
-encargado de la identificación de comandos que introduce el usuario (“/start”, “/login”, entre
-otros) y por otra parte tenemos el método encargado de todo texto que el usuario mande que
-no sea un comando. Este método posee una lógica mucho más compleja ya que debe
-funcionar como una máquina de estados e identificar, en que estado se encuetra el bot y en
-función de ello dar un valor al valor introducido. También encontramos el archivo “auxiliar.py”
-que es el encargado de comunicarse con la base de datos. El bot utiliza una base de datos,
-también paralela, de sqlite. Esta base de datos guarda información que no interesa a la
-aplicación principal de Decide (como estados por los que pasa el bot, token del chat de
-Telegram para la identificación del usuario, entre otras).
+6. Integración de funcionalidad de cabina completa en **bot de Telegram**. El desarrollo del bot de telegram se ha realizado en un proyecto separado, en paralelo a la aplicación principal de Decide. Para esta funcionalidad se han creado dos archivos Python principalmente (además de los tests). El archivo “bot.py” el cual es el que se encarga del funcionamiento del bot. En este archivo encontramos dos tipos de método principalmente. Por una parte, el método encargado de la identificación de comandos que introduce el usuario (“/start”, “/login”, entre otros) y por otra parte tenemos el método encargado de todo texto que el usuario mande que no sea un comando. Este método posee una lógica mucho más compleja ya que debe funcionar como una máquina de estados e identificar, en que estado se encuetra el bot y en función de ello dar un valor al valor introducido. También encontramos el archivo “auxiliar.py” que es el encargado de comunicarse con la base de datos. El bot utiliza una base de datos, también paralela, de sqlite. Esta base de datos guarda información que no interesa a la aplicación principal de Decide (como estados por los que pasa el bot, token del chat de Telegram para la identificación del usuario, entre otras).
 
 ### Enumeración de cambios
 
-En la siguiente enumeración, se incluirán específicamente los cambios que ha realizado el
-equipo de desarrollo para el proyecto, incluyendo cambios funcionales y no funcionales.
+En la siguiente enumeración, se incluirán específicamente los cambios que ha realizado el equipo de desarrollo para el proyecto, incluyendo cambios funcionales y no funcionales.
 
 1. Creación de plantilla index y menú de navegación utilizando estilos de Bootstrap
 2. Refactorización de métodos de autenticación con nuevas comprobaciones
@@ -362,27 +286,11 @@ Céntrese en los aspectos particulares de su proyecto en concreto:
 
 ## Gestión del código fuente
 
-La gestión del código fuente se ha llevado a cabo mediante el software de control de versiones
-Git. El equipo en general se ha decantado por esta herramienta ya que es la más utilizada
-actualmente además de ofrecer un sistema de control de versiones distribuido. La elección de
-un sistema de control de versiones distribuido frente al uso de uno centralizado es
-principalmente para evitar conflictos a la hora de subir cambios, ya que el subequipo está
-conformado por 6 miembros y el proyecto en total cuenta con 4 subequipos, lo que da lugar
-hasta a 24 desarrolladores trabajando en el mismo proyecto. Esta elección, nos proporcionará
-una forma de trabajar mucho más cómoda a la hora de realizar integraciones con los demás
-subequipos.
-También, en el proyecto en general, se ha decidido usar como apoyo la plataforma Github,
-donde poder conectarse con los demás desarrolladores y mantener el proyecto en común.
-Gracias también, a varias funcionales que dispone Github, se ha tenido mayor facilidad a la
-hora de gestionar las tareas y las incidencias, con el uso de su herramienta de “Projects” y su
-sistema de “Issues”, lo que ha permitido una mejor comunicación tanto interna como externa.
+La gestión del código fuente se ha llevado a cabo mediante el software de control de versiones Git. El equipo en general se ha decantado por esta herramienta ya que es la más utilizada actualmente además de ofrecer un sistema de control de versiones distribuido. La elección de un sistema de control de versiones distribuido frente al uso de uno centralizado es principalmente para evitar conflictos a la hora de subir cambios, ya que el subequipo está conformado por 6 miembros y el proyecto en total cuenta con 4 subequipos, lo que da lugar hasta a 24 desarrolladores trabajando en el mismo proyecto. Esta elección, nos proporcionará una forma de trabajar mucho más cómoda a la hora de realizar integraciones con los demás subequipos. También, en el proyecto en general, se ha decidido usar como apoyo la plataforma Github, donde poder conectarse con los demás desarrolladores y mantener el proyecto en común. Gracias también, a varias funcionales que dispone Github, se ha tenido mayor facilidad a la hora de gestionar las tareas y las incidencias, con el uso de su herramienta de “Projects” y su sistema de “Issues”, lo que ha permitido una mejor comunicación tanto interna como externa.
 
 ### Herramientas usadas por el equipo
 
-Además del uso del sistema online como conexión y vía de comunicación, algunos de los
-integrantes del equipo han usado diversas herramientas para la gestión del código fuente
-principalmente, aunque algunos miembros han realizado esta gestión usando la consola de
-comandos. Las principales herramientas utilizadas han sido:
+Además del uso del sistema online como conexión y vía de comunicación, algunos de los integrantes del equipo han usado diversas herramientas para la gestión del código fuente principalmente, aunque algunos miembros han realizado esta gestión usando la consola de comandos. Las principales herramientas utilizadas han sido:
 
 * Github Desktop: Se trata de una aplicación de escritorio que sirve como interfaz gráfica para
 realizar gestión del código. Es bastante rápida e intuitiva, lo cual facilita la tarea de subir código
@@ -402,14 +310,7 @@ código.
 
 ### Formato de los commits
 
-Para realizar commits se estableció una estructura común para todos los miembros del grupo
-Decide-Palkia. Este consenso se llevo a cabo para que el formato fuera homogéneo en todo el
-repositorio. Por otra parte, no se indicó el idioma en el que realizarlo, por ello, algunos
-optaron por hacerlo en inglés mientras se pueden observar otros hechos en español.
-El formato de los commits estuvo disponible para consultar en cualquier momento en la
-página principal de la wiki del repositorio que se encuentra a continuación: 
-https://github.com/Decide-Palkia/decide/wiki. El formato sigue el estándar Git Commit Msg y
-es el siguiente:
+Para realizar commits se estableció una estructura común para todos los miembros del grupo Decide-Palkia. Este consenso se llevo a cabo para que el formato fuera homogéneo en todo el repositorio. Por otra parte, no se indicó el idioma en el que realizarlo, por ello, algunos optaron por hacerlo en inglés mientras se pueden observar otros hechos en español. El formato de los commits estuvo disponible para consultar en cualquier momento en la página principal de la wiki del repositorio que se encuentra a continuación: https://github.com/Decide-Palkia/decide/wiki. El formato sigue el estándar Git Commit Msg y es el siguiente:
 
 `<type>(<scope>): <subject>`
 
@@ -427,8 +328,7 @@ Donde algunos de los posibles valores de type son:
 *  test: Para subida de nuevos tests
 *  chore: Para actualizar tareas pertenecientes al core de la aplicación
 
-Aportar un tipo es obligatorio a la hora de realizar commits. También se puede aportar
-opcionalmente un scope, el cual puede tomar los siguientes valores:
+Aportar un tipo es obligatorio a la hora de realizar commits. También se puede aportar opcionalmente un scope, el cual puede tomar los siguientes valores:
 
 *  init
 *  runner
@@ -438,25 +338,13 @@ opcionalmente un scope, el cual puede tomar los siguientes valores:
 *  proxy
 *  etc. (no es obligatorio que sea una de las anteriores)
 
-Como se dice, el scope no es obligatorio, al igual que el body o el footer. El subject al igual que
-el type deben proporcionarse obligatoriamente ya que se ha considerado que son indispensables para la comprensión del commit, por lo siempre han de aportarse.
-Aún habiendo aplicado reglas muy concretas de realización de commits, algunos no siguen esta estructura, aunque estos pertenezcan a una minoría.
+Como se dice, el scope no es obligatorio, al igual que el body o el footer. El subject al igual que el type deben proporcionarse obligatoriamente ya que se ha considerado que son indispensables para la comprensión del commit, por lo siempre han de aportarse. Aún habiendo aplicado reglas muy concretas de realización de commits, algunos no siguen esta estructura, aunque estos pertenezcan a una minoría.
 
 En cuanto a la frecuencia de la realización de commits, no se ha estandarizado nada en el grupo común de la aplicación. En el equipo de desarrollo en particular tampoco se ha seguido ningún estándar pero se determinaron varias pautas dependiendo del contenido del commit:
 
-*  Funcionalidades. Cada miembro del equipo trabajo exclusivamente en sus
-funcionalidades, las cuales estaban perfectamente definidas como puede verse en el
-apartado de Issues de Github. Un miembro debía realizar un commit cada vez que
-obtuviese un incremento funcional de su tarea. Este incremento no debía estar
-obligatoriamente probado (aunque si se recomendaba) en el caso de que no se suban 
-los cambios al repositorio remoto. Solo se podían subir cambios en el caso de obtener
-un incremento funcional testeado.
+*  Funcionalidades. Cada miembro del equipo trabajo exclusivamente en sus funcionalidades, las cuales estaban perfectamente definidas como puede verse en el apartado de Issues de Github. Un miembro debía realizar un commit cada vez que obtuviese un incremento funcional de su tarea. Este incremento no debía estar obligatoriamente probado (aunque si se recomendaba) en el caso de que no se suban  los cambios al repositorio remoto. Solo se podían subir cambios en el caso de obtener un incremento funcional testeado.
 
-*  Correcciones. En el caso de la reparación de fallos, el commit con el arreglo
-nuevamente probado debía realizarse y subirse tan pronto como fuese posible. De
-manera general, se pedía a los miembros del grupo de cabina que si se reportaba un
-fallo relacionado con una funcionalidad que el perteneciera, se tardase menos de 24
-horas en realizar un commit con la reparación del mismo.
+*  Correcciones. En el caso de la reparación de fallos, el commit con el arreglo nuevamente probado debía realizarse y subirse tan pronto como fuese posible. De manera general, se pedía a los miembros del grupo de cabina que si se reportaba un fallo relacionado con una funcionalidad que el perteneciera, se tardase menos de 24 horas en realizar un commit con la reparación del mismo.
 
 También cabe mencionar, que como medida preventiva para que el repositorio no recibiera demasiados commits innecesarios, se estableció que ningún miembro podría hacer más de 5 commits al día. Este número de commits solo podría ser sobrepasado en el caso de que los commits fuese para realizar corrección de errores
 
@@ -471,9 +359,7 @@ Adicionalmente, el repositorio tendrá varias ramas por cada uno de los grupos q
 
 `booth-<tipo>/<subtipo>`
 
-Donde tipo se refiere al tipo de contenido que tiene esa rama (pudiendo ser integración,
-funcionalidad, etc…) y subtipo sirve en general para definir que funcionalidad contiene la
-rama. Por ejemplo:
+Donde tipo se refiere al tipo de contenido que tiene esa rama (pudiendo ser integración, funcionalidad, etc…) y subtipo sirve en general para definir que funcionalidad contiene la rama. Por ejemplo:
 
 `booth-feature/votingbooth`
 
