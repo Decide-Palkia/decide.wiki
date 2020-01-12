@@ -57,6 +57,7 @@ Dento del diseño que tenía Decide, en concreto, el subsitema de 'votación', t
 * [Creación lista de candidatos](https://github.com/Decide-Palkia/decide/issues/61)
 * [Inicialización automatica de la votación](https://github.com/Decide-Palkia/decide/issues/79)
 * [Nuevo modelos - Candidato y Candidatura](https://github.com/Decide-Palkia/decide/issues/37)
+* [Validacion fichero CSV](https://github.com/Decide-Palkia/decide/issues/162)
 
 Debido a esto, los modelos que incorpora el módulo 'votación' reciben las siguientes modificaciones:
 * Question: es eliminado.
@@ -89,10 +90,10 @@ Posteriormente, dentro de la rama de trabajo de nuestro módulo, se prepararon d
 
 A partir de aquí, los requisitos quedaron asignados y priorizados y comenzó el desarrollo. 
 
-### Entorno de desarrollo (800 palabras aproximadamente)
+### Entorno de desarrollo
 debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.
 ***
-### Gestión de incidencias (1.500 palabras aproximadamente)
+### Gestión de incidencias
 En este punto, se describe el proceso de gestión de incidencias, la creación, la asignación y el cierre.
 
 ### Incidencias Internas
