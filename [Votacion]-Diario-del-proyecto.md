@@ -72,13 +72,6 @@ _Conclusiones:_
 
 
 ## Acta 21/12/2019 – Reunión para ver cómo vamos a afrontar las navidades
-**Tema:** Navidades
-_Asistentes:_ Todos los miembros.
-
-_Conclusiones:_
-   * Reunión en la que se han visto los progresos de Decide y se ha acordado tenerlos todos resueltos para el dia 7/01/2020
-
-## Acta 21/12/2019 – Reunión para ver cómo vamos a afrontar las navidades
 **Tema:** Conclusion trabajo
 _Asistentes:_ Todos los miembros.
 
