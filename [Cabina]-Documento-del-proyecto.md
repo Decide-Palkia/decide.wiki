@@ -264,18 +264,50 @@ bot, provocó un trabajo secuencial, pero tuvo la ventaja de que los desarrollad
 
 
 ## Gestión de incidencias
-se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso.
+El procedimiento de actuar en el caso de encontrar errores o incidencias suele variar en el caso de que la incidencia se produzca de forma interna, es decir, en el propio equipo o externa, refiriéndonos a la integración entre subsistemas. Tras la verificación de la incidencia, habría que identificar cual sería el alcance de dicha incidencia, es decir, módulos y personas afectadas por dicha incidencia.
+El alcance es necesario determinarlo para restringir dicha incidencia a un solo proyecto o a varios.
+Si la incidencia afecta a más de un proyecto estaríamos hablando de incidencias externas, y si solo afectan a un subsistema serían incidencias de carácter interno.
+La forma de reportar dichas incidencias sería mediante la creación de issues en Github. Detallaremos, a continuación, el proceso de generar incidencias y sus correspondientes issues a continuación dependiendo de si estas son internas o externas, como hemos explicado anteriormente.
 
-La gestión de incidencias debería contener explícitamente dos apartados. Uno de cómo se han gestionado la incidencias internas y otro el cómo se han gestionado y se ofrece protocolo para gestionar las incidencias externas tanto las recibidas como las que se reporten a otros subsistemas. Las internas son aquellas incidencias relacionadas con el propio equipo, las externas son aquellas que se gestionan con el resto de equipos del proyecto.
+### Incidencias externas
 
-Cuando una incidencia esté relacionada con un commit, señalar el commit dentro de la propia incidencia y viceversa.
+Dentro de las incidencias externas se han tratado generalmente dos tipos: Reporte de errores y peticiones de cambios.
 
-Céntrese en los aspectos particulares de su proyecto en concreto:
+* Reporte de errores. Si un integrante encuentra la existencia de un error a la hora de utilizar funcionalidades de otros subsistemas, realiza los pasos que se describen a continuación:
+  1. Verifica que realmente el error se produce realizando los pasos con los que ha obtenido el error anteriormente.
+  2. Realiza una issue en la que explica deltalladamente el error producido y mostrando los pasos a seguir para realizar el error. Adicionalmente, se recomienda acompañarlo de capturas para que el subequipo afectado tenga mayor facilidad a la hora de reproducirlo.
+  3. Se asigna a la issue las etiquetas de "error" y las correspondientes a los dos subequipos afectados.
+  4. Se asigna a la issue dos responsables los cuales deberán encargarse de la resolución del error hasta el cierre de la issue. Los responsables pueden cambiar durante el proceso de resolución de la issue cambiando la asignación de la misma.
+  5. Se asigna a la issue los dos proyectos vinculados a los subsistemas afectados para que ambos equipos puedan manejar la issue facilmente.
 
-* Guía de cómo y cuándo crear incidencias: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías.
-* Plantilla(s) que ha usado para la gestión de incidencias
-* Elementos de las incidencias: prioridad, estado, tipo, roles
-* En este apartado sería ideal que pudiera tener un ejemplo de una incidencia que haya gestionado y que haya dado lugar a un proceso de depuración y cómo, usando el proceso definido, pudo solventarla.
+  Una vez generada la issue, se procede a su resolución. Generalmente se realiza mediante comentarios en la misma, donde 
+  ambos responsables hacen lo posible por solucionar el error lo más rápido que puedan. Una vez la parte que genera la 
+  incidencia consigue solventar el error encontrado, se procede al cierre de la misma. Un ejemplo de incidencia de error 
+  es el siguiente generado por el equipo de cabina: https://github.com/Decide-Palkia/decide/issues/103
+
+* Peticiones de cambio. Para la integración de los subsistemas, los equipos han realizado diversas peticiones de cambio con el objetivo de crear una plataforma uniforme. Generalmente la petición de cambio es mucho más ágil que el reporte de errores y tan solo consta de los siguientes pasos:
+  1. Identificar elemento de otro módulo o própio que debe ser modificado para conseguir que la página esté integrada en su conjunto.
+  2. Crear Una issue en la que se pida el cambio identificado.
+  3. Se asigna a la issue las etiquetas de "integration" y las correspondientes a los dos subequipos afectados.
+  4. El equipo receptor de la petición debe responder a dicho cambio, pudiendo aceptarlo, rechazarlo o negociarlo mediante comentarios en la propia issue.
+  5. Se asigna la issue al emisor de la misma.
+  6. Se negocia la petición hasta que la negociación finalice y se cierra la issue.
+
+### Incidencias internas
+
+El proceso de generación de incidencias internas es muy similar al trato de las incidencias externas, ya que en general ha sido el grupo de cabina el que ha definido el formato de creación de incidencias y los demás equipos han decidido adaptar el mismo formato.
+
+El proceso es básicamente el mismo con la diferencia de que a la hora de generar una incidencia del grupo cabina, solo se le asigna este proyecto a la issue. Las incidencias generadas dentro del equipo deben llevar siempre la etiqueta identificativa "booth" y deben estar asignadas al menos a un miembro.
+Las issues internas han sido generalmente de dos tipos.
+
+* Reporte de errores
+* Asignación de tareas
+
+El proceso de reporte de errores como se comenta, es el mismo que el descrito en el apartado anterior con las diferencias especificadas. En este caso, las issues deben tener la etiqueta "bug" y generalmente también se le asigna una etiqueta referente al alcance del error "High" o "Low". En general los asignados en el reporte de errores son 2 personas, aunque pueden darse caso en el que el error afecte a todos los integrantes del grupo y en este caso la issue se asigne a todos.
+A continuación, se muestra un ejemplo de issue interna referente a un reporte de error: https://github.com/Decide-Palkia/decide/issues/161
+
+Para los dos tipos de issues ya mencionados, existirán dos estados, abierta si la incidencia aún no fue resuelta, y cerrada si esta ya fue resuelta. Por ello, cuando la incidencia sea resuelta, esta debe ser cerrada por el miembro del equipo encargado de resolverla como se han indicado en los pasos anteriores que muestran como generar una incidencia.
+
 
 
 ***
