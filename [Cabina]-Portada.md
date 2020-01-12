@@ -12,7 +12,7 @@
 * Gaitán Barrientos, Francisco
 * Gil Baeza, David (10)
 * Gonzalez Conde, Julián
-* López Vazquez, Vicente
+* López Vázquez, Vicente(7)
 
 # Enlaces de interés:
 * [Documento del proyecto](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto)
