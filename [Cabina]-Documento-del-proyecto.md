@@ -1,7 +1,25 @@
 # Documento del proyecto
 Este es el documento del proyecto desarrollado por el equipo de Cabina de Decide-Palkia
 
-## Resumen ejecutivo (800 palabras aproximadamente)
+## Índice
+
+Dada la extensión del documento, se proporciona a continuación una lista de enlaces a cada uno de los apartados de los que está conformado para facilitar su legibilidad.
+
+* [Resumen ejecutivo](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#resumen-ejecutivo)
+* [Descripción del sistema](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#descripci%C3%B3n-del-sistema)
+* [Visión global del proceso de desarrollo](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#visi%C3%B3n-global-del-proceso-de-desarrollo)
+* [Entorno de desarrollo](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#entorno-de-desarrollo-800-palabras-aproximadamente)
+* [Gestión de incidencias](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#gesti%C3%B3n-de-incidencias-1500-palabras-aproximadamente)
+* [Gestión del código fuente](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#gesti%C3%B3n-del-c%C3%B3digo-fuente)
+* [Gestión de la construcción e integración continua](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#gesti%C3%B3n-de-la-construcci%C3%B3n-e-integraci%C3%B3n-continua)
+* [Gestión de liberaciones, despliegues y entregas](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#gesti%C3%B3n-de-liberaciones-despliegue-y-entregas)
+*  [Ejercicio de propuesta de cambio](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#ejercicio-de-propuesta-de-cambio)
+*  [Conclusiones y trabajo futuro](https://github.com/Decide-Palkia/decide/wiki/%5BCabina%5D-Documento-del-proyecto#conclusiones-y-trabajo-futuro)
+
+
+***
+
+## Resumen ejecutivo
 En un principio, nuestro iba a encargarse de todo lo relacionado con el modulo de Decide, Cabina, pero al ver que no encontrábamos ideas para realizar y entre las que teníamos no había trabajo para todos los integrantes del grupo, decidimos realizar otras tareas y trabajos en Decide, sin descuidar nuestro módulo de Cabina. 
 
 Dos de nuestros compañeros, David y Francisco, se encargaron de la parte realmente de Cabina, realizando un bot en Telegram para realizar las votaciones en el móvil. 
@@ -189,7 +207,7 @@ equipo de desarrollo para el proyecto, incluyendo cambios funcionales y no funci
 ***
 
 
-## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+## Visión global del proceso de desarrollo
 
 Nuestro grupo ha desarrollado incrementos funcionales para el módulo de Cabina. Tras una reunión de primera toma de contacto, se realizó un brainstorming de ideas, de las cuales se consensuaron unas cuantas para los incrementos funcionales, las cuales podemos categorizar en 2 grandes bloques. Por un lado, tenemos las que se desarrollarían dentro de la propia aplicación de decide, y por otro, las que son externas a la aplicación de decide.
 
@@ -221,7 +239,7 @@ Paralelamente, David y Fran fueron desarrollando en un repositorio aparte, las f
 
 Los miembros realizarían test de sus respectivas funcionalidades, y la aplicación de Decide y el Bot serían configurados y desplegados aparte, de forma que pudiesen realizar la comunicación estando desplegados.
 
-## Proceso para abordar futuros posibles cambios
+### Proceso para abordar futuros posibles cambios
 
 De cara a abortar posibles cambios, dependería de en qué parte fuese, si en la propia aplicación de Decide o en el bot de Telegram. Dentro de la propia aplicación de Decide, cualquier cambio se abarcaría de forma parecida a como se han descrito los anteriores incrementos funcionales. Se crearía una rama nueva siguiendo la nomenclaura establecida, se investigaría, se llevaría a cabo su producción, y se resolverían posibles dependencias con vistas y código que tuviesen anteriores incrementos funcionales. Donde puede que variase más el proceso, sería en el bot. Imaginemos que queremos implementar el siguiente incremento funcional: Añadir un comando de `/help` que muestre al usuario el funcionamiento de los otros comandos existentes. Pues bien, de cara a poder resolverlo, se llevaría a cabo el siguiente proceso:
 
@@ -306,7 +324,7 @@ bot, provocó un trabajo secuencial, pero tuvo la ventaja de que los desarrollad
 ***
 
 
-## Gestión de incidencias (1.500 palabras aproximadamente)
+## Gestión de incidencias
 se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso.
 
 La gestión de incidencias debería contener explícitamente dos apartados. Uno de cómo se han gestionado la incidencias internas y otro el cómo se han gestionado y se ofrece protocolo para gestionar las incidencias externas tanto las recibidas como las que se reporten a otros subsistemas. Las internas son aquellas incidencias relacionadas con el propio equipo, las externas son aquellas que se gestionan con el resto de equipos del proyecto.
@@ -456,7 +474,7 @@ También, se han creado etiquetas de Github para distinguir cada una de las Issu
 ***
 
 
-## Gestión de la construcción e integración continua (1.500 palabras aproximadamente)
+## Gestión de la construcción e integración continua
 Se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto:
 
 * Proceso de integración continua que usa
