@@ -9,7 +9,7 @@ Miembros del equipo | Commits| LoC | Test | Issues | Incremento
 ------------ | -------------|-------------|-------------|-------------|-------------|
 Domínguez Monreal, Andrea | 15	| 375	| 7	| 8	| Ley Simple
 Navarro Cruz, Raúl | 11	| 384	| 12	| 5	| Ley D´hont
-Reneses Garrido, Pablo | 4	| 400	| 8	| 9	| Ley Simple
+Reneses Garrido, Pablo | 4	| 389	| 8	| 9	| Ley Simple
 Rojas Granado, José Manuel |  42	| 637	| 6	| 6	| Ley Paridad
 Souto Villegas, José Antonio  | 17	| 610	| 6	| 6	| Ley D´hont
 Ugarte Ruiz ,Alejandro | 21	| 726	| 6	| 4	| Ley Paridad
