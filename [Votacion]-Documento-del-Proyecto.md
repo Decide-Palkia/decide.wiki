@@ -27,7 +27,7 @@ Conjunto a esto, para aprovechar las funcionalidades que aportan GitHub, además
 | Campaña Álvarez, David | 80 | 23 | 6 | YY | [7](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Adavcamalv) |  1. Show voting  2. Copy Voting  3. Validación csv  4. Formulario Votación 5.Creacion CSV|
 | Cárdenas Luque, Antonio | 80 | XX | 6 | YY | [8](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Aantcarluq) | 1. Lista Votaciones 2. CSS votaciones 3. Mejora CSS show 4. Descarga PDF 5. Coordinación y comunicación entre equipos |
 | Delgado Luna, Ángel | 70 | 26 | 6 | YY | [9](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Aangel96+) | 1. Modelo Candidato 2. Modelo Candidatura 3. Url Custom 4. Show voting |
-| Lorenzo Pérez, Juan María | 70 | XX | 6 | YY | [6](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Ajualorper) | 1. Markdown  2. Css formulario votacion  3. Validacion CSV |
+| Lorenzo Pérez, Juan María | 70 | 21 | 6 | YY | [6](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Ajualorper) | 1. Markdown  2. Css formulario votacion  3. Validacion CSV |
 | Pérez Gutiérrez, Manuel Cecilio | 50 | 27 | 6 | 618 | [8](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Amanelcecs+) | 1. Formulario Votación  2.Modelo Votación |
 | TOTAL | 350 | tXX | 30 | tYY | 38 | 14 |
 
@@ -159,7 +159,31 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de las li
 * Política de nombrado e identificación de los entregables
 ***
 ### Ejercicio de propuesta de cambio
-se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
+**Añadir en la lista de votaciones un saludo al administrador**
+1. Se crea la incidencia en github y se asigna. (Suponemos que es la número 999)
+En este caso sería: 
+	- Título: Saludo al administrador
+	- Descripicón: Añadir un saludo al administrador (Hola admin) en la vista de listar las votaciones.
+	- Labels: frontend, voting, enhancement
+	- Asignado: 
+2. Actualizar nuestra rama develop (voting-develop): git checkout voting-develop, git pull
+3. Crear a partir de develop actualizad, una rama feature con un nombre descriptivo (voting-feature/saludo-admin): git checkout -b voting-feature/saludo-admin
+4. En un entorno virtual, instalar el requirements.txt por si hubiera paquetes nuevos: source bin/activate, pip install -r requirements.txt
+5. Lanzar las pruebas para asegurarnos que el sistema es estable: `./manage.py test voting`
+6. Hacer el cambio con visual studio: `voting -> templates -> votings.html -> <p> Hola admin </p>`. Para ver los resultados: `./manage.py runserver`
+7. Relanzar las pruebas, para verificar la integridad del sistema: `./manage.py test voting`
+8. Commitear el cambio a la rama: 
+
+   8.1. `git add .`
+
+   8.2. `git commit -m "feat(admin): Saludo al administrador" -m "En la vista de listar las votaciones, se ha añadido un saludo al administrador (como se pide en la issue #999)"` 
+9. Subimos los cambios a la rama: `git push`
+10. Hacemos merge de la rama voting-feature/saludo-admin en voting-develop: 
+
+   10.1. `git checkout develop`
+
+   10.2. `git merge voting-feature/saludo-admin`
+11. Cerrar la issue en github
 
 ### Conclusiones y trabajo futuro
 
