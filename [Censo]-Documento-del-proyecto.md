@@ -1,5 +1,5 @@
 # Documento del proyecto
-Este es el documento del proyecto desarrollado por el equipo de Cabina de Decide-Palkia
+Este es el documento del proyecto desarrollado por el equipo de Censo de Decide-Palkia
 
 ## Resumen ejecutivo
 
