@@ -151,7 +151,14 @@ Seguidamente, se ha de ejecutar la orgen "python manage.py migrate", para aplica
 
 Finalmente, ejecutar la orden "python manage.py runserver" para desplegar la aplicación.
 
-(La anterior información ha sido extraída del PDF de la práctica 2 de la asignatura, relacionada con el despliegue del proyecto Decide: https://1984.lsi.us.es/wiki-egc/images/egc/7/7b/02-Decide-Install_1920.pdf)
+En cuanto a las pruebas, el equipo de desarrollo decide ejecutarlas en docker, para así replicar un entorno aislado y real, de tal forma que una funcionalidad es válida cuando pasa los tests en un entorno desacoplado como este.
+
+Para ejecutar las pruebas:
+* cd docker
+* docker-compose up –d
+* docker exec -ti decide_web./manage.py test
+
+(La anterior información ha sido extraída del PDF de la práctica 2 de la asignatura Evolución y Gestión de la Configuración, relacionada con el despliegue del proyecto Decide: https://1984.lsi.us.es/wiki-egc/images/egc/7/7b/02-Decide-Install_1920.pdf)
 
 # Gestión de incidencias
 
