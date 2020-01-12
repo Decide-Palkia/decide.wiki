@@ -3,11 +3,17 @@ Este es el documento del proyecto desarrollado por el equipo de Votación de Dec
 
 ## Resumen ejecutivo (800 palabras aproximadamente)
 Debido a los cambios que se enumerarán más adelante, el módulo de 'votación' queda modificado y muy diferenciado respecto a su posterior funcionamiento. 
+
 Anteriormente, la votación se hacía referida a una o más preguntas, dando las respectivas opciones. Ahora, la votación será para elegir al presidente del gobierno, así como los diputados de dicho gobierno.
+
 Cada partido que quiera presentarse a la votación deberá presentar un fichero CSV, con los integrantes del futurible gobierno, así como un candidato a presidente. Este fichero deberá pasar un sistema de validación automático al ser importado en el sistema, enumerando los errores que presente y siendo posible descargar un PDF con todos los errores de cada fichero, diferenciando al fichero al que pertenecen.
+
 También es posible elegir una url personalizada para la votación que se está creando, es decir, en lugar de acceder mediante el enlace proporcionado por el sistema, si el encargado de la Junta Electoral Central introduce una url personalizada, se podrá acceder a esta votación mediante el siguiente enlace: `http://serverurl/voting/show/<urlPresonalizada>`.
+
 Si el encargado de crear la votación introduce una fecha de inicio y otra de fin, la votación se iniciará y finalizará automáticamente, evitando así posibles errores humanos.
+
 Estas votaciones podrán ser visualizadas mediante un listado nuevo, pudiendo realizar las acciones individuales de cada votación desde ahí, como son las CRUD generales, así como una selección múltiple para poder eliminar varias votaciones a la vez.
+
 Debido a la necesidad de integrarse con varios módulos, se ha generado una función para poder solicitar una votación mediante su id, para así obtener el objeto JSON y realizar las funciones que cada módulo considere oportuno.
 
 
