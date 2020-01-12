@@ -7,11 +7,11 @@
 * Milestone en el que se entrega la documentación: M3
 
 # Miembros del equipo 
-* Campaña Álvarez, David ()
-* Cárdenas Luque, Antonio ()
-* Delgado Luna, Ángel ()
-* Lorenzo Pérez, Juan María ()
-* Pérez Gutiérrez, Manuel Cecilio ()
+* Campaña Álvarez, David (10)
+* Cárdenas Luque, Antonio (10)
+* Delgado Luna, Ángel (10)
+* Lorenzo Pérez, Juan María (10)
+* Pérez Gutiérrez, Manuel Cecilio (10)
 
 # Enlaces de interés:
 * [Documento del proyecto](https://github.com/Decide-Palkia/decide/wiki/%5BVotacion%5D-Documento-del-Proyecto)
