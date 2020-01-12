@@ -23,6 +23,27 @@ _Conclusiones:_
    * Se exponen las distintas opciones para el proyecto y se decide el tipo de votación a implementar.
    * Se contempla que módulos huerfanos van a acoger el resto de módulos y el sistema principal de comunicación entre los coordinadores, quedando elegido "grupo de WhatsApp".
 
+## Acta 30/10/2019 - Gestión de incidencias
+**Asistentes:** _Integrantes de todos los equipos_
+**Tema:** Gestion de incidencias
+
+_Conclusiones:_ 
+
+  Para la gestión de incidencias hemos decidido que vamos a usar la 
+plataforma Github, ya que es donde tenemos nuestro repositorio 
+compartido. Vamos a hacer uso de la funcionalidad issues que nos ofrece 
+la plataforma. 
+* Cuando ocurre una incidencia está será plasmada en forma de issue 
+etiquetando al equipo responsable del módulo o bien responsable de 
+subsanarla, además se incluirá una etiqueta con el tipo de issue (bug, 
+documentación, etc.) y se asignará al responsable o responsables que 
+tienen que hacerse cargo de ella. 
+* La issue tendrá que tener un título descriptivo además de tener una 
+descripción que indique el por qué del incidente y si fuera posible una 
+posible solución. 
+* Cuando el responsable haya solucionado el incidente deberá cerrar la 
+issue dejando un breve comentario de lo que ha hecho.
+
 ## Acta 18/12/2019 - Avances de los módulos
 **Asistentes:** _Coordinadores_
 **Tema:** Avance de los módulos
