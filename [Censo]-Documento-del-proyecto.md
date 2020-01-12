@@ -1,5 +1,5 @@
 # Documento del proyecto
-Este es el documento del proyecto desarrollado por el equipo de Censo de Decide-Palkia
+Este es el documento del proyecto desarrollado por el equipo de Cabina de Decide-Palkia
 
 ## Resumen ejecutivo
 
@@ -9,7 +9,13 @@ En un inicio, nuestro equipo iba a encargarse de lo relacionado con el módulo C
 
 Tras decidir que incrementos funcionales abordaríamos, empezmos a repartir tareas, asignando de forma modular las distintas opciones disponibles, es decir, quien se encarga de los test, quien se encarga de la comunicación, etc.
 
-Tras la duración del proyecto, el módulo Censo se ha visto modificado con su versión original de forma positiva
+Tras la duración del proyecto, el módulo Censo se ha visto modificado gratamente modificado respecto a su versión original: están disponibles diferentes formatos para exportar los datos de Censo, se puede acceder a las nuevas páginas de censo desarrolladas para aumentar la comodidad del administrador, tanto a la hora de inserar datos, como a la hora de navegar por el sistema.
+
+Los distintos formatos disponibles actualmente son: .xlsx (excel), .csv y .pdf. Además, existe la posibilidad de volcar datos de un censo existente a otra votación, lo cual puede facilitar bastante la tarea de crear censos y gestionarlos si el administrador sabe aprovechar esta nueva característica, lo que puede aumentar el rendimiento del mismo de forma exponencial.
+
+Añadir además, el uso de metodologías ágiles por parte del equipo y la incorporación de una estrategia de ramas derivada de GitFlow que ha dado estupendos resultados.
+
+Respecto a la integración con otros módulos, hemos tratado de integrarnos con los módulos Votación y Cabina con resultados positivos, figurando entre estas integraciones el modelo de datos de los perfiles o la navegabilidad de la página.
 
 ### Indicadores del proyecto
 (debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces)
