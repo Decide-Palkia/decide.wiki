@@ -1,5 +1,5 @@
 # Documento del proyecto
-Este es el documento del proyecto desarrollado por el equipo de Censo de Decide-Palkia
+Este es el documento del proyecto desarrollado por el equipo de Cabina de Decide-Palkia
 
 ## Resumen ejecutivo
 
@@ -9,7 +9,7 @@ En un inicio, nuestro equipo iba a encargarse de lo relacionado con el módulo C
 
 Tras decidir que incrementos funcionales abordaríamos, empezmos a repartir tareas, asignando de forma modular las distintas opciones disponibles, es decir, quien se encarga de los test, quien se encarga de la comunicación, etc.
 
-Gracias a todo esto, Decide ha pasado de una página donde para pasar de un módulo a otro se poner directamente la url del módulo específico, junto a una id o a través del menú de administrador que te ofrecía, a otra donde cualquier usuario podría entrar y realizar diferentes operaciones, sin tener que conocer urls ni ids de los diferentes objetos o incluso poder realizar dichas operaciones en tu dispositivo móvil si tienes la aplicación de Telegram, facilitando su uso en otros entornos menos conocedores del mundo de la informática en general.
+Tras la duración del proyecto, el módulo Censo se ha visto modificado con su versión original de forma positiva
 
 ### Indicadores del proyecto
 (debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces)
