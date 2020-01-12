@@ -41,7 +41,7 @@ Después de este resumen mas general, se mostrará a continuación una tabla don
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 |---|---|---|---|---|---|---|
 | Anglada Reina, Andrea | 62 | 20 | 226 | 0 | 13 | 1. Refactorización de la cabina, 2. Proceso guiado de votación, 3. Cabina con opciones múltiples |
-| Arenas Zayas, María del Carmen | HH | 615 | 35 | ZZ | II | Descripción breve |
+| Arenas Zayas, María del Carmen | HH | 35 | 615 | ZZ | II | Descripción breve |
 | Gaitán Barrientos, Francisco | 45 | 9 | 270 | 7 | 4 | 1.Habilitar la visualización de opciones en el chat del bot en Telegram, 2.Envío del voto encriptado desde el bot de Telegram |
 | Gil Baeza, David | 80 | 41| 689 | 8 | 15 | 1. Base del Bot de junto a la implementación del login a través de él 2. Integración de la nueva votación con el Bot |
 | González Code, Julián | HH | 15 | 584 | ZZ | II | Descripción breve |
