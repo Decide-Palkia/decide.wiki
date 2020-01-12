@@ -19,7 +19,7 @@ De momento los documentos se han nombrado de la siguiente forma:
 * [Votacion - Portada](https://github.com/Decide-Palkia/decide/wiki/%5BVotacion%5D-Portada)
 
 ## Reuniones de los coordinadores
-* [Reuinones coordinadores]()
+* [Reuinones coordinadores](https://github.com/Decide-Palkia/decide/wiki/Reuni%C3%B3n-coordinadores)
 
 # Formato para los commits
 Se ha decidido que se usará el siguiente formato:
