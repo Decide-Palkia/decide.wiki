@@ -91,18 +91,26 @@ A partir de aquí, los requisitos quedaron asignados y priorizados y comenzó el
 debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.
 
 ### Gestión de incidencias (1.500 palabras aproximadamente)
-se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso.
+En este punto, se describe el proceso de gestión de incidencias, la creación, la asignación y el cierre.
 
-La gestión de incidencias debería contener explícitamente dos apartados. Uno de cómo se han gestionado la incidencias internas y otro el cómo se han gestionado y se ofrece protocolo para gestionar las incidencias externas tanto las recibidas como las que se reporten a otros subsistemas. Las internas son aquellas incidencias relacionadas con el propio equipo, las externas son aquellas que se gestionan con el resto de equipos del proyecto.
+###Incidencias Internas
+Deberá contener un título descriptivo, así como un mensaje en el cual se detalle el error encontrado y si procede, los pasoso a seguir para replicarlo junto a capturas para indicar el problema. Además, se enlaza al requisito al cual debe hacer referencia.
 
-Cuando una incidencia esté relacionada con un commit, señalar el commit dentro de la propia incidencia y viceversa.
+Deberán añadirse las etiquetas `voting` y otra indicando el estado de criticidad del problema.
+El creador de la issue deberá comunicar la creación de errores al grupo común para gestionar quien debe asignarsela.
 
-Céntrese en los aspectos particulares de su proyecto en concreto:
+Una vez asignada, la issue es analizada y pasa a ser aceptada o rechazada.
+Si se acepta, el desarrollador realiza el análisis necesario para restaurar la funcionalidad y tras conseguirlo, comunicará el cierre de la misma.
 
-* Guía de cómo y cuándo crear incidencias: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías.
-* Plantilla(s) que ha usado para la gestión de incidencias
-* Elementos de las incidencias: prioridad, estado, tipo, roles
-* En este apartado sería ideal que pudiera tener un ejemplo de una incidencia que haya gestionado y que haya dado lugar a un proceso de depuración y cómo, usando el proceso definido, pudo solventarla.
+Ejemplo de issue interna: [Bug en la validación](https://github.com/Decide-Palkia/decide/issues/60)
+
+###Incidencias Externas
+Deberá contener un título descriptivo, así como un mensaje en el cual se detalle el error encontrado y si procede, los pasoso a seguir para replicarlo junto a capturas para indicar el problema. Además, se enlaza al requisito al cual debe hacer referencia.
+
+Deberán añadirse las etiquetas `voting` y otra indicando el estado de criticidad del problema y el módulo al que pertenece.
+El creador de la issue deberá comunicar la creación de errores al coordinador de grupos para que este comunique al grupo referenciado dicha issue quedando la gestión en manos del grupo objetivo.
+
+Como ejemplo de issue creada hacia nosostros por otro grupo: [None al recuperar candidaturas](https://github.com/Decide-Palkia/decide/issues/103)
 
 ### Gestión del código fuente
 Anteriormente, ya se ha hecho referencia a la gestión del código fuente, el uso del tandem GitHub y GitKraken para la gestión del repositorio. Debido a la pluralidad de los equipos y a la multitud de desarrolladores, el uso de de GitFlow junto con estas herramientas, da la versatilidad necesaria para la integración entre todos los equipos.
