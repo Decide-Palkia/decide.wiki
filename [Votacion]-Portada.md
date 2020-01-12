@@ -1,6 +1,6 @@
 # Decide-Palkia-Votacion
 
-* grupo 27
+* grupo 167
 * ID de opera: 
 * Curso escolar: 2019/2020
 * Asignatura: Evolución y gestión de la configuración
