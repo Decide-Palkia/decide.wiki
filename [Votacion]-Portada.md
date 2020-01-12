@@ -1,7 +1,7 @@
 # Decide-Palkia-Votacion
 
-* grupo 167
-* ID de opera: 
+* grupo 27
+* ID de opera: 167
 * Curso escolar: 2019/2020
 * Asignatura: Evolución y gestión de la configuración
 * Milestone en el que se entrega la documentación: M3
