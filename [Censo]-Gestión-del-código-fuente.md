@@ -1,0 +1,15 @@
+Planificar y organizar la gestión del código fuente es una de las tareas más importantes que se ha de realizar antes de comenzar con el desarrollo del proyecto, ya que la integración con distintos módulos (y por tanto, equipos de desarrollo) se traduce en un incremento en la probabilidad de fallos, incoherencias, etcétera a la hora de integrar y hacer funcionar distintos módulos de forma conjunta. 
+
+## Gestión interna
+Se va a simular un repositorio dentro del repositorio de la organización: la rama “census-feature” será, de forma interna, la conocida rama “develop” habitual en los repositorios git que siguen la metodología GitFlow. De esta forma, toda la funcionalidad que se implemente en esa rama debe de cumplir con los requisitos típicos de una rama “develop” convencional (el código debe de ser funcional, versión estable…).
+Por otro lado, Para cada incremento que se vaya a realizar, se creará una rama “census-nombreFuncionalidad”, donde “nombreFuncionalidad” será el nombre de la funcionalidad que se vaya a realizar (lo suficientemente descriptivo, pero sin alargar en exceso el nombre de dicha rama). Estas ramas, cada vez que posean la funcionalidad terminada y correctamente probada, se incorporarán a la rama “census-feature” mediante la acción “merge”.
+
+Cada funcionalidad, bug o tarea a desarrollar en el proyecto será correctamente descrita en una issue. Poseerá mínimo el label “census”, y otras (si procede), como puede ser “bug”. Las issues podrán ser autoasignadas o no, y deberán de ser cerradas una vez que se haya subido el commit al repositorio que de fin al desarrollo de lo descrito en dicha issue. Las issues que describan un bug, deberán poseer una descripción tanto del error, como de la forma de replicarlo, y un screenshoot si procede.
+
+Finalmente, los commits deberán de respetar las buenas prácticas de la asignatura: Deberán de tener un título y una descripción concisa y adecuada. Para normalizar el mensaje de los commits, se desarrollará un archivo “.gitmessage” al que se incorporará una estructura predefinida para la correcta realización de los commits al repositorio
+
+
+## Gestión externa
+La gestión del código de cara a la integración con el resto de módulos, será responsabilidad del coordinador del equipo de desarrollo. Su función en cuanto a la gestión del código, será la de establecer un canal de comunicación con el resto de equipos, y cuando se citen todos los equipos para integrar sus funcionalidades, es el encargado de realizar la acción de "merge" de la rama "census-feature" (donde estará presente la versión del proyecto incrementado más estable) en la rama "develop". También resuelverá aquellos conflictos que surjan durante la integración.
+
+Si surgen fallos de código durante la integración, o él mismo detecta necesidades para llevar a cabo dicha acción, deberá levantar issues solicitando dichas necesidades correctamente descritas.
