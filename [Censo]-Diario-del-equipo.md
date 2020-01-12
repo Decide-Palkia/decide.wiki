@@ -24,13 +24,32 @@ Diario del equipo de Censo. Se recopilará el seguimiento de las reuniones que r
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2019-01
-(usar el formato año-identificador para poner número al acta. En dicho identificador se recomienda usar un número incremental. La primera reunión deberá tener los acuerdos tomados para el "acta fundacional" según lo que se refleja en el enunciado del proyecto)
 
-* Asistentes: A, B, C
-* Acuerdos tomados:
-  * Acuerdo 2019-01-01: redacción del acuerdo
-  * ..
-  * Acuerdo 2019-01-NN: redacción del acuerdo
+* Asistentes: 
+  * José Manuel González Gutiérrez
+  * Antonio Martínez Rojas
+  * José Antonio Ferrete Molle
+  * Francisco Batista Núñez
+  * José Manuel Maestre Rodríguez
+
+* Puntos del dia:
+  * Entorno de desarrollo que se va a usar a lo largo de la ejecución del proyecto.
+  * Cómo se va a trabajar de forma grupal.
+  * Cómo nos vamos a comunicar de forma interna.
+
+*Discusión
+Cada integrante del grupo tiene una forma de trabajar distinta, lo cual hace difícil consensuar un entorno de desarrollo que satisfagan las peticiones de todos los integrantes. Se proponen multitud de entornos, configuraciones y combinaciones de ellos.
+
+De forma grupal, se propone de forma consensuada el siguiente esquema de trabajo:
+  * En primer lugar, se lleva a cabo el desarrollo de la funcionalidad, arreglo o mejora en el código.
+  * Tras finalizar lo anterior, se probará de forma local la funcionalidad, y en caso de éxito, se realizará un despliegue aislado en docker para comprobar que efectivamente, la funcionalidad ha sido desarrollada de una forma desacoplada al equipo local del desarrollador
+Finalmente, se proponen varios canales (telegram, whatsapp, slack) y tipos de reunión (presencial, via skype/discord/teamviewer/jitsi), y se exponen pros y contras de cada uno de ellos, con el fin de llevar a cabo la comunicación interna del equipo.
+
+* Conclusiones
+
+  * Cada integrante del equipo trabajará con el IDE que más cómodo le resulte, con el fin de evitar curvas de aprendizajes, o tiempos de adaptación al mismo.
+  * Derivado de lo anterior, para determinar que el código no tiene dependencias directas con el entorno de desarrollo de cada integrante, se llevara el esquema de trabajo descrito anteriormente, para asegurar que el proyecto, dotado de una configuración global, puede funcionar independientemente de la máquina donde se ejecute y la configuración de la misma.
+  * Se concluye con que el canal de comunicación será Telegram, mediante un grupo en el que estarán presentes los 5 integrantes del equipo. También se decide que el canal para las reuniones no presenciales será Jitsi. Finalmene, las reuniones presenciales se realizarán en la Escuela Técnica Superior de Ingeniería Informática.
 
 ## ACTA 2019-02
 * Asistentes: A, B, C
