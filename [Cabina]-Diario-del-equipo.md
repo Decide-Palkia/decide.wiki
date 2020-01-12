@@ -17,25 +17,52 @@ Diario del equipo de Cabina. Se recopilará el seguimiento de las reuniones que 
 * López Vazquez, Vicente
 
 # Resumen de total de reuniones empleadas en el equipo
-* Total de reuniones: TR
-* Total de reuniones presenciales: TRP
-* Total de reuniones virtuales: TRV
-* Total de tiempo empleado en reuniones presenciales: TTRP
-* Total de tiempo empleado en reuniones virtuales: TTRP
+* Total de reuniones: 5
+* Total de reuniones presenciales: 4
+* Total de reuniones virtuales: 1
+* Total de tiempo empleado en reuniones presenciales: 8
+* Total de tiempo empleado en reuniones virtuales: 2
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
-## ACTA 2019-01
-(usar el formato año-identificador para poner número al acta. En dicho identificador se recomienda usar un número incremental. La primera reunión deberá tener los acuerdos tomados para el "acta fundacional" según lo que se refleja en el enunciado del proyecto)
+## ACTA 2019-01 (16/10/2019)
 
-* Asistentes: A, B, C
+* Asistentes: Todos los miembros del equipo
 * Acuerdos tomados:
-  * Acuerdo 2019-01-01: redacción del acuerdo
-  * ..
-  * Acuerdo 2019-01-NN: redacción del acuerdo
+  * Acuerdo 2019-01-01: Bot para votar en Telegram como incremento. 
+  * Acuerdo 2019-01-02: Cada miembro del grupo puede configurar su entorno de desarrollo como más prefiera. 
+* Otros: Se resuelven dudas y problemas con las configuraciones de los entornos en los diferentes equipos
 
-## ACTA 2019-02
-* Asistentes: A, B, C
-* Acuerdos tomados:
-  * Acuerdo 2019-02-01: redacción del acuerdo
-  * ..
-  * Acuerdo 2019-02-NN: redacción del acuerdo
+## ACTA 2019-02 (13-11-2019) 
+
+* Asistentes: Todos los miembros del equipo. 
+* Acuerdos tomados: 
+  * Acuerdo 2019-01-01: Se establece la gestión del código fuente que realizaremos de manera interna.  
+* Otros: Se hace lluvia de ideas sobre otros incrementos a realizar y se comenta la posibilidad de hacer incrementos en módulos huérfanos. Además se realiza seguimiento sobre el estado de la configuración del equipo por parte de cada miembro. 
+
+## ACTA 2019-03 (04-12-2019) 
+
+* Asistentes: Todos los miembros del equipo. 
+* Acuerdos tomados: 
+  * Acuerdo 2019-03-01: Se establece que el bot se realiza entre David y Fran. 
+  * Acuerdo 2019-03-02: Se definen nuevos incrementos: 
+    * Índice, nueva cabina de votación, nuevo login y registro por Andrea y María del Carmen, lo que precisa tocar también el módulo de autenticación. 
+    * Nueva visualización de los datos por Vicente, lo que precisa tocar el módulo de visualización. 
+
+
+## ACTA 2020-01 (03-01-2020) 
+
+* Asistentes: Todos los miembros del equipo. 
+* Acuerdos tomados: 
+  * Acuerdo 2020-01-01: Se toma la decisión de no esperar a que el módulo de votación implemente el incremento necesario para la integración para seguir desarrollando. En la rama booth-principal seguiremos desarrollando los incrementos para Decide original, y crearemos una rama booth-integration en la cual adaptaremos los cambios a la integración si finalmente nos es posible por tiempo. En el bot se hará exactamente lo mismo, en develop se encontrará el bot que funcionará con Decide original y en develop-integration el bot funcional de la integración, versión que finalmente pasará a la rama master. 
+* Otros: Comentamos nuestros avances en los incrementos y nos ayudamos en las respectivas dificultades. 
+
+
+## ACTA 2020-02 (08-01-2020) 
+
+* Asistentes: Todos los miembros del equipo. 
+* Acuerdos tomados: 
+  * Acuerdo 2020-02-01: Realizaremos 4 despliegues automáticos en Heroku mediante Travis. 
+    * Respositorio decide-telegram-bot: Ramas develop (sin integración) y master (con integración). 
+    * Respositorio decide: Ramas booth-principal (sin integración) y master (con integración). 
+
+* Otros: Comentamos nuestros avances en los incrementos y nos ayudamos en las respectivas dificultades. 
