@@ -409,8 +409,8 @@ Gracias a haber implementado esta estructura podemos ver que si las ramas están
 ### Indicadores de calidad
 Durante las primeras sesiones de reunión llevadas a cabo con los distintos subequipos de Decide Palkia, se tomó la decisión de usar varios indicadores de calidad a la hora de realización de un build. A continuación, se especifica cada uno de los indicadores y que mide cada uno de ellos.  
 
-*Que no se encuentre código muerto 
-*Que no se encuentre código duplicado: Para evitar generar más código de la cuenta y los archivos queden más ilegibles, de manera que se procuró que no hubiese código duplicado entre los archivos. 
+* Que no se encuentre código muerto 
+* Que no se encuentre código duplicado: Para evitar generar más código de la cuenta y los archivos queden más ilegibles, de manera que se procuró que no hubiese código duplicado entre los archivos. 
 * Que se superen las pruebas unitarias: Varios de los miembros han desarrollado pruebas unitarias para sus incrementos funcionales. Estas han sido realizadas en Python empleando la librería unittest. Se han realizado comprobaciones de los métodos empleados y de la comunicación con base de datos (Tanto en el proyecto Decide como en el bot de Telegram, con pruebas unitarias insertando en sus correspondientes bases de datos). 
 * No aumentar la complejidad ciclomática inicial que tenía el proyecto de Decide heredado, ya que esto supondría la realización de un código con un rendimiento más bajo y de difícil comprensión.
 
