@@ -20,16 +20,15 @@ Debido a la necesidad de integrarse con varios módulos, se ha generado una func
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información:
 
 ### Indicadores del proyecto
-(debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces)
 
 | Miembro del equipo | Horas | Commits | LoC | Issues | Incremento |
 |---|---|---|---|---|---|
-| Campaña Álvarez, David | HH | XX | YY | [7](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Adavcamalv) | II | * Show voting  * Copy Voting  * Validación csv  * Formulario Votación |
-| Cárdenas Luque, Antonio | HH | XX | YY | [8](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Aantcarluq) | II | Descripción breve |
-| Delgado Luna, Ángel | HH | XX | YY | [9](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Aangel96+) | II | Descripción breve |
-| Lorenzo Pérez, Juan María | HH | XX | YY | [6](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Ajualorper) | II | Descripción breve |
-| Pérez Gutiérrez, Manuel Cecilio | HH | XX | YY | [8](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Amanelcecs+) | II | Descripción breve |
-| TOTAL | tHH | tXX | tYY | 38 | tII | Descripción breve |
+| Campaña Álvarez, David | HH | XX | YY | [7](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Adavcamalv) |  1. Show voting  2. Copy Voting  3. Validación csv  4. Formulario Votación 5.Creacion CSV|
+| Cárdenas Luque, Antonio | 80 | XX | YY | [8](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Aantcarluq) | 1. Lista Votaciones 2. CSS votaciones 3. Mejora CSS show 4. Descarga PDF 5. Coordinación y comunicación entre equipos |
+| Delgado Luna, Ángel | HH | XX | YY | [9](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Aangel96+) |  |
+| Lorenzo Pérez, Juan María | 70 | XX | YY | [6](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Ajualorper) | 1. Markdown  2. Css formulario votacion  3. Validacion CSV |
+| Pérez Gutiérrez, Manuel Cecilio | 50 | XX | YY | [8](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Amanelcecs+) | 1. Formulario Votación  2.Modelo Votación |
+| TOTAL | tHH | tXX | tYY | 38 | tII |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
 
@@ -40,11 +39,9 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
 
 ### Integración con otros equipos
-Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
 
-* Cabina: la necesidad de generar una nueva interfáz de la cabina debido al cambio del modelo de la votación y el añaddido de las candidaturas y candidatos.
-* Nombre-del-equipo: breve descripción de la integración
-* Nombre-del-equipo: breve descripción de la integración
+* Cabina: la necesidad de generar una nueva interfáz de la cabina debido al cambio del modelo de la votación y el añadido de las candidaturas y candidatos.
+* Censo: 
 
 ### Descripción del sistema (1.500 palabras aproximadamente)
 Dento del diseño que tenía Decide, en concreto, el subsitema de 'votación', tenemos la necesidad de realizar las siguientes modificaciones:
@@ -73,7 +70,12 @@ Debido a esto, los modelos que incorpora el módulo 'votación' reciben las sigu
 
 
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción.
+En primer lugar, se construyó una máquina virtual para tener todos lo miembros del equipo una misma configuración, el contenido de esta máquina se explicará en el siguiente punto.
+
+A continuación, determinamos que, para que el trabajo interno así como las futuras integraciones con otros módulos fuesen más ágiles, se propuso el uso de GitFlow, ayudados de la herramienta GitKraken, para así tener un mayor control del estado de las ramas de desarrollo.
+Esto fue propuesto al resto de equipos y se aceptó, dando asi al nacimiento de un equipo de trabajo en GitHub, donde se aloja nuestro repositorio principal y del cual, nace una rama por cada módulo a desarrollar.
+
+Posteriormente, dentro de la rama de trabajo de nuestro módulo, se prepararon diferentes ramas de 'features', las cuales fueron establecidas desde el análisis de los requisitos y la eliminación de dependecias entre sí.
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
 debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.
