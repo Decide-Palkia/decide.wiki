@@ -36,32 +36,48 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 Decide es un sistema de voto electrónico que implementa un sistema básico de votación, lo que aporta muchas ventajas, como la reducción de costes, mayor accesibilidad para personas con movilidad reducida, o la posibilidad de ser usado por votantes de forma concurrente y desde cualquier parte del mundo en el que se disponga de conexión a internet. 
 
 El sistema Decide está basado en Agora-Voting, un software de votación segura online, y a su vez está compuesto de varios módulos independientes que están conectados mediante API requests. Los módulos son los siguientes: módulo base, módulo autenticación, módulo censo, módulo votación, módulo cabina, módulo mixnet,  módulo postprocesado, y módulo visualización. Nuestro equipo se encarga del módulo censo, por lo que hablaremos de este módulo con más detalle. No obstante, haremos una ligera descripción del resto de módulos para entender mejor cómo funciona el sistema en su totalidad.
+
 El módulo base: simplemente actúa como una librería de Python, la cual aporta funcionalidades generales y comunes para el resto del sistema.
 
 El módulo de autenticación: permite identificar a cada votante mediante un sistema de usuario-contraseña, aumentando, de este modo, la seguridad de Decide.
 
 El módulo del censo: es en el que se registra la lista de los votantes que están autorizados para participar en una votación. Está fuertemente relacionado con el módulo de autenticación, y almacena la información de los participantes que ya han votado para evitar así que puedan volver a votar en favor de sus intereses. De este módulo hablaremos con más detalle más tarde.
+
 El módulo de cabina se encarga de presentar una interfaz en la que el usuario puede definir su votación, eligiendo la opción que desee votar y el tipo de votación que quiera utilizar (usando la Ley de D´Hondt, la ley de la mayoría simple, etc).
 
 El módulo de votación: se encarga de procesar la información que el usuario ha introducido en el módulo de cabina para, posteriormente, enviarla al módulo de mixnet (una red de ordenadores que generan una clave compartida que cifra los votos) y, una vez cifrada toda la información, enviársela al módulo de postprocesado.
+
 El módulo de visualización: es un frontend en el que se muestran los resultados finales de la votación.
 
 El módulo de postprocesado: como hemos dicho anteriormente, este módulo está conectado con el módulo de votación, del que recibe los datos, y a quien envía los datos una vez han sido tratados. Este módulo se encarga de procesar los datos, y se encarga de “hacer las cuentas” para después pasarle el resultado a visualización. Este módulo también se encarga de aplicar reglas a los resultados, como por ejemplo, reglas de paridad, ley d’Hont, etc.
 
 
 Ahora hablemos un poco más de nuestro módulo, censo. En el modelo de datos cada censo guarda la información sobre la votación a la que se aplica, así como al usuario al que se está añadiendo a dicho censo. Esto es, con dos atributos “voting_id” y “voter_id”. Sin embargo, no se guardan más detalles sobre el usuario o la votación, lo cual dificulta su visualización durante la gestión de esta entidad, así como la detección de algún que otro error.
+
+
 Hasta ahora, la gestión y administración de los datos correspondientes a este módulo se realizaba única y exclusivamente a través del panel de administración de Django, siendo imposible visualizar los datos de una forma clara y ordenada, y aún peor, siendo imposible también hacer cambios desde la web de la plataforma.  
+
+
 Nos dimos cuenta de que sería muy útil disponer de una herramienta de exportación de los datos de censos guardados en el sistema, debido a la gran cantidad de censos que se guardan para cada votación. En este ámbito existen varias opciones en cuanto a exportación de datos, o más bien distintos formatos de exportación. Entre todos ellos nos decidimos por tres: pdf, csv y xlsx. Con esta funcionalidad los administradores lo tendrían muy fácil para descargar, archivar, imprimir, e incluso procesar todos estos datos, con tan solo hacer click en un botón.
+
 
 Es por esto por lo que nuestro equipo decidió hacer algunos cambios para solventar algunos de estos inconvenientes, y así hacer del módulo censo un módulo más funcional y atractivo. Para ello realizamos los siguientes cambios.
 
+
 En primer lugar, decidimos hacer una vista de censo dentro de la aplicación, donde los administradores pudieran ver de una forma limpia y organizada los censos del sistema. En una primera versión, la vista contenía una tabla en la que se listaban los censos del sistema, mostrando tanto el id y nombre de la votación en cuestión como el id y nombre del usuario afectado. Esto ya era un paso más cerca de lo que queríamos conseguir en cuanto a visualización del contenido. En las sucesivas versiones, añadimos más información a la tabla de contenido, mostrando no solo id y nombre, sino los datos del perfil de cada usuario registrado en el sistema. Entre esos datos se encuentran: localidad, nombre, apellidos, y sexo. Además añadimos una funcionalidad de “sorting” en la tabla, mediante la cual, al pinchar sobre el nombre de una de las votaciones de la tabla, redirige al usuario a la misma vista pero con solo los censos correspondientes a la votación seleccionada anteriormente. De esta forma los administradores (usuarios al fin y al cabo) pueden ver de forma más clara y ordenada sólo la información que necesitan.
-Cabe destacar que, para acceder a las vistas del módulo census, el usuario debe estar autenticado y ser administrador. De no ser así, el acceso estaría restringido para dicho usuario.
+
+Cabe destacar que, para acceder a las vistas del módulo censo, el usuario debe estar autenticado y ser administrador. De no ser así, el acceso estaría restringido para dicho usuario.
+
 Posteriormente empezamos a trabajar en la funcionalidad de exportación de los datos. Para ello se añadieron dos botones a la vista, “exportar csv” y “exportar xlsx”, y más adelante se añadió “exportar pdf”.
+
 Más adelante nos dimos cuenta de que también hacía falta una forma de crear y borrar censos de forma sencilla y desde la propia web, no solo visualizarla. Con esta idea en mente desarrollamos una nueva vista, en la que el usuario administrador puede crear censos para cada votación, y añadir a los usuarios a dichos censos, haciendo uso de una simple interfaz, consistente en dos select boxes, uno para votaciones, y otro para usuarios, y dos botones de añadir, para guardar la nueva entrada. Por otra parte, la eliminación de un censo podría llevarse a cabo pinchando sobre un censo de la tabla de visualización, y seguidamente pinchando en la opción de borrar. Cabe destacar que para esta operación no se requerirá de confirmación, por lo que el usuario debe ser consciente de la situación y tener cuidado.
+
 Para la implementación de las exportaciones, creamos funciones utilizando herramientas ya existentes y conocidas usadas para la exportación de datos en Python, especificando el formato del contenido una vez exportado en cada caso. Con esta funcionalidad completada, los administradores pueden extraer los datos de la aplicación de una forma sencilla y rápida para su tratamiento posterior en situaciones de diferente índole, desde informes hasta procesado en la herramienta Excel.
+
 Por último, decidimos que, aún siendo una sección de la plataforma reservada exclusivamente para administradores, las vistas del módulo censo deberían integrarse o mimetizarse con el resto de la aplicación, por lo que aplicamos algunos cambios en el diseño de las plantillas (templates de Django) para que concordasen con el resto de módulos utilizados por los usuarios normales, añadiendo las funcionalidades desarrolladas por el resto de módulos también a nuestras vistas, y con ello quedando totalmente integrada con el resto de la aplicación.
+
 Así pues, los cambios realizados por el equipo Decide-Palkia-Censo son los siguientes:
+
 
 1.	Añadida vista para la gestión de los censos, listar y eliminar.
 
