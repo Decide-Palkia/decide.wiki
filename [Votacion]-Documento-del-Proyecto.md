@@ -121,6 +121,14 @@ Anteriormente, ya se ha hecho referencia a la gestión del código fuente, el us
 Para la gestión de los commits, se ha seguido el siguiente esquema:
 
 `<type>(<scope>): <subject>`
+**type**
+* feat (new feature)
+* fix (bug fix)
+* docs (changes to documentation)
+* style (formatting, missing semi colons, etc; no code change)
+* refactor (refactoring production code)
+* test (adding missing tests, refactoring tests; no production code change)
+* chore (updating grunt tasks etc; no production code change)
 
 **scope**
 * init
@@ -130,15 +138,6 @@ Para la gestión de los commits, se ha seguido el siguiente esquema:
 * web-server
 * proxy
 * etc.
-
-**type**
-* feat (new feature)
-* fix (bug fix)
-* docs (changes to documentation)
-* style (formatting, missing semi colons, etc; no code change)
-* refactor (refactoring production code)
-* test (adding missing tests, refactoring tests; no production code change)
-* chore (updating grunt tasks etc; no production code change)
 
 _Tras cada commit, es necesario lanzar las pruebas antes de realizar el push al repositorio, para así verificar que el desarrollo realizado no ha sido corrompido_
 
@@ -163,5 +162,8 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de las li
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
 
 ### Conclusiones y trabajo futuro
+**Conclusiones**
 * El desconocimiento del framework es un paso importante en la ejecución y desarrollo de este proyecto, por lo cuál, es necesario más implicación por parte de los alumnos para aprender los conocimientos necesarios para el exito del proyecto.
 * El proceso de comunicación entre los módulos es vital así como el análisis de los requisitos a abordar en el estadio temprano del proyecto.
+* Una gestión ágil del repositorio es bueno para facilitar la integración futura entre módulos.
+**Trabajo Futuro**
