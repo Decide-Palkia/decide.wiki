@@ -26,7 +26,7 @@ Conjunto a esto, para aprovechar las funcionalidades que aportan GitHub, además
 |---|---|---|---|---|---|
 | Campaña Álvarez, David | 80 | XX | YY | [7](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Adavcamalv) |  1. Show voting  2. Copy Voting  3. Validación csv  4. Formulario Votación 5.Creacion CSV|
 | Cárdenas Luque, Antonio | 80 | XX | YY | [8](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Aantcarluq) | 1. Lista Votaciones 2. CSS votaciones 3. Mejora CSS show 4. Descarga PDF 5. Coordinación y comunicación entre equipos |
-| Delgado Luna, Ángel | HH | 70 | YY | [9](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Aangel96+) |  |
+| Delgado Luna, Ángel | 70 | XX | YY | [9](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Aangel96+) |  |
 | Lorenzo Pérez, Juan María | 70 | XX | YY | [6](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Ajualorper) | 1. Markdown  2. Css formulario votacion  3. Validacion CSV |
 | Pérez Gutiérrez, Manuel Cecilio | 50 | XX | YY | [8](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Amanelcecs+) | 1. Formulario Votación  2.Modelo Votación |
 | TOTAL | 350 | tXX | tYY | 38 | tII |
