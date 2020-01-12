@@ -22,12 +22,12 @@ Después de este resumen mas general, se mostrará a continuación una tabla don
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 |---|---|---|---|---|---|---|
-| Anglada Reina, Andrea | HH | XX | YY | ZZ | II | Descripción breve |
+| Anglada Reina, Andrea | HH | 16 | 226 | 0 | 3 | Descripción breve |
 | Arenas Zayas, María del Carmen | HH | XX | YY | ZZ | II | Descripción breve |
 | Gaitán Barrientos, Francisco | HH | XX | YY | ZZ | II | Descripción breve |
 | Gil Baeza, David | HH | XX | YY | ZZ | II | Descripción breve |
 | González Code, Julián | HH | XX | YY | ZZ | II | Descripción breve |
-| López Vázquez, Vicente | 32 | 5 | 206 | 5 | II | Descripción breve |
+| López Vázquez, Vicente | 32 | 5 | 206 | 3 | 5 | Descripción breve |
 | TOTAL | tHH | tXX | tYY | tZZ | tII | Descripción breve |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
