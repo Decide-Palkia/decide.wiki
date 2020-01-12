@@ -151,7 +151,7 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de la con
 * Cuáles son los (al menos) 5 indicadores de calidad de los builds que ha utilizado para guiar su proceso. De detalles sobre este aspecto.
 ***
 ### Gestión de liberaciones, despliegue y entregas (1.500 palabras aproximadamente)
-Para este proyecto se ha elegido la licencia se software libre con copyleft, ya que, valorando el entorno en el que se desarrolla este proyecto, vemos que apostando por esta licencia favorecemos el intercambio de proyectos y conocimientos entre desarrolladores.
+Para este proyecto se ha elegido la licencia se software libre con copyleft, ya que, valorando el entorno en el que se desarrolla este proyecto, vemos que apostando por esta licencia favorecemos el intercambio de proyectos y conocimientos entre desarrolladores. En concreto, la licencia usada es: **GNU Affero General Public License v3.0**
 
 ### Proceso de despliegue
 ### Proceso de entregas
