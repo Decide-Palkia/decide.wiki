@@ -40,7 +40,7 @@ Después de este resumen mas general, se mostrará a continuación una tabla don
 
 | Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento |
 |---|---|---|---|---|---|---|
-| Anglada Reina, Andrea | 62 | 16 | 226 | 0 | 13 | Refactorización de la cabina, proceso guiado de votación y cabina con opciones múltiples |
+| Anglada Reina, Andrea | 62 | 16 | 226 | 0 | 13 | 1. Refactorización de la cabina, 2. Proceso guiado de votación, 3. Cabina con opciones múltiples |
 | Arenas Zayas, María del Carmen | HH | XX | YY | ZZ | II | Descripción breve |
 | Gaitán Barrientos, Francisco | HH | XX | YY | ZZ | II | Descripción breve |
 | Gil Baeza, David | HH | XX | YY | ZZ | II | Descripción breve |
