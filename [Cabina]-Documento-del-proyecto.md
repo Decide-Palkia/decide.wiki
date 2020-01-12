@@ -399,9 +399,7 @@ Cada vez que se realiza un push al repositorio, sea en la rama que sea, Travis C
 
 Se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto:
 ![](https://i.imgur.com/cpjASA9.png)
-
 Si el  "build” resulta no exitoso aun así se podrá realizar el commit, pero no se desplegará en Heroku. 
-
 Tal y como ya se ha podido ver la herramienta empleada para dar soporte a la integración continua del proyecto en Decide-Palkia/decide ha sido Travis CI, ya que ha sido la herramienta impartida en clase y de aconsejada utilización. Además, es la que resultaba más fácil de implementar y seguir por parte de todos los equipos que nos hemos integrado, ya que todos teníamos una guía de su utilización proporcionada por la wiki de la asignatura y seguiríamos las mismas pautas para su configuración de forma que todo el proceso resulta más unificado. 
 
 Por otro lado, para implementar la integración continua con el bot de Telegram, se ha seguido una política similar. El código del bot se ha publicado en un repositorio aparte a la aplicación de Decide, y cada vez que se haga un push a la rama master (con la versión integrada) o a la rama develop (con la versión no integrada), se realiza una nueva build en Travis y se ejecutan los test asociados.  En caso de pasar los tests, el bot será desplegado automáticamente en Heroku. En caso de que falle, no se desplegará. De esta forma, si algún test falla, será el responsable el que se deba encargar de pushear los cambios necesarios para el arreglo y comenzará el proceso de nuevo, de forma que, tras pasar todos los test, el bot ya será desplegado automáticamente. 
