@@ -18,7 +18,7 @@ Diario del equipo de Votación. Se recopilará el seguimiento de las reuniones q
 
 # Actas
 
-## Acta 18/10/2019 – Constitución de Decide-Palkia-Votación
+## Acta 09/10/2019 – Constitución de Decide-Palkia-Votación
 **Tema:** Constitución de Decide-Palkia-Votación
 _Asistentes:_ Todos los miembros.
 
