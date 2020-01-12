@@ -151,12 +151,11 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de la con
 * Cuáles son los (al menos) 5 indicadores de calidad de los builds que ha utilizado para guiar su proceso. De detalles sobre este aspecto.
 ***
 ### Gestión de liberaciones, despliegue y entregas (1.500 palabras aproximadamente)
-Se explicarán los procesos, técnicas y herramientas para la gestión de las liberaciones, despliegue y entregas del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto:
+Para este proyecto se ha elegido la licencia se software libre con copyleft, ya que, valorando el entorno en el que se desarrolla este proyecto, vemos que apostando por esta licencia favorecemos el intercambio de proyectos y conocimientos entre desarrolladores.
 
-* Proceso definido para las liberaciones con un apartado explícito de cómo ha elegido la licencia de software para su proyecto
-* Proceso definido para el despliegue
-* Proceso definido para las entregas
-* Política de nombrado e identificación de los entregables
+### Proceso de despliegue
+### Proceso de entregas
+### Politica de entregables
 ***
 ### Ejercicio de propuesta de cambio
 **Añadir en la lista de votaciones un saludo al administrador**
