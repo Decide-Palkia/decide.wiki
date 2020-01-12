@@ -43,12 +43,12 @@ Después de este resumen mas general, se mostrará a continuación una tabla don
 | Anglada Reina, Andrea | 62 | 20 | 226 | 0 | 13 | 1. Refactorización de la cabina, 2. Proceso guiado de votación, 3. Cabina con opciones múltiples |
 | Arenas Zayas, María del Carmen | 69 | 35 | 615 | 5 | 5 | 1.-Elaboración del login/registro/logout/profile (lógica), 2.- Maquetación de las vistas login/registro/logout/profile/index (usabiliad de la página y unificación del estilo). |
 | Gaitán Barrientos, Francisco | 45 | 9 | 270 | 7 | 4 | 1.Habilitar la visualización de opciones en el chat del bot en Telegram, 2.Envío del voto encriptado desde el bot de Telegram |
-| Gil Baeza, David | 80 | 41| 689 | 8 | 15 | 1. Base del Bot de junto a la implementación del login a través de él 2. Integración de la nueva votación con el Bot |
+| Gil Baeza, David | 80 | 41| 589 | 8 | 15 | 1. Base del Bot de junto a la implementación del login a través de él 2. Integración de la nueva votación con el Bot |
 | González Code, Julián | HH | 15 | 584 | ZZ | II | Descripción breve |
 | López Vázquez, Vicente | 32 | 5 | 206 | 3 | 5 | Descripción breve |
 | TOTAL | tHH | tXX | tYY | tZZ | tII | Descripción breve |
 
-Una forma de controlar los commits que ha realizado un usuario es mediante el comando de git: "git log --author="<author>" --oneline --shortstat"
+* David Gil: He medido las líneas de código usando el comando de git: "git log --author="<author>" --oneline --shortstat", sumando todas las inserciones realizadas por mí en los commits en las ramas master de los dos repositorios. Esto suma 689, que eliminado 100 líneas por dejar un margen, serían 589.
 
 ### Integración con otros equipos
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
