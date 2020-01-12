@@ -44,6 +44,20 @@ posible solución.
 * Cuando el responsable haya solucionado el incidente deberá cerrar la 
 issue dejando un breve comentario de lo que ha hecho.
 
+## Acta 20/11/2019 - Métricas
+**Asistentes:** _Todos los integrantes de los equipos_
+**Tema:** Métricas a tener en cuenta durante el desarrollo
+
+_Conclusiones:_ 
+ * Métrica: Porcentaje de código muerto -> Acción: Retirar el código muerto 
+ * Métrica: Porcentaje de código duplicado -> Acción: Retirar el código 
+duplicado 
+ * Métrica: Fallos de identación -> Acción: Indentar bien 
+ * Métrica: porcentaje de código testeado -> Acción: Hacer pruebas 
+unitarias 
+ * Métrica: Complejidad ciclomática -> Acción: Mantener la complejidad 
+ciclomática
+
 ## Acta 18/12/2019 - Avances de los módulos
 **Asistentes:** _Coordinadores_
 **Tema:** Avance de los módulos
