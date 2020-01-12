@@ -28,7 +28,7 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 | Cárdenas Luque, Antonio | HH | XX | YY | ZZ | II | Descripción breve |
 | Delgado Luna, Ángel | HH | XX | YY | ZZ | II | Descripción breve |
 | Lorenzo Pérez, Juan María | HH | XX | YY | ZZ | II | Descripción breve |
-| Pérez Gutiérrez, Manuel Cecilio | HH | XX | YY | ZZ | II | Descripción breve |
+| Pérez Gutiérrez, Manuel Cecilio | HH | XX | YY | [8](https://github.com/Decide-Palkia/decide/issues?utf8=%E2%9C%93&q=is%3Aissue+assignee%3Amanelcecs+) | II | Descripción breve |
 | TOTAL | tHH | tXX | tYY | tZZ | tII | Descripción breve |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma:
