@@ -1,3 +1,50 @@
+# Descripción del sistema
+
+El sistema Decide es un sistema de voto que implementa un sistema básico de votación electrónica, lo cual resulta aporta muchas ventajas: es más barato realizar votaciones, es más accesible para personas con movilidad reducida, puede ser usado simultáneamente por votantes en diferentes zonas del mundo, etc. Está basado en Agora-Voting, que es un software de votación segura online.
+
+El sistema Decide está compuesto de varios módulos independientes que están conectados mediante API requests. Dichos módulos son: el módulo base, el módulo de autenticación, el módulo del censo, el módulo de votación, el módulo de cabina, el módulo mixnet, el módulo de postprocesado, y el módulo de visualización de datos. Nuestro equipo es el encargado del módulo de postprocesado de datos, por lo que hablaremos de este módulo más detalladamente. No obstante, haremos una ligera descripción del resto de módulos para entender mejor cómo funciona el sistema en su totalidad.
+El módulo base simplemente actúa como una librería de Python, la cual aporta funcionalidades generales y comunes para el resto del sistema.
+
+El módulo de autenticación permite identificar a cada votante mediante un sistema de usuario-contraseña, aumentando, de este modo, la seguridad de Decide.
+
+El módulo del Censo es en el que se registra la lista de los votantes que están autorizados para participar en una votación. Está fuertemente relacionado con el módulo de autenticación, y almacena la información de los participantes que ya han votado para evitar así que puedan volver a votar en favor de sus intereses.
+El módulo de cabina se encarga de presentar una interfaz en la que el usuario puede definir su votación, eligiendo la opción que desee votar y el tipo de votación que quiera utilizar (usando la Ley de D´Hondt, la ley de la mayoría simple, etc).
+
+El módulo de votación se encarga de procesar la información que el usuario ha introducido en el módulo de cabina para, posteriormente, enviarla al módulo de mixnet (una red de ordenadores que generan una clave compartida que cifra los votos) y, una vez cifrada toda la información, enviársela al módulo de postprocesado.
+El módulo de visualización es un frontend en el que se muestran los resultados finales de la votación, el cual está conectado previamente con el módulo de postprocesado.
+
+Ahora hablaremos de este último módulo. Como hemos dicho anteriormente, el módulo de postprocesado está conectado con los módulos de votación (del que recibe los datos) y de visualización (a quien le pasa los datos). 
+Los datos se presentan al módulo de postprocesado en un formato JSON, compuesto por las claves ‘type’, que indica el tipo de votación que el usuario eligió previamente, ‘seats’, que indica el número de escaños que se repartirán una vez finalice el acto de votación, y ‘options’, que es una lista compuesta por todos los partidos que han participado en la votación, junto con más información relevante. Cada elemento en la lista ‘options’ se compone de 4 atributos: ‘option’, que es el nombre propio del partido; ‘number’, que actúa como identificador de ese partido; ‘votes’, que indica el número de votos que ha recibido el partido; y ‘candidatos’, que es una lista de los candidatos del partido entre los que se realizará la posterior asignación de escaños. Cada candidato se compone de dos atributos: ‘sexo’, para indicar si el candidato es un hombre o una mujer (lo cual será relevante si queremos realizar un reparto de escaños con paridad), e ‘id’, para identificar a un candidato concreto.
+
+Tras recibir los datos, estos son procesados para realizar el reparto de escaños a cada partido según los votos de estos. Pueden ser procesados mediante la Ley de D’hondt o la ley de la mayoría simple, con elección de realizarse cumpliendo o no la Ley de Paridad. Independientemente del modelo de votación que se escoja, el módulo de postprocesado utiliza el JSON descrito anteriormente y añade un campo nuevo a cada ‘option’ de la lista ‘options’. Este nuevo campo se llama ‘postproc’, y su valor se corresponde con el número de escaños que ha sido asignado al partido correspondiente. Dicho valor cambiará dependiendo del modo de votación que se haya elegido.  Si, además, escogemos la opción de cumplir la paridad, se añadiría otro campo en la lista de options del JSON. Este es el campo ‘paridad’, que se compone de una lista de candidatos ordenados de forma en que la paridad se cumple y que, por supuesto, tiene un tamaño similar al del valor del campo ‘postproc’. En otras palabras, si el campo ‘postproc’ tiene el valor 6, el campo ‘paridad’ deberá tener un total de seis candidatos, alternando entre mujeres y hombres. 
+Por tanto, existirán dos maneras de enviar los datos al módulo de visualización: 
+
+1. Un JSON con los mismos campos que tenía el JSON de entrada más el campo ‘postproc’ en cada elemento de la lista ‘options’.
+
+2. Un JSON con los mismos campos que tenía el JSON de entrada más el campo ‘postproc’ y el campo ‘paridad’ en cada elemento de la lista ‘options’.
+
+Ya hemos hablado del funcionamiento básico del módulo postproc: recibe los datos en formato JSON, trata esos datos, modifica el fragmento JSON y envía este al módulo de visualización. Hablaremos ahora más profundamente de los componentes de este módulo que permiten dicho procesamiento de la información.
+Como ya explicábamos anteriormente, el módulo de postprocesado realiza la asignación de escaños a cada partido en función de los votos que reciben estos. Si nos metemos un poco en el contexto de la programación orientada a objetos y el patrón Modelo-Vista-Controlador (Models-Templates-Views en el caso de Django), este es un módulo carente de modelos y vistas (o templates), ya que lo que hace únicamente es procesar datos y reenviarlos. Por tanto,  solo está compuesto por controladores (o views). 
+
+Podemos encontrar una serie de controladores que realizan una función específica dentro del módulo de postprocesado. Cada uno de ellos se encarga de procesar un determinado método de votación, y todos ellos son invocados desde un controlador general (llamado post) que se encarga de procesar todas las requests que se dirijan al módulo de postprocesado. En dicho controlador se comprueba el método de votación asociado al parámetro ‘type’ del JSON, así como el número de escaños disponibles (campo ‘seats’), y, tras ello, encontramos un grupo de sentencias de control que dependen del tipo de votación. Si el campo ‘type’ tiene el valor ‘SIMPLESP’, se invocará al controlador “simple”, que ejecuta la asignación de escaños siguiendo la ley de la mayoría simple, y más tarde se devolverá una respuesta HTTP con los datos procesados y modificados (para, posteriormente, ser enviados al módulo de visualización). Si el campo ‘type’ tiene el valor ‘DHONDTSP’, el controlador post actuará del mismo modo que antes, con la diferencia de que en vez de invocar al controlador de la ley de la mayoría simple, invocará al controlador ‘dhondt’ de la ley de D’Hondt. 
+
+Hasta ahora hemos hablado de tres controladores: post(), simple() y dhondt(). Debemos hablar también de otros métodos auxiliares que son necesarios para el correcto funcionamiento del módulo. El primero de ellos es el método check_json(), que a su vez, invoca al método porcentajes_mujeres_hombres(). Estos dos métodos actúan conjuntamente para realizar una comprobación de que los datos de entrada son compatibles con la ley de la paridad, y que existe una relación 40-60 como máximo entre el total de hombres y el total de mujeres. Los siguientes métodos auxiliares son los métodos paridad() y sin_paridad(), que se encargan de hacer una asignación de escaños a los candidatos de los partidos siguiendo o no respectivamente la ley de la paridad. El método paridad() reparte los escaños entre los candidatos según su orden en la lista y alternando entre hombres y mujeres. El método sin_paridad(), en cambio, hace lo propio, pero sin alternar entre hombres y mujeres. Simplemente respeta el orden de la lista.
+
+Sabiendo esto, podemos seguir hablando del controlador post. Previamente, hemos hablado de los casos condicionales en los que ‘type’ tenga los valores ‘DHONDTSP’ o ‘SIMPLESP’. Como ya mencionamos, en esos casos se invocaría a los métodos dhont() y simple() respectivamente. Pues bien, como ‘DHONDTSP’ y ‘SIMPLESP’ son condiciones en las que se ha elegido que no se aplique la paridad, tras la invocación de los respectivos métodos se procedería a pasarle los datos al método auxiliar sin_paridad().
+
+Hablemos ahora de los casos condicionales ‘DHONDTP’ y ‘SIMPLEP’. En estos casos sí se ha seleccionado que se cumpla la ley de paridad, por lo que en dichas sentencias condicionales se ejecuta antes que nada el método check_json(), para así controlar con seguridad que los datos de entrada son compatibles con dicha ley de asignación de escaños. En caso de que check_json() devuelva True, se procederá a ejecutar el método dhondt() o simple() (según la manera de votación que se haya establecido), y se pasarán los datos procesados al método paridad(). Si el método check_json() fallase, se devolvería el siguiente mensaje de error: 'la diferencia del número de hombres y mujeres es de más de un 60% - 40%'.
+
+Cambios que se han desarrollado para el proyecto:
+
+1. Aplicar paridad a los resultados: como ya hemos mencionado, el módulo dispone de un controlador que aplica la ley de la paridad.
+
+2. Aplicar la ley d’Hondt. 
+
+3. Soportar diferentes tipos de votación: el módulo de postprocesado dispone de las opciones de votación según la ley D’Hondt (con o sin paridad) y según la ley de la mayoría simple (con o sin paridad).
+
+
+
+
 # Gestión del código fuente
 
 ## Herramientas utilizadas
